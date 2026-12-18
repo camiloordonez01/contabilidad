@@ -1,0 +1,4 @@
+# Local credentials; keep outside repository history and build contexts.
+/secret.staging.ts
+/ssh
+/.worktrees/
