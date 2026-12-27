@@ -1,0 +1,11 @@
+{
+  "screenshot": "real-backend-disabled.png",
+  "viewport": {
+    "width": 1280,
+    "height": 720
+  },
+  "theme": "light",
+  "path": "/third-parties?vista=directorio&tercero=23e0714e-fb4a-4f52-9f53-b0da4bbe6807&seccion=historial&historialPagina=1&status=active&page=1&pageSize=25",
+  "overflow": false,
+  "result": "PASS"
+}

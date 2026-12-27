@@ -1,0 +1,11 @@
+{
+  "screenshot": "states-390-light-overflow.png",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "theme": "light",
+  "path": "/third-parties?vista=importacion&revisionPagina=1&organizacionEstructura=all&q=inexistente&status=active&page=1&pageSize=25",
+  "overflow": false,
+  "result": "PASS"
+}

@@ -1,0 +1,18 @@
+$ tsc -b && vite build
+vite v8.3.8 building client environment for production...
+transforming...
+✓ 2510 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                               0.90 kB │ gzip:   0.46 kB
+dist/assets/index-CMRx8cP7.css               73.38 kB │ gzip:  13.04 kB
+dist/assets/profile-page-XCrlBF6p.js          0.21 kB │ gzip:   0.18 kB
+dist/assets/security-page-euAs5yfO.js         0.21 kB │ gzip:   0.18 kB
+dist/assets/login-page-CEy3jX0R.js            0.75 kB │ gzip:   0.45 kB
+dist/assets/area-shell-nA6dZ1bT.js           33.23 kB │ gzip:   9.36 kB
+dist/assets/tooltip-O19jsSjY.js              67.05 kB │ gzip:  23.77 kB
+dist/assets/third-parties-page-DQi4TMrS.js   69.81 kB │ gzip:  19.79 kB
+dist/assets/index-BwpMmaZV.js               239.52 kB │ gzip:  76.36 kB
+dist/assets/theme-toggle--LV5qxWj.js        406.32 kB │ gzip: 123.57 kB
+
+✓ built in 874ms

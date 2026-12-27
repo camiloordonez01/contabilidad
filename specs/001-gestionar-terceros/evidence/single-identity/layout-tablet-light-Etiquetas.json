@@ -1,0 +1,11 @@
+{
+  "screenshot": "layout-tablet-light-Etiquetas.png",
+  "viewport": {
+    "width": 768,
+    "height": 1024
+  },
+  "theme": "light",
+  "path": "/third-parties?vista=etiquetas&organizacionEstructura=all&status=active&page=1&pageSize=25",
+  "overflow": false,
+  "result": "PASS"
+}

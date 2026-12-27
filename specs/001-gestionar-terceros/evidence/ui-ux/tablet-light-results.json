@@ -1,0 +1,28 @@
+{
+  "viewport": {
+    "name": "tablet",
+    "width": 768,
+    "height": 1024
+  },
+  "theme": "light",
+  "role": "admin",
+  "company": "sintética aislada",
+  "checked": [
+    "AX01 URL/filtros/recarga/retorno",
+    "AX02 natural sin apellidos/primer error/creación",
+    "AX03 edición/borrador/conflicto",
+    "AX04 historial local antes/después",
+    "AX05 cancelar/foco",
+    "AX06 expandir/crear/ruta",
+    "AX07 duplicado/deshabilitada/corregir",
+    "AX08 plantilla/revisión/rechazos/confirmación",
+    "AX09 3000/2000/recarga/reanudar",
+    "AX10 descarga/filtros completos",
+    "AX11 overflow/tokens"
+  ],
+  "confirmCalls": 1,
+  "resumeCalls": 1,
+  "exports": [
+    "?q=Comercializadora&status=active"
+  ]
+}

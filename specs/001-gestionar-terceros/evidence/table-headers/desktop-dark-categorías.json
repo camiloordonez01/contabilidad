@@ -1,0 +1,8 @@
+{
+  "url": "http://127.0.0.1:5173/third-parties?vista=categorias&organizacionEstado=all&organizacionEstructura=all&organizacionPagina=1&organizacionTamano=25&status=active&page=1&pageSize=25",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "overflow": false
+}

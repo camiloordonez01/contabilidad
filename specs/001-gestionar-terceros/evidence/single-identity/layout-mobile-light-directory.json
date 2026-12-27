@@ -1,0 +1,11 @@
+{
+  "screenshot": "layout-mobile-light-directory.png",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "theme": "light",
+  "path": "/third-parties?vista=directorio&organizacionEstructura=all&status=active&classifications=%5B%22customer%22%5D&page=1&pageSize=25",
+  "overflow": false,
+  "result": "PASS"
+}

@@ -1,0 +1,11 @@
+{
+  "screenshot": "states-390-dark-directory-error.png",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "theme": "dark",
+  "path": "/third-parties?vista=directorio&organizacionEstructura=all&q=inexistente&status=active&page=1&pageSize=25",
+  "overflow": false,
+  "result": "PASS"
+}

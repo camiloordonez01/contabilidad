@@ -1,0 +1,15 @@
+[WebServer] (node:21696) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 4 tests using 2 workers
+
+(node:20496) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:29400) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 2 [chromium] › e2e\third-parties-recovery.spec.ts:11:5 › AC01-09 estados 1440 light (24.3s)
+  ok 1 [chromium] › e2e\third-parties-recovery.spec.ts:11:5 › AC01-09 estados 1440 dark (26.2s)
+  ok 3 [chromium] › e2e\third-parties-recovery.spec.ts:11:5 › AC01-09 estados 390 light (22.5s)
+  ok 4 [chromium] › e2e\third-parties-recovery.spec.ts:11:5 › AC01-09 estados 390 dark (23.0s)
+
+  4 passed (52.8s)

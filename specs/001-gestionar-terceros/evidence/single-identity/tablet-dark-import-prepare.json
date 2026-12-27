@@ -1,0 +1,11 @@
+{
+  "screenshot": "tablet-dark-import-prepare.png",
+  "viewport": {
+    "width": 768,
+    "height": 1024
+  },
+  "theme": "dark",
+  "path": "/third-parties?vista=importacion&revisionPagina=1&organizacionEstructura=all&status=active&page=1&pageSize=25",
+  "overflow": false,
+  "result": "PASS"
+}

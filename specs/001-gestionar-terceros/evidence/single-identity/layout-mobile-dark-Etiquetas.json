@@ -1,0 +1,11 @@
+{
+  "screenshot": "layout-mobile-dark-Etiquetas.png",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "theme": "dark",
+  "path": "/third-parties?vista=etiquetas&organizacionEstructura=all&status=active&page=1&pageSize=25",
+  "overflow": false,
+  "result": "PASS"
+}

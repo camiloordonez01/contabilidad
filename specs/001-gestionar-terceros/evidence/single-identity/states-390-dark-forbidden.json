@@ -1,0 +1,11 @@
+{
+  "screenshot": "states-390-dark-forbidden.png",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "theme": "dark",
+  "path": "/third-parties?vista=importacion&importacion=3a8ff4a5-4574-4fd9-a0a2-000000000009&revisionPagina=1&organizacionEstructura=all&q=inexistente&status=active&page=1&pageSize=25",
+  "overflow": false,
+  "result": "PASS"
+}

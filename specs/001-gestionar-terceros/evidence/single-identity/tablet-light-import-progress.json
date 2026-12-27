@@ -1,0 +1,11 @@
+{
+  "screenshot": "tablet-light-import-progress.png",
+  "viewport": {
+    "width": 768,
+    "height": 1024
+  },
+  "theme": "light",
+  "path": "/third-parties?vista=importacion&importacion=3a8ff4a5-4574-4fd9-a0a2-000000000009&revisionPagina=1&organizacionEstructura=all&status=active&page=1&pageSize=25",
+  "overflow": false,
+  "result": "PASS"
+}

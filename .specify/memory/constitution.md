@@ -1,14 +1,15 @@
 <!--
 Sync Impact Report — material temporal de revisión; retirar antes del commit.
-Versión: plantilla sin versión ratificada → 1.0.0 (adopción inicial).
-Principios: los cinco espacios de plantilla se concretan en I. Límites arquitectónicos,
-II. Compatibilidad de APIs, III. Autorización efectiva, IV. Exactitud contable y
-V. Pruebas según comportamiento y riesgo.
-Secciones añadidas: Fuentes y alcance; Verificación y entrega; gobernanza concretada.
-Secciones eliminadas: ninguna; se retiran ejemplos e instrucciones de plantilla.
+Versión: 1.0.0 → 1.1.0 (nuevo principio y requisitos de entrega de UI/UX).
+Principios añadidos: VI. UI y UX como parte de la entrega.
+Principios anteriores: I–V conservados.
+Secciones actualizadas: Fuentes y alcance; Verificación y entrega.
+Secciones eliminadas: ninguna.
+Motivo: impedir que una feature con interfaz se cierre solo por funcionalidad y checks.
 TODOs o valores diferidos: ninguno en esta constitución. Las decisiones contables aún
 no acordadas permanecen pendientes en la documentación de dominio.
 Plantillas y comandos dependientes: sin cambios; consultan esta constitución en ejecución.
+AGENTS.md: nueva referencia a esta constitución para cambios con o sin Spec Kit.
 -->
 # Contabilidad Constitution
 
@@ -27,6 +28,13 @@ declaradas; sus implementaciones son privadas y su composición permanece acícl
 `platform` conserva mecanismos técnicos y `shared-kernel` conceptos de dominio acordados.
 El directorio `infrastructure/` conserva despliegue y operación; cada aplicación conserva
 sus verificaciones y el backend sus migraciones.
+En los contextos que agrupan capacidades por módulo, el código funcional vive bajo
+`contexts/<context>/modules/<module>/`; `domain`, `application` e `infrastructure` no se
+duplican en la raíz del contexto. Los contratos públicos y la persistencia compartida
+pueden permanecer en la raíz cuando la convención existente del contexto así lo establece.
+Cada entidad, modelo de persistencia y mapper tiene un archivo propio. Los modelos ORM son
+clases decoradas, los mappers exponen métodos estáticos y los errores de operación se ubican
+en `application/errors`; solo las violaciones de invariantes puras pertenecen al dominio.
 
 ### II. Compatibilidad de APIs
 
@@ -66,6 +74,19 @@ de integración/e2e pertinentes. Los checks de arquitectura no sustituyen estas 
 Las bases de pruebas son aisladas, terminan en `_test` y las suites que comparten base
 se ejecutan secuencialmente.
 
+### VI. UI y UX como parte de la entrega
+
+Todo cambio que cree o modifique una interfaz incluye diseño visual y experiencia de uso,
+aunque la solicitud inicial solo describa negocio. Esta obligación rige con o sin Spec Kit.
+Se aplica la referencia visual vigente del proyecto y se reutilizan sus composiciones,
+componentes y tokens; las capacidades compartidas que falten se amplían en su propietario.
+Los recorridos definen navegación, jerarquía de acciones, validación y respuesta al usuario,
+incluidos carga, vacío, error, éxito, permisos y conflictos cuando correspondan.
+Las etiquetas visibles están en español y no exponen códigos internos como texto de producto.
+La implementación sigue los patrones vigentes de listados y formularios, incluido el uso
+en móvil, teclado y foco. La UI se verifica renderizada con datos representativos.
+Esta regla asegura que completar la lógica también entregue una interfaz usable y coherente.
+
 ## Fuentes y alcance
 
 Esta constitución resume las reglas vigentes; el detalle operativo permanece en:
@@ -73,6 +94,10 @@ Esta constitución resume las reglas vigentes; el detalle operativo permanece en
 - [Frontend](../../frontend/AGENTS.md), su [arquitectura](../../frontend/docs/architecture.md),
   [ADR](../../frontend/docs/decisions/) y
   [fundamentos contables](../../frontend/docs/domain/accounting-foundations.md).
+- UI/UX: [política visual](../../frontend/docs/design-system/shadcnuikit.md),
+  [referencia vigente](../../frontend/docs/design-system/kivo.md),
+  [listados](../../frontend/docs/patterns/list-page.md) y
+  [formularios](../../frontend/docs/patterns/form-page.md).
 - [Backend](../../backend/AGENTS.md), su [arquitectura](../../backend/docs/architecture.md),
   [ADR](../../backend/docs/adr/), [HTTP](../../backend/docs/http.md),
   [seguridad](../../backend/docs/security.md) y [persistencia](../../backend/docs/persistence.md).
@@ -92,6 +117,27 @@ Un cambio exclusivamente documental se valida como tal, sin reconstruir bases.
 La entrega informa qué se ejecutó, resultados y pendientes; no oculta fallos ni presenta
 comprobaciones no ejecutadas como exitosas.
 
+Para features con interfaz, los artefactos de Spec Kit recogen esta obligación explícitamente:
+
+- `spec.md` define recorridos y criterios de aceptación de uso, incluidos estados alternativos.
+- `plan.md` incluye un contrato UI/UX o referencia un `ui-ux.md` de la feature. El contrato
+  identifica pantallas y estados, composición, componentes existentes, adaptación móvil,
+  interacciones y criterios observables de conformidad con la referencia vigente.
+- `tasks.md` incluye implementación y verificación visual por recorrido, con referencias
+  al contrato y a los requisitos. Crear una pantalla sin esos criterios no acredita cierre.
+- El análisis comprueba esa trazabilidad antes de implementar. La convergencia comprueba
+  también el principio VI y su evidencia, aunque las tareas estén marcadas como completadas.
+
+Si no hay impacto en interfaz, el plan registra el motivo y no exige un contrato UI/UX.
+Fuera de Spec Kit se documentan las mismas decisiones y evidencias en el cambio.
+Para cerrar trabajo de UI/UX se registran recorridos y estados revisados, capturas,
+viewport y tema, resultado y diferencias justificadas respecto a la referencia.
+Se revisan escritorio, tablet y móvil, claro y oscuro, teclado, foco y contenido largo,
+según la política visual y la guía de verificación. Un build, un e2e funcional o una captura
+sin comparación no demuestran conformidad visual. Si no se puede ejecutar una revisión,
+se informa como pendiente y el alcance de UI/UX afectado no se declara completado.
+Las correcciones de features existentes añaden tareas trazables sin borrar las completadas.
+
 ## Governance
 
 Cada enmienda documenta motivo, reglas afectadas y fuentes, actualiza versión y fecha y se
@@ -101,4 +147,4 @@ incompatibles, MINOR para principios o exigencias añadidos y PATCH para aclarac
 La revisión de cada cambio comprueba estos principios y las guías aplicables; si un control
 no automatiza una regla, se aporta evidencia manual concreta sin equipararla a una prueba.
 
-**Version**: 1.0.0 | **Ratified**: 2026-12-18 | **Last Amended**: 2026-12-18
+**Version**: 1.1.0 | **Ratified**: 2026-12-18 | **Last Amended**: 2026-12-22

@@ -1,0 +1,11 @@
+{
+  "screenshot": "layout-mobile-dark-Categorías.png",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "theme": "dark",
+  "path": "/third-parties?vista=categorias&organizacionEstructura=all&status=active&page=1&pageSize=25",
+  "overflow": false,
+  "result": "PASS"
+}

@@ -1,0 +1,9 @@
+warning: in the working copy of '.specify/memory/constitution.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'specs/001-gestionar-terceros/checklists/requirements.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'specs/001-gestionar-terceros/contracts/http.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'specs/001-gestionar-terceros/data-model.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'specs/001-gestionar-terceros/plan.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'specs/001-gestionar-terceros/quickstart.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'specs/001-gestionar-terceros/research.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'specs/001-gestionar-terceros/spec.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'specs/001-gestionar-terceros/tasks.md', LF will be replaced by CRLF the next time Git touches it

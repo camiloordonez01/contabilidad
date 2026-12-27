@@ -1,0 +1,55 @@
+$ playwright test "--workers=2"
+[WebServer] (node:22564) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 40 tests using 2 workers
+
+(node:26956) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:20952) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok  2 [chromium] › e2e\app.spec.ts:36:1 › returns to the requested security page after login (1.7s)
+  ok  3 [chromium] › e2e\app.spec.ts:46:1 › rejects invalid credentials on the login page (1.3s)
+  ok  1 [chromium] › e2e\app.spec.ts:9:1 › restores the account on reload and synchronizes sign-out across tabs (4.4s)
+  ok  5 [chromium] › e2e\app.spec.ts:63:1 › password confirmation errors are visible before any update (1.9s)
+  -   6 [chromium] › e2e\identity-real.spec.ts:17:1 › real backend: valid login, reload, effective access and logout
+  -   7 [chromium] › e2e\identity-real.spec.ts:28:1 › real backend: invalid credentials and anonymous refresh use credentials and CORS
+  -   8 [chromium] › e2e\identity-real.spec.ts:44:1 › real backend rejects disallowed Origin before changing cookies
+  -   9 [chromium] › e2e\identity-real.spec.ts:53:1 › real backend persists profile and avatar and rotates password sessions
+  ok  4 [chromium] › e2e\app.spec.ts:55:1 › only account routes are registered (4.5s)
+  ok 10 [chromium] › e2e\navigation.spec.ts:12:1 › account links remain accessible from the user menu when the desktop sidebar is collapsed (2.4s)
+  ok 11 [chromium] › e2e\navigation.spec.ts:24:1 › mobile sidebar closes after selecting an account page (2.8s)
+  ok 12 [chromium] › e2e\theme.spec.ts:8:1 › theme persists on login after reload (2.3s)
+  ok 13 [chromium] › e2e\theme.spec.ts:17:1 › system preference responds to OS changes and explicit choice takes priority (2.0s)
+  ok 14 [chromium] › e2e\theme.spec.ts:31:1 › theme selection works without localStorage, including the mobile layout (1.3s)
+  ok 15 [chromium] › e2e\theme.spec.ts:48:1 › saved theme is applied before the application loads (253ms)
+  ok 17 [chromium] › e2e\third-parties-corrective.spec.ts:42:5 › AX01-11 recorrido visual desktop dark (25.6s)
+  ok 16 [chromium] › e2e\third-parties-corrective.spec.ts:42:5 › AX01-11 recorrido visual desktop light (26.0s)
+  ok 18 [chromium] › e2e\third-parties-corrective.spec.ts:42:5 › AX01-11 recorrido visual tablet light (22.9s)
+  ok 19 [chromium] › e2e\third-parties-corrective.spec.ts:42:5 › AX01-11 recorrido visual tablet dark (23.4s)
+  ok 20 [chromium] › e2e\third-parties-corrective.spec.ts:42:5 › AX01-11 recorrido visual mobile light (21.6s)
+  ok 21 [chromium] › e2e\third-parties-corrective.spec.ts:42:5 › AX01-11 recorrido visual mobile dark (24.1s)
+  ok 22 [chromium] › e2e\third-parties-corrective.spec.ts:232:1 › AX01 errores, página fuera de rango, teclado y ancho 320 (9.2s)
+  ok 23 [chromium] › e2e\third-parties-corrective.spec.ts:284:1 › AX08-10 cero válidas, 5001, respuesta perdida y exportación recuperable (9.8s)
+  ok 24 [chromium] › e2e\third-parties-hierarchy.spec.ts:14:5 › AX06 rama profunda, movimiento y cascada desktop light (4.6s)
+  ok 25 [chromium] › e2e\third-parties-hierarchy.spec.ts:14:5 › AX06 rama profunda, movimiento y cascada desktop dark (4.8s)
+  ok 26 [chromium] › e2e\third-parties-hierarchy.spec.ts:14:5 › AX06 rama profunda, movimiento y cascada tablet light (5.2s)
+  ok 27 [chromium] › e2e\third-parties-hierarchy.spec.ts:14:5 › AX06 rama profunda, movimiento y cascada tablet dark (5.0s)
+  ok 28 [chromium] › e2e\third-parties-hierarchy.spec.ts:14:5 › AX06 rama profunda, movimiento y cascada mobile light (4.7s)
+  ok 29 [chromium] › e2e\third-parties-hierarchy.spec.ts:14:5 › AX06 rama profunda, movimiento y cascada mobile dark (4.8s)
+  ok 30 [chromium] › e2e\third-parties-lifecycle.spec.ts:4:1 › directory, cancel status, conflict review and confirmed status change (5.1s)
+  ok 31 [chromium] › e2e\third-parties-recovery.spec.ts:11:5 › AC01-09 estados 1440 light (23.2s)
+  ok 32 [chromium] › e2e\third-parties-recovery.spec.ts:11:5 › AC01-09 estados 1440 dark (23.5s)
+  ok 33 [chromium] › e2e\third-parties-recovery.spec.ts:11:5 › AC01-09 estados 390 light (21.0s)
+  ok 34 [chromium] › e2e\third-parties-recovery.spec.ts:11:5 › AC01-09 estados 390 dark (21.4s)
+  ok 36 [chromium] › e2e\third-parties-recovery.spec.ts:202:1 › AX09 reanuda con almacenamiento bloqueado y URL directa (4.0s)
+  ok 37 [chromium] › e2e\third-parties-recovery.spec.ts:233:1 › AX11 reflujo a zoom CSS 200%, foco y pie del panel (4.3s)
+  ok 35 [chromium] › e2e\third-parties-recovery.spec.ts:158:1 › AX02 jurídica, cambio de tipo reversible, múltiples documentos y DV (10.9s)
+  ok 38 [chromium] › e2e\third-parties-recovery.spec.ts:256:1 › AX03 URL directa inexistente, normalización y recuperación (4.4s)
+(node:22164) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 39 [chromium] › e2e\third-parties-taxonomy.spec.ts:4:1 › organizes a contact with a category branch and labels, then updates visible paths (9.9s)
+  ok 40 [chromium] › e2e\third-parties-native-zoom.spec.ts:8:1 › AX11 zoom nativo 200% en Chromium Windows (5.2s)
+
+  4 skipped
+  36 passed (3.0m)

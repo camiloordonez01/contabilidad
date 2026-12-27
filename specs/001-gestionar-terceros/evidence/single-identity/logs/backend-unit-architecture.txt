@@ -1,0 +1,12 @@
+Running 2 projects:
+- architecture
+- unit
+(node:18200) ExperimentalWarning: VM Modules is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+Test Suites: 44 passed, 44 total
+Tests:       351 passed, 351 total
+Snapshots:   0 total
+Time:        35.74 s, estimated 72 s
+Ran all test suites in 2 projects.
+Test results written to: ..\specs\001-gestionar-terceros\evidence\single-identity\logs\backend-unit-architecture.json

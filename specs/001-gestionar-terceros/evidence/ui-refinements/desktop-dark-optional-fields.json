@@ -1,0 +1,8 @@
+{
+  "url": "http://127.0.0.1:5173/third-parties?vista=directorio&panel=alta&status=active&page=1&pageSize=25",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "overflow": false
+}

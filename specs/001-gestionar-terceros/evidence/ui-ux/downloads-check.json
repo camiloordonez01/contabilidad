@@ -1,0 +1,173 @@
+[
+  {
+    "file": "desktop-dark-export.xlsx",
+    "zipValid": true,
+    "sheets": [
+      "Contactos",
+      "Identificaciones adicionales"
+    ],
+    "bytes": 7561
+  },
+  {
+    "file": "desktop-dark-rejections.xlsx",
+    "zipValid": true,
+    "sheets": [
+      "Contactos",
+      "Identificaciones adicionales"
+    ],
+    "bytes": 7569
+  },
+  {
+    "file": "desktop-dark-template.xlsx",
+    "zipValid": true,
+    "sheets": [
+      "Contactos",
+      "Identificaciones adicionales"
+    ],
+    "bytes": 7430
+  },
+  {
+    "file": "desktop-light-export.xlsx",
+    "zipValid": true,
+    "sheets": [
+      "Contactos",
+      "Identificaciones adicionales"
+    ],
+    "bytes": 7561
+  },
+  {
+    "file": "desktop-light-rejections.xlsx",
+    "zipValid": true,
+    "sheets": [
+      "Contactos",
+      "Identificaciones adicionales"
+    ],
+    "bytes": 7569
+  },
+  {
+    "file": "desktop-light-template.xlsx",
+    "zipValid": true,
+    "sheets": [
+      "Contactos",
+      "Identificaciones adicionales"
+    ],
+    "bytes": 7430
+  },
+  {
+    "file": "mobile-dark-export.xlsx",
+    "zipValid": true,
+    "sheets": [
+      "Contactos",
+      "Identificaciones adicionales"
+    ],
+    "bytes": 7561
+  },
+  {
+    "file": "mobile-dark-rejections.xlsx",
+    "zipValid": true,
+    "sheets": [
+      "Contactos",
+      "Identificaciones adicionales"
+    ],
+    "bytes": 7569
+  },
+  {
+    "file": "mobile-dark-template.xlsx",
+    "zipValid": true,
+    "sheets": [
+      "Contactos",
+      "Identificaciones adicionales"
+    ],
+    "bytes": 7430
+  },
+  {
+    "file": "mobile-light-export.xlsx",
+    "zipValid": true,
+    "sheets": [
+      "Contactos",
+      "Identificaciones adicionales"
+    ],
+    "bytes": 7561
+  },
+  {
+    "file": "mobile-light-rejections.xlsx",
+    "zipValid": true,
+    "sheets": [
+      "Contactos",
+      "Identificaciones adicionales"
+    ],
+    "bytes": 7569
+  },
+  {
+    "file": "mobile-light-template.xlsx",
+    "zipValid": true,
+    "sheets": [
+      "Contactos",
+      "Identificaciones adicionales"
+    ],
+    "bytes": 7430
+  },
+  {
+    "file": "retried-export.xlsx",
+    "zipValid": true,
+    "sheets": [
+      "Contactos",
+      "Identificaciones adicionales"
+    ],
+    "bytes": 7561
+  },
+  {
+    "file": "tablet-dark-export.xlsx",
+    "zipValid": true,
+    "sheets": [
+      "Contactos",
+      "Identificaciones adicionales"
+    ],
+    "bytes": 7561
+  },
+  {
+    "file": "tablet-dark-rejections.xlsx",
+    "zipValid": true,
+    "sheets": [
+      "Contactos",
+      "Identificaciones adicionales"
+    ],
+    "bytes": 7569
+  },
+  {
+    "file": "tablet-dark-template.xlsx",
+    "zipValid": true,
+    "sheets": [
+      "Contactos",
+      "Identificaciones adicionales"
+    ],
+    "bytes": 7430
+  },
+  {
+    "file": "tablet-light-export.xlsx",
+    "zipValid": true,
+    "sheets": [
+      "Contactos",
+      "Identificaciones adicionales"
+    ],
+    "bytes": 7561
+  },
+  {
+    "file": "tablet-light-rejections.xlsx",
+    "zipValid": true,
+    "sheets": [
+      "Contactos",
+      "Identificaciones adicionales"
+    ],
+    "bytes": 7569
+  },
+  {
+    "file": "tablet-light-template.xlsx",
+    "zipValid": true,
+    "sheets": [
+      "Contactos",
+      "Identificaciones adicionales"
+    ],
+    "bytes": 7430
+  }
+]

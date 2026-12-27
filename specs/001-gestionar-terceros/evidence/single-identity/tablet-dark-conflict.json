@@ -1,0 +1,11 @@
+{
+  "screenshot": "tablet-dark-conflict.png",
+  "viewport": {
+    "width": 768,
+    "height": 1024
+  },
+  "theme": "dark",
+  "path": "/third-parties?vista=directorio&tercero=3a8ff4a5-4574-4fd9-a0a2-000000000100&panel=edicion&seccion=historial&historialPagina=1&organizacionEstructura=all&q=Comercializadora&status=active&page=1&pageSize=25",
+  "overflow": false,
+  "result": "PASS"
+}

@@ -1,0 +1,11 @@
+{
+  "screenshot": "mobile-dark-import-prepare.png",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "theme": "dark",
+  "path": "/third-parties?vista=importacion&revisionPagina=1&organizacionEstructura=all&status=active&page=1&pageSize=25",
+  "overflow": false,
+  "result": "PASS"
+}

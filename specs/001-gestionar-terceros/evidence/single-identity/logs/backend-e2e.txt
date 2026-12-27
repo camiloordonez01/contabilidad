@@ -1,0 +1,10 @@
+Running one project: e2e
+(node:21168) ExperimentalWarning: VM Modules is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+Test Suites: 12 passed, 12 total
+Tests:       134 passed, 134 total
+Snapshots:   0 total
+Time:        65.49 s, estimated 105 s
+Ran all test suites matching ..
+Test results written to: ..\specs\001-gestionar-terceros\evidence\single-identity\logs\backend-e2e.json

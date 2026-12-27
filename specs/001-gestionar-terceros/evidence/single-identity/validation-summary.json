@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-26",
+  "node": "24.18.1",
+  "backend": {
+    "backend-unit-architecture": 351,
+    "backend-integration": 136,
+    "backend-e2e": 134
+  },
+  "frontendUnit": 54,
+  "browserBase": {
+    "passed": 41,
+    "skipped": 5
+  },
+  "browserWithRealBackend": 5,
+  "nativeZoom": 1,
+  "layoutRecheck": 12,
+  "captures": 130,
+  "overflowFailures": 0,
+  "tasksCompleted": 51,
+  "hooks": "No .specify/extensions.yml",
+  "deployed": false,
+  "humanUsabilityStudy": "SC-001 and SC-002 not measured with participants"
+}

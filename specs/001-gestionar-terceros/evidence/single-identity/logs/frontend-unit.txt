@@ -1,0 +1,9 @@
+
+ RUN  v5.1.0 C:/Users/camilo/Documents/Proyectos/personales/contabilidad/frontend
+
+
+ Test Files  12 passed (12)
+      Tests  54 passed (54)
+   Start at  16:19:34
+   Duration  15.03s (environment 49%, setup 18%, tests 17%, import 14%, transform 1%)
+

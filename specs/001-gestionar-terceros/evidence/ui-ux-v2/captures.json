@@ -1,0 +1,1496 @@
+[
+  {
+    "file": "captures/AX02-legal-multiple-documents.png",
+    "width": 1280,
+    "height": 720,
+    "bytes": 100281
+  },
+  {
+    "file": "captures/AX09-storage-blocked.png",
+    "width": 1280,
+    "height": 720,
+    "bytes": 55494
+  },
+  {
+    "file": "captures/desktop-dark-AX01-directory.png",
+    "width": 1440,
+    "height": 900,
+    "bytes": 137353
+  },
+  {
+    "file": "captures/desktop-dark-AX02-create-validation.png",
+    "width": 1440,
+    "height": 900,
+    "bytes": 116037
+  },
+  {
+    "file": "captures/desktop-dark-AX03-detail.png",
+    "width": 1440,
+    "height": 900,
+    "bytes": 85813
+  },
+  {
+    "file": "captures/desktop-dark-AX03-edit-conflict.png",
+    "width": 1440,
+    "height": 900,
+    "bytes": 131830
+  },
+  {
+    "file": "captures/desktop-dark-AX04-history.png",
+    "width": 1440,
+    "height": 900,
+    "bytes": 92278
+  },
+  {
+    "file": "captures/desktop-dark-AX05-category-confirm.png",
+    "width": 1440,
+    "height": 900,
+    "bytes": 99380
+  },
+  {
+    "file": "captures/desktop-dark-AX05-status.png",
+    "width": 1440,
+    "height": 900,
+    "bytes": 116734
+  },
+  {
+    "file": "captures/desktop-dark-AX06-categories.png",
+    "width": 1440,
+    "height": 900,
+    "bytes": 81248
+  },
+  {
+    "file": "captures/desktop-dark-AX06-category-editor.png",
+    "width": 1440,
+    "height": 900,
+    "bytes": 86366
+  },
+  {
+    "file": "captures/desktop-dark-AX06-deep-tree.png",
+    "width": 1440,
+    "height": 900,
+    "bytes": 94382
+  },
+  {
+    "file": "captures/desktop-dark-AX06-disabled-branch.png",
+    "width": 1440,
+    "height": 900,
+    "bytes": 83206
+  },
+  {
+    "file": "captures/desktop-dark-AX06-reactivated-leaf.png",
+    "width": 1440,
+    "height": 900,
+    "bytes": 82092
+  },
+  {
+    "file": "captures/desktop-dark-AX07-label-conflict.png",
+    "width": 1440,
+    "height": 900,
+    "bytes": 68723
+  },
+  {
+    "file": "captures/desktop-dark-AX07-labels.png",
+    "width": 1440,
+    "height": 900,
+    "bytes": 60721
+  },
+  {
+    "file": "captures/desktop-dark-AX08-confirm.png",
+    "width": 1440,
+    "height": 900,
+    "bytes": 93285
+  },
+  {
+    "file": "captures/desktop-dark-AX08-prepare.png",
+    "width": 1440,
+    "height": 900,
+    "bytes": 71382
+  },
+  {
+    "file": "captures/desktop-dark-AX08-review.png",
+    "width": 1440,
+    "height": 900,
+    "bytes": 87650
+  },
+  {
+    "file": "captures/desktop-dark-AX09-result.png",
+    "width": 1440,
+    "height": 900,
+    "bytes": 73427
+  },
+  {
+    "file": "captures/desktop-dark-AX09-resume.png",
+    "width": 1440,
+    "height": 900,
+    "bytes": 86365
+  },
+  {
+    "file": "captures/desktop-dark-AX10-export.png",
+    "width": 1440,
+    "height": 900,
+    "bytes": 129196
+  },
+  {
+    "file": "captures/desktop-dark-v2-category-table.png",
+    "width": 1440,
+    "height": 900,
+    "bytes": 81260
+  },
+  {
+    "file": "captures/desktop-dark-v2-directory.png",
+    "width": 1440,
+    "height": 900,
+    "bytes": 137879
+  },
+  {
+    "file": "captures/desktop-dark-v2-edit-assignment-removal.png",
+    "width": 1440,
+    "height": 900,
+    "bytes": 127019
+  },
+  {
+    "file": "captures/desktop-dark-v2-labels.png",
+    "width": 1440,
+    "height": 900,
+    "bytes": 60721
+  },
+  {
+    "file": "captures/desktop-dark-v2-step1.png",
+    "width": 1440,
+    "height": 900,
+    "bytes": 142032
+  },
+  {
+    "file": "captures/desktop-dark-v2-step2-documents.png",
+    "width": 1440,
+    "height": 900,
+    "bytes": 132959
+  },
+  {
+    "file": "captures/desktop-dark-v2-step3-related-person.png",
+    "width": 1440,
+    "height": 900,
+    "bytes": 143272
+  },
+  {
+    "file": "captures/desktop-dark-v2-step4-review.png",
+    "width": 1440,
+    "height": 900,
+    "bytes": 152152
+  },
+  {
+    "file": "captures/desktop-light-AX01-directory.png",
+    "width": 1440,
+    "height": 900,
+    "bytes": 139914
+  },
+  {
+    "file": "captures/desktop-light-AX02-create-validation.png",
+    "width": 1440,
+    "height": 900,
+    "bytes": 116613
+  },
+  {
+    "file": "captures/desktop-light-AX03-detail.png",
+    "width": 1440,
+    "height": 900,
+    "bytes": 88715
+  },
+  {
+    "file": "captures/desktop-light-AX03-edit-conflict.png",
+    "width": 1440,
+    "height": 900,
+    "bytes": 133788
+  },
+  {
+    "file": "captures/desktop-light-AX04-history.png",
+    "width": 1440,
+    "height": 900,
+    "bytes": 95524
+  },
+  {
+    "file": "captures/desktop-light-AX05-category-confirm.png",
+    "width": 1440,
+    "height": 900,
+    "bytes": 98802
+  },
+  {
+    "file": "captures/desktop-light-AX05-status.png",
+    "width": 1440,
+    "height": 900,
+    "bytes": 120591
+  },
+  {
+    "file": "captures/desktop-light-AX06-categories.png",
+    "width": 1440,
+    "height": 900,
+    "bytes": 80329
+  },
+  {
+    "file": "captures/desktop-light-AX06-category-editor.png",
+    "width": 1440,
+    "height": 900,
+    "bytes": 86721
+  },
+  {
+    "file": "captures/desktop-light-AX06-deep-tree.png",
+    "width": 1440,
+    "height": 900,
+    "bytes": 92990
+  },
+  {
+    "file": "captures/desktop-light-AX06-disabled-branch.png",
+    "width": 1440,
+    "height": 900,
+    "bytes": 82698
+  },
+  {
+    "file": "captures/desktop-light-AX06-reactivated-leaf.png",
+    "width": 1440,
+    "height": 900,
+    "bytes": 81434
+  },
+  {
+    "file": "captures/desktop-light-AX07-label-conflict.png",
+    "width": 1440,
+    "height": 900,
+    "bytes": 69799
+  },
+  {
+    "file": "captures/desktop-light-AX07-labels.png",
+    "width": 1440,
+    "height": 900,
+    "bytes": 60044
+  },
+  {
+    "file": "captures/desktop-light-AX08-confirm.png",
+    "width": 1440,
+    "height": 900,
+    "bytes": 95317
+  },
+  {
+    "file": "captures/desktop-light-AX08-prepare.png",
+    "width": 1440,
+    "height": 900,
+    "bytes": 72239
+  },
+  {
+    "file": "captures/desktop-light-AX08-review.png",
+    "width": 1440,
+    "height": 900,
+    "bytes": 88571
+  },
+  {
+    "file": "captures/desktop-light-AX09-result.png",
+    "width": 1440,
+    "height": 900,
+    "bytes": 73078
+  },
+  {
+    "file": "captures/desktop-light-AX09-resume.png",
+    "width": 1440,
+    "height": 900,
+    "bytes": 87176
+  },
+  {
+    "file": "captures/desktop-light-AX10-export.png",
+    "width": 1440,
+    "height": 900,
+    "bytes": 131469
+  },
+  {
+    "file": "captures/desktop-light-v2-category-table.png",
+    "width": 1440,
+    "height": 900,
+    "bytes": 80334
+  },
+  {
+    "file": "captures/desktop-light-v2-directory.png",
+    "width": 1440,
+    "height": 900,
+    "bytes": 140466
+  },
+  {
+    "file": "captures/desktop-light-v2-edit-assignment-removal.png",
+    "width": 1440,
+    "height": 900,
+    "bytes": 127434
+  },
+  {
+    "file": "captures/desktop-light-v2-labels.png",
+    "width": 1440,
+    "height": 900,
+    "bytes": 60044
+  },
+  {
+    "file": "captures/desktop-light-v2-step1.png",
+    "width": 1440,
+    "height": 900,
+    "bytes": 144261
+  },
+  {
+    "file": "captures/desktop-light-v2-step2-documents.png",
+    "width": 1440,
+    "height": 900,
+    "bytes": 134403
+  },
+  {
+    "file": "captures/desktop-light-v2-step3-related-person.png",
+    "width": 1440,
+    "height": 900,
+    "bytes": 144562
+  },
+  {
+    "file": "captures/desktop-light-v2-step4-review.png",
+    "width": 1440,
+    "height": 900,
+    "bytes": 153458
+  },
+  {
+    "file": "captures/mobile-dark-AX01-directory.png",
+    "width": 390,
+    "height": 844,
+    "bytes": 51206
+  },
+  {
+    "file": "captures/mobile-dark-AX02-create-validation.png",
+    "width": 390,
+    "height": 844,
+    "bytes": 36219
+  },
+  {
+    "file": "captures/mobile-dark-AX03-detail.png",
+    "width": 390,
+    "height": 844,
+    "bytes": 55976
+  },
+  {
+    "file": "captures/mobile-dark-AX03-edit-conflict.png",
+    "width": 390,
+    "height": 844,
+    "bytes": 46086
+  },
+  {
+    "file": "captures/mobile-dark-AX04-history.png",
+    "width": 390,
+    "height": 844,
+    "bytes": 59348
+  },
+  {
+    "file": "captures/mobile-dark-AX05-category-confirm.png",
+    "width": 390,
+    "height": 844,
+    "bytes": 47763
+  },
+  {
+    "file": "captures/mobile-dark-AX05-status.png",
+    "width": 390,
+    "height": 844,
+    "bytes": 58219
+  },
+  {
+    "file": "captures/mobile-dark-AX06-categories.png",
+    "width": 390,
+    "height": 844,
+    "bytes": 34494
+  },
+  {
+    "file": "captures/mobile-dark-AX06-category-editor.png",
+    "width": 390,
+    "height": 844,
+    "bytes": 33019
+  },
+  {
+    "file": "captures/mobile-dark-AX06-deep-tree.png",
+    "width": 390,
+    "height": 844,
+    "bytes": 41984
+  },
+  {
+    "file": "captures/mobile-dark-AX06-disabled-branch.png",
+    "width": 390,
+    "height": 844,
+    "bytes": 46820
+  },
+  {
+    "file": "captures/mobile-dark-AX06-reactivated-leaf.png",
+    "width": 390,
+    "height": 844,
+    "bytes": 45959
+  },
+  {
+    "file": "captures/mobile-dark-AX07-label-conflict.png",
+    "width": 390,
+    "height": 844,
+    "bytes": 26400
+  },
+  {
+    "file": "captures/mobile-dark-AX07-labels.png",
+    "width": 390,
+    "height": 844,
+    "bytes": 25059
+  },
+  {
+    "file": "captures/mobile-dark-AX08-confirm.png",
+    "width": 390,
+    "height": 844,
+    "bytes": 45366
+  },
+  {
+    "file": "captures/mobile-dark-AX08-prepare.png",
+    "width": 390,
+    "height": 844,
+    "bytes": 47456
+  },
+  {
+    "file": "captures/mobile-dark-AX08-review.png",
+    "width": 390,
+    "height": 844,
+    "bytes": 52892
+  },
+  {
+    "file": "captures/mobile-dark-AX09-result.png",
+    "width": 390,
+    "height": 844,
+    "bytes": 38304
+  },
+  {
+    "file": "captures/mobile-dark-AX09-resume.png",
+    "width": 390,
+    "height": 844,
+    "bytes": 53585
+  },
+  {
+    "file": "captures/mobile-dark-AX10-export.png",
+    "width": 390,
+    "height": 844,
+    "bytes": 52850
+  },
+  {
+    "file": "captures/mobile-dark-v2-category-table.png",
+    "width": 390,
+    "height": 844,
+    "bytes": 34605
+  },
+  {
+    "file": "captures/mobile-dark-v2-directory.png",
+    "width": 390,
+    "height": 844,
+    "bytes": 51170
+  },
+  {
+    "file": "captures/mobile-dark-v2-edit-assignment-removal.png",
+    "width": 390,
+    "height": 844,
+    "bytes": 42848
+  },
+  {
+    "file": "captures/mobile-dark-v2-labels.png",
+    "width": 390,
+    "height": 844,
+    "bytes": 25059
+  },
+  {
+    "file": "captures/mobile-dark-v2-step1.png",
+    "width": 390,
+    "height": 844,
+    "bytes": 39506
+  },
+  {
+    "file": "captures/mobile-dark-v2-step2-documents.png",
+    "width": 390,
+    "height": 844,
+    "bytes": 48036
+  },
+  {
+    "file": "captures/mobile-dark-v2-step3-related-person.png",
+    "width": 390,
+    "height": 844,
+    "bytes": 37862
+  },
+  {
+    "file": "captures/mobile-dark-v2-step4-review.png",
+    "width": 390,
+    "height": 844,
+    "bytes": 57823
+  },
+  {
+    "file": "captures/mobile-light-AX01-directory.png",
+    "width": 390,
+    "height": 844,
+    "bytes": 48917
+  },
+  {
+    "file": "captures/mobile-light-AX02-create-validation.png",
+    "width": 390,
+    "height": 844,
+    "bytes": 35771
+  },
+  {
+    "file": "captures/mobile-light-AX03-detail.png",
+    "width": 390,
+    "height": 844,
+    "bytes": 57711
+  },
+  {
+    "file": "captures/mobile-light-AX03-edit-conflict.png",
+    "width": 390,
+    "height": 844,
+    "bytes": 45541
+  },
+  {
+    "file": "captures/mobile-light-AX04-history.png",
+    "width": 390,
+    "height": 844,
+    "bytes": 60368
+  },
+  {
+    "file": "captures/mobile-light-AX05-category-confirm.png",
+    "width": 390,
+    "height": 844,
+    "bytes": 47937
+  },
+  {
+    "file": "captures/mobile-light-AX05-status.png",
+    "width": 390,
+    "height": 844,
+    "bytes": 59252
+  },
+  {
+    "file": "captures/mobile-light-AX06-categories.png",
+    "width": 390,
+    "height": 844,
+    "bytes": 33433
+  },
+  {
+    "file": "captures/mobile-light-AX06-category-editor.png",
+    "width": 390,
+    "height": 844,
+    "bytes": 32528
+  },
+  {
+    "file": "captures/mobile-light-AX06-deep-tree.png",
+    "width": 390,
+    "height": 844,
+    "bytes": 34927
+  },
+  {
+    "file": "captures/mobile-light-AX06-disabled-branch.png",
+    "width": 390,
+    "height": 844,
+    "bytes": 45780
+  },
+  {
+    "file": "captures/mobile-light-AX06-reactivated-leaf.png",
+    "width": 390,
+    "height": 844,
+    "bytes": 44684
+  },
+  {
+    "file": "captures/mobile-light-AX07-label-conflict.png",
+    "width": 390,
+    "height": 844,
+    "bytes": 25944
+  },
+  {
+    "file": "captures/mobile-light-AX07-labels.png",
+    "width": 390,
+    "height": 844,
+    "bytes": 24080
+  },
+  {
+    "file": "captures/mobile-light-AX08-confirm.png",
+    "width": 390,
+    "height": 844,
+    "bytes": 46061
+  },
+  {
+    "file": "captures/mobile-light-AX08-prepare.png",
+    "width": 390,
+    "height": 844,
+    "bytes": 46347
+  },
+  {
+    "file": "captures/mobile-light-AX08-review.png",
+    "width": 390,
+    "height": 844,
+    "bytes": 52023
+  },
+  {
+    "file": "captures/mobile-light-AX09-result.png",
+    "width": 390,
+    "height": 844,
+    "bytes": 36842
+  },
+  {
+    "file": "captures/mobile-light-AX09-resume.png",
+    "width": 390,
+    "height": 844,
+    "bytes": 38820
+  },
+  {
+    "file": "captures/mobile-light-AX10-export.png",
+    "width": 390,
+    "height": 844,
+    "bytes": 51230
+  },
+  {
+    "file": "captures/mobile-light-v2-category-table.png",
+    "width": 390,
+    "height": 844,
+    "bytes": 33433
+  },
+  {
+    "file": "captures/mobile-light-v2-directory.png",
+    "width": 390,
+    "height": 844,
+    "bytes": 48917
+  },
+  {
+    "file": "captures/mobile-light-v2-edit-assignment-removal.png",
+    "width": 390,
+    "height": 844,
+    "bytes": 42276
+  },
+  {
+    "file": "captures/mobile-light-v2-labels.png",
+    "width": 390,
+    "height": 844,
+    "bytes": 24080
+  },
+  {
+    "file": "captures/mobile-light-v2-step1.png",
+    "width": 390,
+    "height": 844,
+    "bytes": 39110
+  },
+  {
+    "file": "captures/mobile-light-v2-step2-documents.png",
+    "width": 390,
+    "height": 844,
+    "bytes": 47407
+  },
+  {
+    "file": "captures/mobile-light-v2-step3-related-person.png",
+    "width": 390,
+    "height": 844,
+    "bytes": 37360
+  },
+  {
+    "file": "captures/mobile-light-v2-step4-review.png",
+    "width": 390,
+    "height": 844,
+    "bytes": 57114
+  },
+  {
+    "file": "captures/reflow-320-create.png",
+    "width": 320,
+    "height": 844,
+    "bytes": 49116
+  },
+  {
+    "file": "captures/reflow-320-directory.png",
+    "width": 320,
+    "height": 844,
+    "bytes": 46154
+  },
+  {
+    "file": "captures/reflow-320-tree-dark.png",
+    "width": 320,
+    "height": 844,
+    "bytes": 36336
+  },
+  {
+    "file": "captures/reflow-320-tree-light.png",
+    "width": 320,
+    "height": 844,
+    "bytes": 34711
+  },
+  {
+    "file": "captures/states-1440-dark-directory-error.png",
+    "width": 1440,
+    "height": 900,
+    "bytes": 63199
+  },
+  {
+    "file": "captures/states-1440-dark-export-error.png",
+    "width": 1440,
+    "height": 900,
+    "bytes": 130848
+  },
+  {
+    "file": "captures/states-1440-dark-filtered-empty.png",
+    "width": 1440,
+    "height": 900,
+    "bytes": 72944
+  },
+  {
+    "file": "captures/states-1440-dark-identity-conflict.png",
+    "width": 1440,
+    "height": 900,
+    "bytes": 128173
+  },
+  {
+    "file": "captures/states-1440-dark-import-5001.png",
+    "width": 1440,
+    "height": 900,
+    "bytes": 87710
+  },
+  {
+    "file": "captures/states-1440-dark-import-missing-sheet.png",
+    "width": 1440,
+    "height": 900,
+    "bytes": 85101
+  },
+  {
+    "file": "captures/states-1440-dark-import-permission-revoked.png",
+    "width": 1440,
+    "height": 900,
+    "bytes": 10998
+  },
+  {
+    "file": "captures/states-1440-dark-import-poll-error.png",
+    "width": 1440,
+    "height": 900,
+    "bytes": 83932
+  },
+  {
+    "file": "captures/states-1440-dark-import-recoverable.png",
+    "width": 1440,
+    "height": 900,
+    "bytes": 84978
+  },
+  {
+    "file": "captures/states-1440-dark-import-zero-valid.png",
+    "width": 1440,
+    "height": 900,
+    "bytes": 86455
+  },
+  {
+    "file": "captures/states-1440-dark-loading.png",
+    "width": 1440,
+    "height": 900,
+    "bytes": 60677
+  },
+  {
+    "file": "captures/states-1440-dark-permission-revoked.png",
+    "width": 1440,
+    "height": 900,
+    "bytes": 10998
+  },
+  {
+    "file": "captures/states-1440-dark-server-validation.png",
+    "width": 1440,
+    "height": 900,
+    "bytes": 147461
+  },
+  {
+    "file": "captures/states-1440-dark-taxonomy-error.png",
+    "width": 1440,
+    "height": 900,
+    "bytes": 38407
+  },
+  {
+    "file": "captures/states-1440-dark-taxonomy-field-conflict.png",
+    "width": 1440,
+    "height": 900,
+    "bytes": 68723
+  },
+  {
+    "file": "captures/states-1440-dark-taxonomy-loading.png",
+    "width": 1440,
+    "height": 900,
+    "bytes": 39564
+  },
+  {
+    "file": "captures/states-1440-light-directory-error.png",
+    "width": 1440,
+    "height": 900,
+    "bytes": 62375
+  },
+  {
+    "file": "captures/states-1440-light-export-error.png",
+    "width": 1440,
+    "height": 900,
+    "bytes": 132472
+  },
+  {
+    "file": "captures/states-1440-light-filtered-empty.png",
+    "width": 1440,
+    "height": 900,
+    "bytes": 71758
+  },
+  {
+    "file": "captures/states-1440-light-identity-conflict.png",
+    "width": 1440,
+    "height": 900,
+    "bytes": 130001
+  },
+  {
+    "file": "captures/states-1440-light-import-5001.png",
+    "width": 1440,
+    "height": 900,
+    "bytes": 87903
+  },
+  {
+    "file": "captures/states-1440-light-import-missing-sheet.png",
+    "width": 1440,
+    "height": 900,
+    "bytes": 85370
+  },
+  {
+    "file": "captures/states-1440-light-import-permission-revoked.png",
+    "width": 1440,
+    "height": 900,
+    "bytes": 11007
+  },
+  {
+    "file": "captures/states-1440-light-import-poll-error.png",
+    "width": 1440,
+    "height": 900,
+    "bytes": 84814
+  },
+  {
+    "file": "captures/states-1440-light-import-recoverable.png",
+    "width": 1440,
+    "height": 900,
+    "bytes": 85370
+  },
+  {
+    "file": "captures/states-1440-light-import-zero-valid.png",
+    "width": 1440,
+    "height": 900,
+    "bytes": 86586
+  },
+  {
+    "file": "captures/states-1440-light-loading.png",
+    "width": 1440,
+    "height": 900,
+    "bytes": 60507
+  },
+  {
+    "file": "captures/states-1440-light-permission-revoked.png",
+    "width": 1440,
+    "height": 900,
+    "bytes": 11007
+  },
+  {
+    "file": "captures/states-1440-light-server-validation.png",
+    "width": 1440,
+    "height": 900,
+    "bytes": 148949
+  },
+  {
+    "file": "captures/states-1440-light-taxonomy-error.png",
+    "width": 1440,
+    "height": 900,
+    "bytes": 38480
+  },
+  {
+    "file": "captures/states-1440-light-taxonomy-field-conflict.png",
+    "width": 1440,
+    "height": 900,
+    "bytes": 69799
+  },
+  {
+    "file": "captures/states-1440-light-taxonomy-loading.png",
+    "width": 1440,
+    "height": 900,
+    "bytes": 39921
+  },
+  {
+    "file": "captures/states-390-dark-directory-error.png",
+    "width": 390,
+    "height": 844,
+    "bytes": 43031
+  },
+  {
+    "file": "captures/states-390-dark-export-error.png",
+    "width": 390,
+    "height": 844,
+    "bytes": 53603
+  },
+  {
+    "file": "captures/states-390-dark-filtered-empty.png",
+    "width": 390,
+    "height": 844,
+    "bytes": 46763
+  },
+  {
+    "file": "captures/states-390-dark-identity-conflict.png",
+    "width": 390,
+    "height": 844,
+    "bytes": 48668
+  },
+  {
+    "file": "captures/states-390-dark-import-5001.png",
+    "width": 390,
+    "height": 844,
+    "bytes": 47841
+  },
+  {
+    "file": "captures/states-390-dark-import-missing-sheet.png",
+    "width": 390,
+    "height": 844,
+    "bytes": 49189
+  },
+  {
+    "file": "captures/states-390-dark-import-permission-revoked.png",
+    "width": 390,
+    "height": 844,
+    "bytes": 7808
+  },
+  {
+    "file": "captures/states-390-dark-import-poll-error.png",
+    "width": 390,
+    "height": 844,
+    "bytes": 53697
+  },
+  {
+    "file": "captures/states-390-dark-import-recoverable.png",
+    "width": 390,
+    "height": 844,
+    "bytes": 46377
+  },
+  {
+    "file": "captures/states-390-dark-import-zero-valid.png",
+    "width": 390,
+    "height": 844,
+    "bytes": 54001
+  },
+  {
+    "file": "captures/states-390-dark-loading.png",
+    "width": 390,
+    "height": 844,
+    "bytes": 40567
+  },
+  {
+    "file": "captures/states-390-dark-permission-revoked.png",
+    "width": 390,
+    "height": 844,
+    "bytes": 7808
+  },
+  {
+    "file": "captures/states-390-dark-server-validation.png",
+    "width": 390,
+    "height": 844,
+    "bytes": 47819
+  },
+  {
+    "file": "captures/states-390-dark-taxonomy-error.png",
+    "width": 390,
+    "height": 844,
+    "bytes": 16095
+  },
+  {
+    "file": "captures/states-390-dark-taxonomy-field-conflict.png",
+    "width": 390,
+    "height": 844,
+    "bytes": 26400
+  },
+  {
+    "file": "captures/states-390-dark-taxonomy-loading.png",
+    "width": 390,
+    "height": 844,
+    "bytes": 17301
+  },
+  {
+    "file": "captures/states-390-light-directory-error.png",
+    "width": 390,
+    "height": 844,
+    "bytes": 40827
+  },
+  {
+    "file": "captures/states-390-light-export-error.png",
+    "width": 390,
+    "height": 844,
+    "bytes": 51329
+  },
+  {
+    "file": "captures/states-390-light-filtered-empty.png",
+    "width": 390,
+    "height": 844,
+    "bytes": 44350
+  },
+  {
+    "file": "captures/states-390-light-identity-conflict.png",
+    "width": 390,
+    "height": 844,
+    "bytes": 48217
+  },
+  {
+    "file": "captures/states-390-light-import-5001.png",
+    "width": 390,
+    "height": 844,
+    "bytes": 46052
+  },
+  {
+    "file": "captures/states-390-light-import-missing-sheet.png",
+    "width": 390,
+    "height": 844,
+    "bytes": 47373
+  },
+  {
+    "file": "captures/states-390-light-import-permission-revoked.png",
+    "width": 390,
+    "height": 844,
+    "bytes": 7812
+  },
+  {
+    "file": "captures/states-390-light-import-poll-error.png",
+    "width": 390,
+    "height": 844,
+    "bytes": 53270
+  },
+  {
+    "file": "captures/states-390-light-import-recoverable.png",
+    "width": 390,
+    "height": 844,
+    "bytes": 44565
+  },
+  {
+    "file": "captures/states-390-light-import-zero-valid.png",
+    "width": 390,
+    "height": 844,
+    "bytes": 52500
+  },
+  {
+    "file": "captures/states-390-light-loading.png",
+    "width": 390,
+    "height": 844,
+    "bytes": 38752
+  },
+  {
+    "file": "captures/states-390-light-permission-revoked.png",
+    "width": 390,
+    "height": 844,
+    "bytes": 7812
+  },
+  {
+    "file": "captures/states-390-light-server-validation.png",
+    "width": 390,
+    "height": 844,
+    "bytes": 47257
+  },
+  {
+    "file": "captures/states-390-light-taxonomy-error.png",
+    "width": 390,
+    "height": 844,
+    "bytes": 15075
+  },
+  {
+    "file": "captures/states-390-light-taxonomy-field-conflict.png",
+    "width": 390,
+    "height": 844,
+    "bytes": 25944
+  },
+  {
+    "file": "captures/states-390-light-taxonomy-loading.png",
+    "width": 390,
+    "height": 844,
+    "bytes": 16704
+  },
+  {
+    "file": "captures/states-404-recoverable.png",
+    "width": 1440,
+    "height": 900,
+    "bytes": 41419
+  },
+  {
+    "file": "captures/states-access-revoked.png",
+    "width": 1280,
+    "height": 720,
+    "bytes": 9338
+  },
+  {
+    "file": "captures/states-directory-error.png",
+    "width": 1280,
+    "height": 720,
+    "bytes": 61009
+  },
+  {
+    "file": "captures/states-export-error.png",
+    "width": 1280,
+    "height": 720,
+    "bytes": 94638
+  },
+  {
+    "file": "captures/states-import-5001.png",
+    "width": 1280,
+    "height": 720,
+    "bytes": 72390
+  },
+  {
+    "file": "captures/states-import-poll-error.png",
+    "width": 1280,
+    "height": 720,
+    "bytes": 69002
+  },
+  {
+    "file": "captures/states-import-zero-valid.png",
+    "width": 1280,
+    "height": 720,
+    "bytes": 73204
+  },
+  {
+    "file": "captures/tablet-dark-AX01-directory.png",
+    "width": 768,
+    "height": 1024,
+    "bytes": 88208
+  },
+  {
+    "file": "captures/tablet-dark-AX02-create-validation.png",
+    "width": 768,
+    "height": 1024,
+    "bytes": 81371
+  },
+  {
+    "file": "captures/tablet-dark-AX03-detail.png",
+    "width": 768,
+    "height": 1024,
+    "bytes": 91770
+  },
+  {
+    "file": "captures/tablet-dark-AX03-edit-conflict.png",
+    "width": 768,
+    "height": 1024,
+    "bytes": 78465
+  },
+  {
+    "file": "captures/tablet-dark-AX04-history.png",
+    "width": 768,
+    "height": 1024,
+    "bytes": 86137
+  },
+  {
+    "file": "captures/tablet-dark-AX05-category-confirm.png",
+    "width": 768,
+    "height": 1024,
+    "bytes": 90162
+  },
+  {
+    "file": "captures/tablet-dark-AX05-status.png",
+    "width": 768,
+    "height": 1024,
+    "bytes": 96600
+  },
+  {
+    "file": "captures/tablet-dark-AX06-categories.png",
+    "width": 768,
+    "height": 1024,
+    "bytes": 55223
+  },
+  {
+    "file": "captures/tablet-dark-AX06-category-editor.png",
+    "width": 768,
+    "height": 1024,
+    "bytes": 50410
+  },
+  {
+    "file": "captures/tablet-dark-AX06-deep-tree.png",
+    "width": 768,
+    "height": 1024,
+    "bytes": 80706
+  },
+  {
+    "file": "captures/tablet-dark-AX06-disabled-branch.png",
+    "width": 768,
+    "height": 1024,
+    "bytes": 83249
+  },
+  {
+    "file": "captures/tablet-dark-AX06-reactivated-leaf.png",
+    "width": 768,
+    "height": 1024,
+    "bytes": 82237
+  },
+  {
+    "file": "captures/tablet-dark-AX07-label-conflict.png",
+    "width": 768,
+    "height": 1024,
+    "bytes": 43150
+  },
+  {
+    "file": "captures/tablet-dark-AX07-labels.png",
+    "width": 768,
+    "height": 1024,
+    "bytes": 46865
+  },
+  {
+    "file": "captures/tablet-dark-AX08-confirm.png",
+    "width": 768,
+    "height": 1024,
+    "bytes": 84883
+  },
+  {
+    "file": "captures/tablet-dark-AX08-prepare.png",
+    "width": 768,
+    "height": 1024,
+    "bytes": 71168
+  },
+  {
+    "file": "captures/tablet-dark-AX08-review.png",
+    "width": 768,
+    "height": 1024,
+    "bytes": 90337
+  },
+  {
+    "file": "captures/tablet-dark-AX09-result.png",
+    "width": 768,
+    "height": 1024,
+    "bytes": 70592
+  },
+  {
+    "file": "captures/tablet-dark-AX09-resume.png",
+    "width": 768,
+    "height": 1024,
+    "bytes": 88858
+  },
+  {
+    "file": "captures/tablet-dark-AX10-export.png",
+    "width": 768,
+    "height": 1024,
+    "bytes": 89425
+  },
+  {
+    "file": "captures/tablet-dark-v2-category-table.png",
+    "width": 768,
+    "height": 1024,
+    "bytes": 55234
+  },
+  {
+    "file": "captures/tablet-dark-v2-directory.png",
+    "width": 768,
+    "height": 1024,
+    "bytes": 88448
+  },
+  {
+    "file": "captures/tablet-dark-v2-edit-assignment-removal.png",
+    "width": 768,
+    "height": 1024,
+    "bytes": 76532
+  },
+  {
+    "file": "captures/tablet-dark-v2-labels.png",
+    "width": 768,
+    "height": 1024,
+    "bytes": 46877
+  },
+  {
+    "file": "captures/tablet-dark-v2-step1.png",
+    "width": 768,
+    "height": 1024,
+    "bytes": 84055
+  },
+  {
+    "file": "captures/tablet-dark-v2-step2-documents.png",
+    "width": 768,
+    "height": 1024,
+    "bytes": 76357
+  },
+  {
+    "file": "captures/tablet-dark-v2-step3-related-person.png",
+    "width": 768,
+    "height": 1024,
+    "bytes": 88994
+  },
+  {
+    "file": "captures/tablet-dark-v2-step4-review.png",
+    "width": 768,
+    "height": 1024,
+    "bytes": 89000
+  },
+  {
+    "file": "captures/tablet-light-AX01-directory.png",
+    "width": 768,
+    "height": 1024,
+    "bytes": 87188
+  },
+  {
+    "file": "captures/tablet-light-AX02-create-validation.png",
+    "width": 768,
+    "height": 1024,
+    "bytes": 81757
+  },
+  {
+    "file": "captures/tablet-light-AX03-detail.png",
+    "width": 768,
+    "height": 1024,
+    "bytes": 95024
+  },
+  {
+    "file": "captures/tablet-light-AX03-edit-conflict.png",
+    "width": 768,
+    "height": 1024,
+    "bytes": 78264
+  },
+  {
+    "file": "captures/tablet-light-AX04-history.png",
+    "width": 768,
+    "height": 1024,
+    "bytes": 88529
+  },
+  {
+    "file": "captures/tablet-light-AX05-category-confirm.png",
+    "width": 768,
+    "height": 1024,
+    "bytes": 89965
+  },
+  {
+    "file": "captures/tablet-light-AX05-status.png",
+    "width": 768,
+    "height": 1024,
+    "bytes": 99308
+  },
+  {
+    "file": "captures/tablet-light-AX06-categories.png",
+    "width": 768,
+    "height": 1024,
+    "bytes": 54955
+  },
+  {
+    "file": "captures/tablet-light-AX06-category-editor.png",
+    "width": 768,
+    "height": 1024,
+    "bytes": 50556
+  },
+  {
+    "file": "captures/tablet-light-AX06-deep-tree.png",
+    "width": 768,
+    "height": 1024,
+    "bytes": 79228
+  },
+  {
+    "file": "captures/tablet-light-AX06-disabled-branch.png",
+    "width": 768,
+    "height": 1024,
+    "bytes": 82908
+  },
+  {
+    "file": "captures/tablet-light-AX06-reactivated-leaf.png",
+    "width": 768,
+    "height": 1024,
+    "bytes": 81672
+  },
+  {
+    "file": "captures/tablet-light-AX07-label-conflict.png",
+    "width": 768,
+    "height": 1024,
+    "bytes": 43430
+  },
+  {
+    "file": "captures/tablet-light-AX07-labels.png",
+    "width": 768,
+    "height": 1024,
+    "bytes": 46859
+  },
+  {
+    "file": "captures/tablet-light-AX08-confirm.png",
+    "width": 768,
+    "height": 1024,
+    "bytes": 86495
+  },
+  {
+    "file": "captures/tablet-light-AX08-prepare.png",
+    "width": 768,
+    "height": 1024,
+    "bytes": 71301
+  },
+  {
+    "file": "captures/tablet-light-AX08-review.png",
+    "width": 768,
+    "height": 1024,
+    "bytes": 90709
+  },
+  {
+    "file": "captures/tablet-light-AX09-result.png",
+    "width": 768,
+    "height": 1024,
+    "bytes": 70261
+  },
+  {
+    "file": "captures/tablet-light-AX09-resume.png",
+    "width": 768,
+    "height": 1024,
+    "bytes": 89220
+  },
+  {
+    "file": "captures/tablet-light-AX10-export.png",
+    "width": 768,
+    "height": 1024,
+    "bytes": 88626
+  },
+  {
+    "file": "captures/tablet-light-v2-category-table.png",
+    "width": 768,
+    "height": 1024,
+    "bytes": 54967
+  },
+  {
+    "file": "captures/tablet-light-v2-directory.png",
+    "width": 768,
+    "height": 1024,
+    "bytes": 87508
+  },
+  {
+    "file": "captures/tablet-light-v2-edit-assignment-removal.png",
+    "width": 768,
+    "height": 1024,
+    "bytes": 76340
+  },
+  {
+    "file": "captures/tablet-light-v2-labels.png",
+    "width": 768,
+    "height": 1024,
+    "bytes": 46870
+  },
+  {
+    "file": "captures/tablet-light-v2-step1.png",
+    "width": 768,
+    "height": 1024,
+    "bytes": 84480
+  },
+  {
+    "file": "captures/tablet-light-v2-step2-documents.png",
+    "width": 768,
+    "height": 1024,
+    "bytes": 76687
+  },
+  {
+    "file": "captures/tablet-light-v2-step3-related-person.png",
+    "width": 768,
+    "height": 1024,
+    "bytes": 88937
+  },
+  {
+    "file": "captures/tablet-light-v2-step4-review.png",
+    "width": 768,
+    "height": 1024,
+    "bytes": 88952
+  },
+  {
+    "file": "captures/zoom-200-directory.png",
+    "width": 1440,
+    "height": 1800,
+    "bytes": 182290
+  },
+  {
+    "file": "captures/zoom-200-form-footer.png",
+    "width": 1440,
+    "height": 1800,
+    "bytes": 158627
+  },
+  {
+    "file": "captures/zoom-native-200-directory.png",
+    "width": 720,
+    "height": 450,
+    "bytes": 35325
+  },
+  {
+    "file": "captures/zoom-native-200-form-footer.png",
+    "width": 720,
+    "height": 450,
+    "bytes": 48561
+  }
+]

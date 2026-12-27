@@ -1,0 +1,11 @@
+{
+  "screenshot": "ambiguous-record.png",
+  "viewport": {
+    "width": 1280,
+    "height": 720
+  },
+  "theme": "light",
+  "path": "/third-parties?vista=directorio&tercero=3a8ff4a5-4574-4fd9-a0a2-000000000100&organizacionEstructura=all&status=active&page=1&pageSize=25",
+  "overflow": false,
+  "result": "PASS"
+}

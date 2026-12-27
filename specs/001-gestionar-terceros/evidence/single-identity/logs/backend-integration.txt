@@ -1,0 +1,10 @@
+Running one project: integration
+(node:21536) ExperimentalWarning: VM Modules is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+Test Suites: 20 passed, 20 total
+Tests:       136 passed, 136 total
+Snapshots:   0 total
+Time:        239.59 s, estimated 389 s
+Ran all test suites matching ..
+Test results written to: ..\specs\001-gestionar-terceros\evidence\single-identity\logs\backend-integration.json

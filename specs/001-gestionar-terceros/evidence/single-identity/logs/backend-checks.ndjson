@@ -1,0 +1,6 @@
+{"check":"types","exitCode":0,"time":"2026-12-26T16:25:04.7003410-05:00"}
+{"check":"lint","exitCode":0,"time":"2026-12-26T16:25:09.6766011-05:00"}
+{"check":"format","exitCode":0,"time":"2026-12-26T16:25:15.0104259-05:00"}
+{"check":"unit-architecture","exitCode":0,"time":"2026-12-26T16:25:52.1933370-05:00"}
+{"check":"build","exitCode":0,"time":"2026-12-26T16:31:08.9213886-05:00"}
+{"check":"build-tools","exitCode":0,"time":"2026-12-26T16:31:14.9312896-05:00"}

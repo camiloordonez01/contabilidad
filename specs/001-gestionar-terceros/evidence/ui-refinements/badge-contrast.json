@@ -1,0 +1,46 @@
+{
+  "light": {
+    "customer": {
+      "foreground": "#245db0",
+      "background": "#e4edff",
+      "contrast": 5.46
+    },
+    "supplier": {
+      "foreground": "#5944cd",
+      "background": "#ede9ff",
+      "contrast": 5.65
+    },
+    "employee": {
+      "foreground": "#16734a",
+      "background": "#eaf7ef",
+      "contrast": 5.31
+    },
+    "partner": {
+      "foreground": "#8a530b",
+      "background": "#fff6e5",
+      "contrast": 5.89
+    }
+  },
+  "dark": {
+    "customer": {
+      "foreground": "#99bbff",
+      "background": "#1a2c46",
+      "contrast": 7.31
+    },
+    "supplier": {
+      "foreground": "#b8adff",
+      "background": "#2d2448",
+      "contrast": 7.18
+    },
+    "employee": {
+      "foreground": "#7fdeac",
+      "background": "#173b31",
+      "contrast": 7.59
+    },
+    "partner": {
+      "foreground": "#f0c676",
+      "background": "#3d3020",
+      "contrast": 7.94
+    }
+  }
+}

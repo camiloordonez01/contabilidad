@@ -1,0 +1,11 @@
+{
+  "screenshot": "layout-tablet-light-Categorías.png",
+  "viewport": {
+    "width": 768,
+    "height": 1024
+  },
+  "theme": "light",
+  "path": "/third-parties?vista=categorias&organizacionEstructura=all&status=active&page=1&pageSize=25",
+  "overflow": false,
+  "result": "PASS"
+}

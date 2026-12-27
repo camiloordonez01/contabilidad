@@ -1,0 +1,58 @@
+[WebServer] (node:12696) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 46 tests using 2 workers
+
+(node:24300) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:23628) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok  2 [chromium] › e2e\app.spec.ts:36:1 › returns to the requested security page after login (2.4s)
+  ok  3 [chromium] › e2e\app.spec.ts:46:1 › rejects invalid credentials on the login page (2.1s)
+  ok  1 [chromium] › e2e\app.spec.ts:9:1 › restores the account on reload and synchronizes sign-out across tabs (6.5s)
+  ok  5 [chromium] › e2e\app.spec.ts:63:1 › password confirmation errors are visible before any update (2.3s)
+  -   6 [chromium] › e2e\identity-real.spec.ts:17:1 › real backend: valid login, reload, effective access and logout
+  -   7 [chromium] › e2e\identity-real.spec.ts:28:1 › real backend: invalid credentials and anonymous refresh use credentials and CORS
+  -   8 [chromium] › e2e\identity-real.spec.ts:44:1 › real backend rejects disallowed Origin before changing cookies
+  -   9 [chromium] › e2e\identity-real.spec.ts:53:1 › real backend persists profile and avatar and rotates password sessions
+  ok  4 [chromium] › e2e\app.spec.ts:55:1 › only account routes are registered (5.9s)
+  ok 10 [chromium] › e2e\navigation.spec.ts:12:1 › account links remain accessible from the user menu when the desktop sidebar is collapsed (3.0s)
+  ok 11 [chromium] › e2e\navigation.spec.ts:24:1 › mobile sidebar closes after selecting an account page (3.9s)
+  ok 12 [chromium] › e2e\theme.spec.ts:8:1 › theme persists on login after reload (3.1s)
+  ok 14 [chromium] › e2e\theme.spec.ts:31:1 › theme selection works without localStorage, including the mobile layout (1.7s)
+  ok 13 [chromium] › e2e\theme.spec.ts:17:1 › system preference responds to OS changes and explicit choice takes priority (2.7s)
+  ok 15 [chromium] › e2e\theme.spec.ts:48:1 › saved theme is applied before the application loads (318ms)
+  ok 16 [chromium] › e2e\third-parties-corrective.spec.ts:12:5 › single document errors and recovery 1440 light (10.3s)
+  ok 17 [chromium] › e2e\third-parties-corrective.spec.ts:12:5 › single document errors and recovery 1440 dark (10.3s)
+  ok 18 [chromium] › e2e\third-parties-corrective.spec.ts:12:5 › single document errors and recovery 390 light (8.9s)
+  ok 19 [chromium] › e2e\third-parties-corrective.spec.ts:12:5 › single document errors and recovery 390 dark (9.2s)
+  ok 20 [chromium] › e2e\third-parties-hierarchy.spec.ts:18:5 › AX06 rama profunda, movimiento y cascada desktop light (7.0s)
+  ok 21 [chromium] › e2e\third-parties-hierarchy.spec.ts:18:5 › AX06 rama profunda, movimiento y cascada desktop dark (6.9s)
+  ok 22 [chromium] › e2e\third-parties-hierarchy.spec.ts:18:5 › AX06 rama profunda, movimiento y cascada tablet light (6.7s)
+  ok 23 [chromium] › e2e\third-parties-hierarchy.spec.ts:18:5 › AX06 rama profunda, movimiento y cascada tablet dark (6.8s)
+  ok 24 [chromium] › e2e\third-parties-hierarchy.spec.ts:18:5 › AX06 rama profunda, movimiento y cascada mobile light (7.4s)
+  ok 25 [chromium] › e2e\third-parties-hierarchy.spec.ts:18:5 › AX06 rama profunda, movimiento y cascada mobile dark (7.0s)
+  -  27 [chromium] › e2e\third-parties-native-zoom.spec.ts:9:1 › AX11 zoom nativo 200% en Chromium con perfil aislado
+  ok 28 [chromium] › e2e\third-parties-polish.spec.ts:15:5 › shared collection, filters, keyboard and form desktop light (8.1s)
+  ok 26 [chromium] › e2e\third-parties-lifecycle.spec.ts:4:1 › directory, cancel status, conflict review and confirmed status change (10.3s)
+  ok 29 [chromium] › e2e\third-parties-polish.spec.ts:15:5 › shared collection, filters, keyboard and form desktop dark (8.9s)
+  ok 30 [chromium] › e2e\third-parties-polish.spec.ts:15:5 › shared collection, filters, keyboard and form tablet light (8.5s)
+  ok 31 [chromium] › e2e\third-parties-polish.spec.ts:15:5 › shared collection, filters, keyboard and form tablet dark (7.9s)
+  ok 32 [chromium] › e2e\third-parties-polish.spec.ts:15:5 › shared collection, filters, keyboard and form mobile light (10.9s)
+  ok 33 [chromium] › e2e\third-parties-polish.spec.ts:15:5 › shared collection, filters, keyboard and form mobile dark (9.8s)
+  ok 34 [chromium] › e2e\third-parties-recovery.spec.ts:9:1 › dirty create draft survives cancelled navigation and validates identity without creating (5.9s)
+  ok 35 [chromium] › e2e\third-parties-recovery.spec.ts:34:1 › direct missing and ambiguous records fail safely (6.4s)
+  ok 36 [chromium] › e2e\third-parties-recovery.spec.ts:48:1 › import resumes from its URL with local storage blocked and lost confirmation acknowledgement (5.9s)
+  ok 37 [chromium] › e2e\third-parties-recovery.spec.ts:77:1 › reflows to 320px and 200% CSS zoom with usable focus and scrolling (3.6s)
+  ok 38 [chromium] › e2e\third-parties-singular.spec.ts:17:5 › single identity journeys desktop light (26.4s)
+  ok 39 [chromium] › e2e\third-parties-singular.spec.ts:17:5 › single identity journeys desktop dark (25.3s)
+  ok 40 [chromium] › e2e\third-parties-singular.spec.ts:17:5 › single identity journeys tablet light (24.1s)
+  ok 41 [chromium] › e2e\third-parties-singular.spec.ts:17:5 › single identity journeys tablet dark (23.4s)
+  ok 42 [chromium] › e2e\third-parties-singular.spec.ts:17:5 › single identity journeys mobile light (27.3s)
+  ok 43 [chromium] › e2e\third-parties-singular.spec.ts:17:5 › single identity journeys mobile dark (26.6s)
+  ok 44 [chromium] › e2e\third-parties-taxonomy.spec.ts:4:1 › organizes a contact with a category branch and labels, then updates visible paths (7.8s)
+  ok 45 [chromium] › e2e\third-parties-v2.spec.ts:6:3 › legal person uses one identity shared by classifications 1440 (10.9s)
+  ok 46 [chromium] › e2e\third-parties-v2.spec.ts:6:3 › legal person uses one identity shared by classifications 390 (9.0s)
+
+  5 skipped
+  41 passed (3.3m)

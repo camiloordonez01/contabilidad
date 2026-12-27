@@ -2,3 +2,18 @@
 /secret.staging.ts
 /ssh
 /.worktrees/
+
+# Generated dependencies and build output from the application workspaces.
+node_modules/
+dist/
+build/
+coverage/
+*.log
+.env*
+!.env.example
+.DS_Store
+Thumbs.db
+*.tmp
+*.swp
+.idea/
+.vscode/

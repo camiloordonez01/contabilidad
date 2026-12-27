@@ -1,0 +1,50 @@
+Running one project: integration
+(node:21812) ExperimentalWarning: VM Modules is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+FAIL integration tests/integration/third-parties-performance.integration-spec.ts (296.28 s)
+  ● Console
+
+    console.info
+      Directory HTTP: 1000 contacts, 60 samples, p95=618.8ms
+
+      at Object.<anonymous> (tests/integration/third-parties-performance.integration-spec.ts:141:13)
+
+    console.info
+      Workbook: 5000 rows, HTTP receipt=60.8ms, worker=113430.1ms
+
+      at Object.<anonymous> (tests/integration/third-parties-performance.integration-spec.ts:301:13)
+
+    console.info
+      Workbook: confirmed 5000 contacts, all unique; repeated confirmation created zero additional contacts.
+
+      at Object.<anonymous> (tests/integration/third-parties-performance.integration-spec.ts:318:13)
+
+    console.info
+      Quickstart: 80 created / 20 rejected; three committed before pause, 77 resumed; duplicate delivery and revoked access verified.
+
+      at Object.<anonymous> (tests/integration/third-parties-performance.integration-spec.ts:490:13)
+
+  ● third-parties performance with real PostgreSQL (plan.md L23) › searches a 1,000-contact directory with p95 below 500 ms
+
+    expect(received).toBeLessThan(expected)
+
+    Expected: < 500
+    Received:   618.8221999999987
+
+      142 |       `Directory HTTP: 1000 contacts, ${durations.length} samples, p95=${p95.toFixed(1)}ms`,
+      143 |     );
+    > 144 |     expect(p95).toBeLessThan(500);
+          |                 ^
+      145 |   }, 60000);
+      146 |
+      147 |   async function importRuntime() {
+
+      at Object.<anonymous> (tests/integration/third-parties-performance.integration-spec.ts:144:17)
+
+
+Test Suites: 1 failed, 19 passed, 20 total
+Tests:       1 failed, 135 passed, 136 total
+Snapshots:   0 total
+Time:        388.807 s
+Ran all test suites matching ..
+Test results written to: ..\specs\001-gestionar-terceros\evidence\single-identity\logs\backend-integration.json

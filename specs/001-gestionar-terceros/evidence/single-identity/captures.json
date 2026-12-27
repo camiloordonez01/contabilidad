@@ -1,0 +1,1432 @@
+[
+  {
+    "screenshot": "ambiguous-record.png",
+    "viewport": {
+      "width": 1280,
+      "height": 720
+    },
+    "theme": "light",
+    "path": "/third-parties?vista=directorio&tercero=3a8ff4a5-4574-4fd9-a0a2-000000000100&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "desktop-dark-assignments.png",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "theme": "dark",
+    "path": "/third-parties?vista=directorio&tercero=3a8ff4a5-4574-4fd9-a0a2-000000000100&q=Comercializadora&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "desktop-dark-conflict.png",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "theme": "dark",
+    "path": "/third-parties?vista=directorio&tercero=3a8ff4a5-4574-4fd9-a0a2-000000000100&panel=edicion&seccion=historial&historialPagina=1&q=Comercializadora&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "desktop-dark-create.png",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "theme": "dark",
+    "path": "/third-parties?vista=directorio&panel=alta&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "desktop-dark-created.png",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "theme": "dark",
+    "path": "/third-parties?vista=directorio&tercero=3a8ff4a5-4574-4fd9-a0a2-000000000700&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "desktop-dark-detail.png",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "theme": "dark",
+    "path": "/third-parties?vista=directorio&tercero=3a8ff4a5-4574-4fd9-a0a2-000000000100&q=Comercializadora&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "desktop-dark-directory.png",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "theme": "dark",
+    "path": "/third-parties?vista=directorio&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "desktop-dark-edit.png",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "theme": "dark",
+    "path": "/third-parties?vista=directorio&tercero=3a8ff4a5-4574-4fd9-a0a2-000000000100&panel=edicion&seccion=historial&historialPagina=1&q=Comercializadora&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "desktop-dark-history.png",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "theme": "dark",
+    "path": "/third-parties?vista=directorio&tercero=3a8ff4a5-4574-4fd9-a0a2-000000000100&seccion=historial&historialPagina=1&q=Comercializadora&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "desktop-dark-import-prepare.png",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "theme": "dark",
+    "path": "/third-parties?vista=importacion&revisionPagina=1&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "desktop-dark-import-progress.png",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "theme": "dark",
+    "path": "/third-parties?vista=importacion&importacion=3a8ff4a5-4574-4fd9-a0a2-000000000009&revisionPagina=1&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "desktop-dark-import-review.png",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "theme": "dark",
+    "path": "/third-parties?vista=importacion&importacion=3a8ff4a5-4574-4fd9-a0a2-000000000009&revisionPagina=1&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "desktop-dark-status.png",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "theme": "dark",
+    "path": "/third-parties?vista=directorio&tercero=3a8ff4a5-4574-4fd9-a0a2-000000000100&seccion=historial&historialPagina=1&q=Comercializadora&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "desktop-dark-taxonomy.png",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "theme": "dark",
+    "path": "/third-parties?vista=categorias&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "desktop-light-assignments.png",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "theme": "light",
+    "path": "/third-parties?vista=directorio&tercero=3a8ff4a5-4574-4fd9-a0a2-000000000100&q=Comercializadora&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "desktop-light-conflict.png",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "theme": "light",
+    "path": "/third-parties?vista=directorio&tercero=3a8ff4a5-4574-4fd9-a0a2-000000000100&panel=edicion&seccion=historial&historialPagina=1&q=Comercializadora&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "desktop-light-create.png",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "theme": "light",
+    "path": "/third-parties?vista=directorio&panel=alta&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "desktop-light-created.png",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "theme": "light",
+    "path": "/third-parties?vista=directorio&tercero=3a8ff4a5-4574-4fd9-a0a2-000000000700&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "desktop-light-detail.png",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "theme": "light",
+    "path": "/third-parties?vista=directorio&tercero=3a8ff4a5-4574-4fd9-a0a2-000000000100&q=Comercializadora&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "desktop-light-directory.png",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "theme": "light",
+    "path": "/third-parties?vista=directorio&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "desktop-light-edit.png",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "theme": "light",
+    "path": "/third-parties?vista=directorio&tercero=3a8ff4a5-4574-4fd9-a0a2-000000000100&panel=edicion&seccion=historial&historialPagina=1&q=Comercializadora&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "desktop-light-history.png",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "theme": "light",
+    "path": "/third-parties?vista=directorio&tercero=3a8ff4a5-4574-4fd9-a0a2-000000000100&seccion=historial&historialPagina=1&q=Comercializadora&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "desktop-light-import-prepare.png",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "theme": "light",
+    "path": "/third-parties?vista=importacion&revisionPagina=1&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "desktop-light-import-progress.png",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "theme": "light",
+    "path": "/third-parties?vista=importacion&importacion=3a8ff4a5-4574-4fd9-a0a2-000000000009&revisionPagina=1&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "desktop-light-import-review.png",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "theme": "light",
+    "path": "/third-parties?vista=importacion&importacion=3a8ff4a5-4574-4fd9-a0a2-000000000009&revisionPagina=1&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "desktop-light-status.png",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "theme": "light",
+    "path": "/third-parties?vista=directorio&tercero=3a8ff4a5-4574-4fd9-a0a2-000000000100&seccion=historial&historialPagina=1&q=Comercializadora&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "desktop-light-taxonomy.png",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "theme": "light",
+    "path": "/third-parties?vista=categorias&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "layout-desktop-dark-Categorías.png",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "theme": "dark",
+    "path": "/third-parties?vista=categorias&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "layout-desktop-dark-directory.png",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "theme": "dark",
+    "path": "/third-parties?vista=directorio&status=active&classifications=%5B%22customer%22%5D&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "layout-desktop-dark-Etiquetas.png",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "theme": "dark",
+    "path": "/third-parties?vista=etiquetas&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "layout-desktop-light-Categorías.png",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "theme": "light",
+    "path": "/third-parties?vista=categorias&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "layout-desktop-light-directory.png",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "theme": "light",
+    "path": "/third-parties?vista=directorio&status=active&classifications=%5B%22customer%22%5D&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "layout-desktop-light-Etiquetas.png",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "theme": "light",
+    "path": "/third-parties?vista=etiquetas&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "layout-mobile-dark-Categorías.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "theme": "dark",
+    "path": "/third-parties?vista=categorias&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "layout-mobile-dark-directory.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "theme": "dark",
+    "path": "/third-parties?vista=directorio&status=active&classifications=%5B%22customer%22%5D&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "layout-mobile-dark-Etiquetas.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "theme": "dark",
+    "path": "/third-parties?vista=etiquetas&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "layout-mobile-light-Categorías.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "theme": "light",
+    "path": "/third-parties?vista=categorias&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "layout-mobile-light-directory.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "theme": "light",
+    "path": "/third-parties?vista=directorio&status=active&classifications=%5B%22customer%22%5D&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "layout-mobile-light-Etiquetas.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "theme": "light",
+    "path": "/third-parties?vista=etiquetas&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "layout-tablet-dark-Categorías.png",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "theme": "dark",
+    "path": "/third-parties?vista=categorias&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "layout-tablet-dark-directory.png",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "theme": "dark",
+    "path": "/third-parties?vista=directorio&status=active&classifications=%5B%22customer%22%5D&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "layout-tablet-dark-Etiquetas.png",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "theme": "dark",
+    "path": "/third-parties?vista=etiquetas&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "layout-tablet-light-Categorías.png",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "theme": "light",
+    "path": "/third-parties?vista=categorias&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "layout-tablet-light-directory.png",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "theme": "light",
+    "path": "/third-parties?vista=directorio&status=active&classifications=%5B%22customer%22%5D&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "layout-tablet-light-Etiquetas.png",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "theme": "light",
+    "path": "/third-parties?vista=etiquetas&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "legal-1440.png",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "theme": "light",
+    "path": "/third-parties?vista=directorio&panel=alta&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "legal-390.png",
+    "viewport": {
+      "width": 390,
+      "height": 900
+    },
+    "theme": "light",
+    "path": "/third-parties?vista=directorio&panel=alta&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "missing-record.png",
+    "viewport": {
+      "width": 1280,
+      "height": 720
+    },
+    "theme": "light",
+    "path": "/third-parties?vista=directorio&tercero=11111111-1111-4111-8111-111111111111&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "mobile-dark-assignments.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "theme": "dark",
+    "path": "/third-parties?vista=directorio&tercero=3a8ff4a5-4574-4fd9-a0a2-000000000100&q=Comercializadora&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "mobile-dark-conflict.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "theme": "dark",
+    "path": "/third-parties?vista=directorio&tercero=3a8ff4a5-4574-4fd9-a0a2-000000000100&panel=edicion&seccion=historial&historialPagina=1&q=Comercializadora&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "mobile-dark-create.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "theme": "dark",
+    "path": "/third-parties?vista=directorio&panel=alta&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "mobile-dark-created.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "theme": "dark",
+    "path": "/third-parties?vista=directorio&tercero=3a8ff4a5-4574-4fd9-a0a2-000000000700&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "mobile-dark-detail.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "theme": "dark",
+    "path": "/third-parties?vista=directorio&tercero=3a8ff4a5-4574-4fd9-a0a2-000000000100&q=Comercializadora&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "mobile-dark-directory.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "theme": "dark",
+    "path": "/third-parties?vista=directorio&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "mobile-dark-edit.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "theme": "dark",
+    "path": "/third-parties?vista=directorio&tercero=3a8ff4a5-4574-4fd9-a0a2-000000000100&panel=edicion&seccion=historial&historialPagina=1&q=Comercializadora&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "mobile-dark-history.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "theme": "dark",
+    "path": "/third-parties?vista=directorio&tercero=3a8ff4a5-4574-4fd9-a0a2-000000000100&seccion=historial&historialPagina=1&q=Comercializadora&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "mobile-dark-import-prepare.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "theme": "dark",
+    "path": "/third-parties?vista=importacion&revisionPagina=1&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "mobile-dark-import-progress.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "theme": "dark",
+    "path": "/third-parties?vista=importacion&importacion=3a8ff4a5-4574-4fd9-a0a2-000000000009&revisionPagina=1&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "mobile-dark-import-review.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "theme": "dark",
+    "path": "/third-parties?vista=importacion&importacion=3a8ff4a5-4574-4fd9-a0a2-000000000009&revisionPagina=1&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "mobile-dark-status.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "theme": "dark",
+    "path": "/third-parties?vista=directorio&tercero=3a8ff4a5-4574-4fd9-a0a2-000000000100&seccion=historial&historialPagina=1&q=Comercializadora&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "mobile-dark-taxonomy.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "theme": "dark",
+    "path": "/third-parties?vista=categorias&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "mobile-light-assignments.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "theme": "light",
+    "path": "/third-parties?vista=directorio&tercero=3a8ff4a5-4574-4fd9-a0a2-000000000100&q=Comercializadora&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "mobile-light-conflict.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "theme": "light",
+    "path": "/third-parties?vista=directorio&tercero=3a8ff4a5-4574-4fd9-a0a2-000000000100&panel=edicion&seccion=historial&historialPagina=1&q=Comercializadora&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "mobile-light-create.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "theme": "light",
+    "path": "/third-parties?vista=directorio&panel=alta&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "mobile-light-created.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "theme": "light",
+    "path": "/third-parties?vista=directorio&tercero=3a8ff4a5-4574-4fd9-a0a2-000000000700&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "mobile-light-detail.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "theme": "light",
+    "path": "/third-parties?vista=directorio&tercero=3a8ff4a5-4574-4fd9-a0a2-000000000100&q=Comercializadora&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "mobile-light-directory.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "theme": "light",
+    "path": "/third-parties?vista=directorio&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "mobile-light-edit.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "theme": "light",
+    "path": "/third-parties?vista=directorio&tercero=3a8ff4a5-4574-4fd9-a0a2-000000000100&panel=edicion&seccion=historial&historialPagina=1&q=Comercializadora&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "mobile-light-history.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "theme": "light",
+    "path": "/third-parties?vista=directorio&tercero=3a8ff4a5-4574-4fd9-a0a2-000000000100&seccion=historial&historialPagina=1&q=Comercializadora&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "mobile-light-import-prepare.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "theme": "light",
+    "path": "/third-parties?vista=importacion&revisionPagina=1&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "mobile-light-import-progress.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "theme": "light",
+    "path": "/third-parties?vista=importacion&importacion=3a8ff4a5-4574-4fd9-a0a2-000000000009&revisionPagina=1&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "mobile-light-import-review.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "theme": "light",
+    "path": "/third-parties?vista=importacion&importacion=3a8ff4a5-4574-4fd9-a0a2-000000000009&revisionPagina=1&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "mobile-light-status.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "theme": "light",
+    "path": "/third-parties?vista=directorio&tercero=3a8ff4a5-4574-4fd9-a0a2-000000000100&seccion=historial&historialPagina=1&q=Comercializadora&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "mobile-light-taxonomy.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "theme": "light",
+    "path": "/third-parties?vista=categorias&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "real-backend-disabled.png",
+    "viewport": {
+      "width": 1280,
+      "height": 720
+    },
+    "theme": "light",
+    "path": "/third-parties?vista=directorio&tercero=23e0714e-fb4a-4f52-9f53-b0da4bbe6807&seccion=historial&historialPagina=1&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "real-backend-replacement-history.png",
+    "viewport": {
+      "width": 1280,
+      "height": 720
+    },
+    "theme": "light",
+    "path": "/third-parties?vista=directorio&tercero=23e0714e-fb4a-4f52-9f53-b0da4bbe6807&seccion=historial&historialPagina=1&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "reflow-200-percent.png",
+    "viewport": {
+      "width": 640,
+      "height": 900
+    },
+    "theme": "light",
+    "path": "/third-parties?vista=directorio&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "reflow-import.png",
+    "viewport": {
+      "width": 640,
+      "height": 900
+    },
+    "theme": "light",
+    "path": "/third-parties?vista=importacion&revisionPagina=1&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "states-1440-dark-cancelled.png",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "theme": "dark",
+    "path": "/third-parties?vista=importacion&importacion=3a8ff4a5-4574-4fd9-a0a2-000000000009&revisionPagina=1&q=inexistente&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "states-1440-dark-directory-error.png",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "theme": "dark",
+    "path": "/third-parties?vista=directorio&q=inexistente&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "states-1440-dark-empty.png",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "theme": "dark",
+    "path": "/third-parties?vista=directorio&q=inexistente&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "states-1440-dark-forbidden.png",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "theme": "dark",
+    "path": "/third-parties?vista=importacion&importacion=3a8ff4a5-4574-4fd9-a0a2-000000000009&revisionPagina=1&q=inexistente&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "states-1440-dark-overflow.png",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "theme": "dark",
+    "path": "/third-parties?vista=importacion&revisionPagina=1&q=inexistente&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "states-1440-dark-zero-valid.png",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "theme": "dark",
+    "path": "/third-parties?vista=importacion&importacion=3a8ff4a5-4574-4fd9-a0a2-000000000009&revisionPagina=1&q=inexistente&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "states-1440-light-cancelled.png",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "theme": "light",
+    "path": "/third-parties?vista=importacion&importacion=3a8ff4a5-4574-4fd9-a0a2-000000000009&revisionPagina=1&q=inexistente&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "states-1440-light-directory-error.png",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "theme": "light",
+    "path": "/third-parties?vista=directorio&q=inexistente&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "states-1440-light-empty.png",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "theme": "light",
+    "path": "/third-parties?vista=directorio&q=inexistente&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "states-1440-light-forbidden.png",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "theme": "light",
+    "path": "/third-parties?vista=importacion&importacion=3a8ff4a5-4574-4fd9-a0a2-000000000009&revisionPagina=1&q=inexistente&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "states-1440-light-overflow.png",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "theme": "light",
+    "path": "/third-parties?vista=importacion&revisionPagina=1&q=inexistente&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "states-1440-light-zero-valid.png",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "theme": "light",
+    "path": "/third-parties?vista=importacion&importacion=3a8ff4a5-4574-4fd9-a0a2-000000000009&revisionPagina=1&q=inexistente&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "states-390-dark-cancelled.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "theme": "dark",
+    "path": "/third-parties?vista=importacion&importacion=3a8ff4a5-4574-4fd9-a0a2-000000000009&revisionPagina=1&q=inexistente&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "states-390-dark-directory-error.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "theme": "dark",
+    "path": "/third-parties?vista=directorio&q=inexistente&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "states-390-dark-empty.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "theme": "dark",
+    "path": "/third-parties?vista=directorio&q=inexistente&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "states-390-dark-forbidden.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "theme": "dark",
+    "path": "/third-parties?vista=importacion&importacion=3a8ff4a5-4574-4fd9-a0a2-000000000009&revisionPagina=1&q=inexistente&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "states-390-dark-overflow.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "theme": "dark",
+    "path": "/third-parties?vista=importacion&revisionPagina=1&q=inexistente&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "states-390-dark-zero-valid.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "theme": "dark",
+    "path": "/third-parties?vista=importacion&importacion=3a8ff4a5-4574-4fd9-a0a2-000000000009&revisionPagina=1&q=inexistente&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "states-390-light-cancelled.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "theme": "light",
+    "path": "/third-parties?vista=importacion&importacion=3a8ff4a5-4574-4fd9-a0a2-000000000009&revisionPagina=1&q=inexistente&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "states-390-light-directory-error.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "theme": "light",
+    "path": "/third-parties?vista=directorio&q=inexistente&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "states-390-light-empty.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "theme": "light",
+    "path": "/third-parties?vista=directorio&q=inexistente&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "states-390-light-forbidden.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "theme": "light",
+    "path": "/third-parties?vista=importacion&importacion=3a8ff4a5-4574-4fd9-a0a2-000000000009&revisionPagina=1&q=inexistente&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "states-390-light-overflow.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "theme": "light",
+    "path": "/third-parties?vista=importacion&revisionPagina=1&q=inexistente&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "states-390-light-zero-valid.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "theme": "light",
+    "path": "/third-parties?vista=importacion&importacion=3a8ff4a5-4574-4fd9-a0a2-000000000009&revisionPagina=1&q=inexistente&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "tablet-dark-assignments.png",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "theme": "dark",
+    "path": "/third-parties?vista=directorio&tercero=3a8ff4a5-4574-4fd9-a0a2-000000000100&q=Comercializadora&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "tablet-dark-conflict.png",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "theme": "dark",
+    "path": "/third-parties?vista=directorio&tercero=3a8ff4a5-4574-4fd9-a0a2-000000000100&panel=edicion&seccion=historial&historialPagina=1&q=Comercializadora&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "tablet-dark-create.png",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "theme": "dark",
+    "path": "/third-parties?vista=directorio&panel=alta&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "tablet-dark-created.png",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "theme": "dark",
+    "path": "/third-parties?vista=directorio&tercero=3a8ff4a5-4574-4fd9-a0a2-000000000700&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "tablet-dark-detail.png",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "theme": "dark",
+    "path": "/third-parties?vista=directorio&tercero=3a8ff4a5-4574-4fd9-a0a2-000000000100&q=Comercializadora&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "tablet-dark-directory.png",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "theme": "dark",
+    "path": "/third-parties?vista=directorio&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "tablet-dark-edit.png",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "theme": "dark",
+    "path": "/third-parties?vista=directorio&tercero=3a8ff4a5-4574-4fd9-a0a2-000000000100&panel=edicion&seccion=historial&historialPagina=1&q=Comercializadora&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "tablet-dark-history.png",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "theme": "dark",
+    "path": "/third-parties?vista=directorio&tercero=3a8ff4a5-4574-4fd9-a0a2-000000000100&seccion=historial&historialPagina=1&q=Comercializadora&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "tablet-dark-import-prepare.png",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "theme": "dark",
+    "path": "/third-parties?vista=importacion&revisionPagina=1&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "tablet-dark-import-progress.png",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "theme": "dark",
+    "path": "/third-parties?vista=importacion&importacion=3a8ff4a5-4574-4fd9-a0a2-000000000009&revisionPagina=1&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "tablet-dark-import-review.png",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "theme": "dark",
+    "path": "/third-parties?vista=importacion&importacion=3a8ff4a5-4574-4fd9-a0a2-000000000009&revisionPagina=1&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "tablet-dark-status.png",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "theme": "dark",
+    "path": "/third-parties?vista=directorio&tercero=3a8ff4a5-4574-4fd9-a0a2-000000000100&seccion=historial&historialPagina=1&q=Comercializadora&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "tablet-dark-taxonomy.png",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "theme": "dark",
+    "path": "/third-parties?vista=categorias&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "tablet-light-assignments.png",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "theme": "light",
+    "path": "/third-parties?vista=directorio&tercero=3a8ff4a5-4574-4fd9-a0a2-000000000100&q=Comercializadora&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "tablet-light-conflict.png",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "theme": "light",
+    "path": "/third-parties?vista=directorio&tercero=3a8ff4a5-4574-4fd9-a0a2-000000000100&panel=edicion&seccion=historial&historialPagina=1&q=Comercializadora&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "tablet-light-create.png",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "theme": "light",
+    "path": "/third-parties?vista=directorio&panel=alta&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "tablet-light-created.png",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "theme": "light",
+    "path": "/third-parties?vista=directorio&tercero=3a8ff4a5-4574-4fd9-a0a2-000000000700&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "tablet-light-detail.png",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "theme": "light",
+    "path": "/third-parties?vista=directorio&tercero=3a8ff4a5-4574-4fd9-a0a2-000000000100&q=Comercializadora&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "tablet-light-directory.png",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "theme": "light",
+    "path": "/third-parties?vista=directorio&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "tablet-light-edit.png",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "theme": "light",
+    "path": "/third-parties?vista=directorio&tercero=3a8ff4a5-4574-4fd9-a0a2-000000000100&panel=edicion&seccion=historial&historialPagina=1&q=Comercializadora&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "tablet-light-history.png",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "theme": "light",
+    "path": "/third-parties?vista=directorio&tercero=3a8ff4a5-4574-4fd9-a0a2-000000000100&seccion=historial&historialPagina=1&q=Comercializadora&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "tablet-light-import-prepare.png",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "theme": "light",
+    "path": "/third-parties?vista=importacion&revisionPagina=1&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "tablet-light-import-progress.png",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "theme": "light",
+    "path": "/third-parties?vista=importacion&importacion=3a8ff4a5-4574-4fd9-a0a2-000000000009&revisionPagina=1&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "tablet-light-import-review.png",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "theme": "light",
+    "path": "/third-parties?vista=importacion&importacion=3a8ff4a5-4574-4fd9-a0a2-000000000009&revisionPagina=1&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "tablet-light-status.png",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "theme": "light",
+    "path": "/third-parties?vista=directorio&tercero=3a8ff4a5-4574-4fd9-a0a2-000000000100&seccion=historial&historialPagina=1&q=Comercializadora&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "tablet-light-taxonomy.png",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "theme": "light",
+    "path": "/third-parties?vista=categorias&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "zoom-native-200-directory.png",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "theme": "light",
+    "path": "/third-parties?vista=directorio&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  },
+  {
+    "screenshot": "zoom-native-200-form-footer.png",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "theme": "light",
+    "path": "/third-parties?vista=directorio&panel=alta&status=active&page=1&pageSize=25",
+    "overflow": false,
+    "result": "PASS"
+  }
+]
