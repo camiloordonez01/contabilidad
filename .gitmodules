@@ -1,0 +1,9 @@
+[submodule "backend"]
+	path = backend
+	url = https://github.com/camiloordonez01/contabilidad-backend.git
+[submodule "frontend"]
+	path = frontend
+	url = https://github.com/camiloordonez01/contabilidad-frontend.git
+[submodule "infrastructure"]
+	path = infrastructure
+	url = https://github.com/camiloordonez01/contabilidad-infra.git
