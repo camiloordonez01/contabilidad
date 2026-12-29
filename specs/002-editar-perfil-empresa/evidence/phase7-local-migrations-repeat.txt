@@ -1,0 +1,7 @@
+
+> contabilidad-backend@0.1.0 migration:run
+> ts-node scripts/migrations.ts run --all
+
+organizations []
+identity []
+third_parties []

@@ -1,0 +1,87 @@
+
+[WebServer] (node:16540) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+[WebServer] $ vite "--host" "127.0.0.1" "--port" "4175" "--strictPort"
+[WebServer] (node:16284) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 45 tests using 1 worker
+
+
+(node:32456) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[1/45] [chromium] › e2e\company-profile-accessibility.spec.ts:13:1 › keeps the shared avatar readable across profile, account and Third Parties consumers
+[2/45] [chromium] › e2e\company-profile-edit.spec.ts:98:1 › C: validates all fields, links messages, focuses the first error and derives the NIT digit
+[3/45] [chromium] › e2e\company-profile-edit.spec.ts:134:1 › D: cancels only after confirmation through Cancel, Escape, close and outside click
+[4/45] [chromium] › e2e\company-profile-edit.spec.ts:178:1 › D: blocks browser Back and internal navigation, following the destination once on discard
+[5/45] [chromium] › e2e\company-profile-edit.spec.ts:207:1 › E: blocks duplicate submissions, editing and closure until a single confirmed save
+[6/45] [chromium] › e2e\company-profile-edit.spec.ts:244:1 › E: retains the original base version when the query refetches during editing
+[7/45] [chromium] › e2e\company-profile-edit.spec.ts:278:1 › E: associates server field errors and focuses the first field after re-enabling inputs
+[8/45] [chromium] › e2e\company-profile-edit.spec.ts:312:1 › E: keeps the draft for a confirmed rejection and retries with the original change identifier
+[9/45] [chromium] › e2e\company-profile-edit.spec.ts:338:1 › E: never reissues an uncertain write, including failed and successful checking
+[10/45] [chromium] › e2e\company-profile-edit.spec.ts:368:1 › E: removes the editor and its draft after effective permission revocation
+[11/45] [chromium] › e2e\company-profile-edit.spec.ts:388:1 › E: clears the protected profile and draft when read permission is revoked
+[12/45] [chromium] › e2e\company-profile-edit.spec.ts:412:5 › C–E visual: desktop light
+[13/45] [chromium] › e2e\company-profile-edit.spec.ts:412:5 › C–E visual: desktop dark
+[14/45] [chromium] › e2e\company-profile-edit.spec.ts:412:5 › C–E visual: tablet light
+[15/45] [chromium] › e2e\company-profile-edit.spec.ts:412:5 › C–E visual: tablet dark
+[16/45] [chromium] › e2e\company-profile-edit.spec.ts:412:5 › C–E visual: mobile light
+[17/45] [chromium] › e2e\company-profile-edit.spec.ts:412:5 › C–E visual: mobile dark
+[18/45] [chromium] › e2e\company-profile-logo.spec.ts:119:1 › preserves the valid proposal and text on cancellation, invalid content, size and pixels; undo affects only the logo
+[19/45] [chromium] › e2e\company-profile-logo.spec.ts:145:1 › keeps the proposal after a late server rejection and focuses the selector
+[20/45] [chromium] › e2e\company-profile-logo.spec.ts:174:1 › supports keyboard selection, undo, focus containment, discard and object URL release
+  1) [chromium] › e2e\company-profile-logo.spec.ts:174:1 › supports keyboard selection, undo, focus containment, discard and object URL release 
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: true
+    Received: false
+
+      218 |   for (let i = 0; i < 18; i++) {
+      219 |     await page.keyboard.press('Tab')
+    > 220 |     expect(await editor.evaluate((node) => node.contains(document.activeElement))).toBe(true)
+          |                                                                                    ^
+      221 |   }
+      222 |   await editor.getByRole('button', { name: 'Cancelar', exact: true }).click()
+      223 |   await page.getByRole('button', { name: 'Descartar cambios', exact: true }).click()
+        at C:\Users\camilo\Documents\Proyectos\personales\contabilidad\frontend\e2e\company-profile-logo.spec.ts:220:84
+
+    Error Context: test-results\phase7-polish-real\company-profile-logo-suppo-a0789-card-and-object-URL-release-chromium\error-context.md
+
+    Error Context: test-results\phase7-polish-real\company-profile-logo-suppo-a0789-card-and-object-URL-release-chromium\error-context.md
+
+
+[21/45] [chromium] › e2e\company-profile-logo.spec.ts:245:5 › D–F visual: desktop light
+[22/45] [chromium] › e2e\company-profile-logo.spec.ts:245:5 › D–F visual: desktop dark
+[23/45] [chromium] › e2e\company-profile-logo.spec.ts:245:5 › D–F visual: tablet light
+[24/45] [chromium] › e2e\company-profile-logo.spec.ts:245:5 › D–F visual: tablet dark
+[25/45] [chromium] › e2e\company-profile-logo.spec.ts:245:5 › D–F visual: mobile light
+[26/45] [chromium] › e2e\company-profile-logo.spec.ts:245:5 › D–F visual: mobile dark
+(node:26868) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+
+(Use `node --trace-warnings ...` to show where the warning was created)
+[27/45] [chromium] › e2e\company-profile-read.spec.ts:38:1 › loads the empty profile from menu, reload and direct link
+[28/45] [chromium] › e2e\company-profile-read.spec.ts:105:1 › keeps the read-only route usable on mobile and hides editing
+[29/45] [chromium] › e2e\company-profile-real.spec.ts:31:1 › US3: publishes a local logo to a second account, safely retries preparation failure and preserves the personal avatar
+[30/45] [chromium] › e2e\company-profile-real.spec.ts:154:1 › US2: saves text with keep when the private logo download fails
+[31/45] [chromium] › e2e\company-profile-real.spec.ts:190:1 › US2: shares confirmed text with the second editor, clears optionals and isolates B and My profile
+[32/45] [chromium] › e2e\company-profile-real.spec.ts:281:1 › renders the complete company B profile and its private logo
+[33/45] [chromium] › e2e\company-profile-real.spec.ts:307:1 › US4: two real editors advance one version and reject the stale proposal
+[34/45] [chromium] › e2e\company-profile-recovery.spec.ts:27:1 › captures recorrido B without update permission across the three viewports
+[35/45] [chromium] › e2e\company-profile-recovery.spec.ts:56:1 › keeps the proposal after an ambiguous response and never retries PATCH automatically
+[36/45] [chromium] › e2e\company-profile-recovery.spec.ts:81:1 › allows retry only after a confirmed not_applied response and coordinates two editors
+[37/45] [chromium] › e2e\company-profile-recovery.spec.ts:109:1 › offers only another GET when confirmation and the check itself fail
+[38/45] [chromium] › e2e\company-profile-recovery.spec.ts:145:1 › captures recorrido G in desktop, tablet and 390px light and dark themes
+[39/45] [chromium] › e2e\company-profile-states.spec.ts:51:1 › preserves the requested destination before login
+[40/45] [chromium] › e2e\company-profile-states.spec.ts:57:1 › shows slow loading, retries a failed read, and never displays stale company data
+[41/45] [chromium] › e2e\identity-real.spec.ts:17:1 › real backend: valid login, reload, effective access and logout
+[42/45] [chromium] › e2e\identity-real.spec.ts:28:1 › real backend: invalid credentials and anonymous refresh use credentials and CORS
+[43/45] [chromium] › e2e\identity-real.spec.ts:44:1 › real backend rejects disallowed Origin before changing cookies
+[44/45] [chromium] › e2e\identity-real.spec.ts:53:1 › real backend persists profile and avatar and rotates password sessions
+[45/45] [chromium] › e2e\third-parties-real.spec.ts:5:1 › real backend creates, replaces, audits and disables a singular identity from the browser
+  1 failed
+    [chromium] › e2e\company-profile-logo.spec.ts:174:1 › supports keyboard selection, undo, focus containment, discard and object URL release 
+  6 did not run
+  38 passed (4.6m)

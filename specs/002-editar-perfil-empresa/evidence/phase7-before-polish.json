@@ -1,0 +1,62 @@
+[
+  {
+    "file": "phase7-before-a-desktop-light.png",
+    "source": "phase7-a-desktop-light.png",
+    "sha256": "35d9b08201ae345f8daa065b5b606b4ec866e0fbe8308839b6d58675b392cda6"
+  },
+  {
+    "file": "phase7-before-a-desktop-dark.png",
+    "source": "phase7-a-desktop-dark.png",
+    "sha256": "aafa22350763637bed04c504345ad834ad117246737e62b4122fed8c86131b17"
+  },
+  {
+    "file": "phase7-before-a-tablet-light.png",
+    "source": "phase7-a-tablet-light.png",
+    "sha256": "a2a82aa30a825159b50d5c209a4bbd36543cb9899fe622727827d0373346631e"
+  },
+  {
+    "file": "phase7-before-a-tablet-dark.png",
+    "source": "phase7-a-tablet-dark.png",
+    "sha256": "b25f84fb7a50d1e81e400cafb58c61a48e0e7f7b1571cf1c2013975a1858075b"
+  },
+  {
+    "file": "phase7-before-a-mobile-light.png",
+    "source": "phase7-a-mobile-light.png",
+    "sha256": "4621174f926287a4415e17b8017e6122b34e1155a319f6d3c885655390eaaaff"
+  },
+  {
+    "file": "phase7-before-a-mobile-dark.png",
+    "source": "phase7-a-mobile-dark.png",
+    "sha256": "b01382429aaa1f72f2171e222031cc29411ee45ba1c12c09ae2299011fba0723"
+  },
+  {
+    "file": "phase7-before-g-desktop-light.png",
+    "source": "phase6-g-desktop-light.png",
+    "sha256": "ec3ede906c7d0378abe3b05afeebb5b668023bec31f8687517c4118d6771e3a6"
+  },
+  {
+    "file": "phase7-before-g-desktop-dark.png",
+    "source": "phase6-g-desktop-dark.png",
+    "sha256": "38b43a8b7a946f04832dcaa38e3f48de9745652df7ab4581011915bef3f09a97"
+  },
+  {
+    "file": "phase7-before-g-tablet-light.png",
+    "source": "phase6-g-tablet-light.png",
+    "sha256": "cffa1ca221e1a1bbd83670e3ad3455eed27482d1bb769a2ef0975545ea6d4fe1"
+  },
+  {
+    "file": "phase7-before-g-tablet-dark.png",
+    "source": "phase6-g-tablet-dark.png",
+    "sha256": "327c44f7a695725d70e4c891b4512363491e6e6fe147c007da97ba09041069df"
+  },
+  {
+    "file": "phase7-before-g-mobile-light.png",
+    "source": "phase6-g-mobile-light.png",
+    "sha256": "8c1f9cccaf957db69f274215c86920b8c6fe42a2b3445a1af2498f203431798c"
+  },
+  {
+    "file": "phase7-before-g-mobile-dark.png",
+    "source": "phase6-g-mobile-dark.png",
+    "sha256": "04547720b1e48a5f6a1b9e7d420982be871368dfd79bc084fdbeea1d53da1592"
+  }
+]

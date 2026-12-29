@@ -1,0 +1,12 @@
+
+> contabilidad-backend@0.1.0 test:e2e
+> node --experimental-vm-modules node_modules/jest/bin/jest.js --selectProjects e2e --runInBand --runTestsByPath tests/e2e/http.e2e-spec.ts
+
+Running one project: e2e
+(node:24444) ExperimentalWarning: VM Modules is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+Test Suites: 1 passed, 1 total
+Tests:       9 passed, 9 total
+Snapshots:   0 total
+Time:        10.991 s
+Ran all test suites within paths "tests/e2e/http.e2e-spec.ts".

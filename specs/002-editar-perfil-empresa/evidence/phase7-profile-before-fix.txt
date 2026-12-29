@@ -1,0 +1,86 @@
+
+[WebServer] (node:7852) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 34 tests using 1 worker
+
+(node:2736) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+
+(Use `node --trace-warnings ...` to show where the warning was created)
+[1/34] [chromium] › e2e\company-profile-edit.spec.ts:98:1 › C: validates all fields, links messages, focuses the first error and derives the NIT digit
+[2/34] [chromium] › e2e\company-profile-edit.spec.ts:134:1 › D: cancels only after confirmation through Cancel, Escape, close and outside click
+[3/34] [chromium] › e2e\company-profile-edit.spec.ts:178:1 › D: blocks browser Back and internal navigation, following the destination once on discard
+[4/34] [chromium] › e2e\company-profile-edit.spec.ts:207:1 › E: blocks duplicate submissions, editing and closure until a single confirmed save
+[5/34] [chromium] › e2e\company-profile-edit.spec.ts:244:1 › E: retains the original base version when the query refetches during editing
+[6/34] [chromium] › e2e\company-profile-edit.spec.ts:278:1 › E: associates server field errors and focuses the first field after re-enabling inputs
+[7/34] [chromium] › e2e\company-profile-edit.spec.ts:312:1 › E: keeps the draft for a confirmed rejection and retries with the original change identifier
+[8/34] [chromium] › e2e\company-profile-edit.spec.ts:338:1 › E: never reissues an uncertain write, including failed and successful checking
+  1) [chromium] › e2e\company-profile-edit.spec.ts:338:1 › E: never reissues an uncertain write, including failed and successful checking 
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByRole('dialog', { name: 'Editar perfil', exact: true }).getByText(/Ficha actual consultada/)
+    Expected: visible
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" getByRole('dialog', { name: 'Editar perfil', exact: true }).getByText(/Ficha actual consultada/) with timeout 5000ms
+      - waiting for getByRole('dialog', { name: 'Editar perfil', exact: true }).getByText(/Ficha actual consultada/)
+
+
+      356 |   await expect(editor.getByText(/No se pudo consultar/)).toBeVisible()
+      357 |   await editor.getByRole('button', { name: 'Comprobar cambios' }).click()
+    > 358 |   await expect(editor.getByText(/Ficha actual consultada/)).toBeVisible()
+          |                                                             ^
+      359 |   await expect(editor.getByRole('button', { name: 'Guardar cambios' })).toBeDisabled()
+      360 |   await expect(editor.getByLabel('Ciudad')).toHaveValue('Borrador conservado')
+      361 |   expect(patches).toBe(1)
+        at C:\Users\camilo\Documents\Proyectos\personales\contabilidad\frontend\e2e\company-profile-edit.spec.ts:358:61
+
+    Error Context: test-results\phase7-profile\company-profile-edit-E-nev-57c3c-led-and-successful-checking-chromium\error-context.md
+
+    Error Context: test-results\phase7-profile\company-profile-edit-E-nev-57c3c-led-and-successful-checking-chromium\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\phase7-profile\company-profile-edit-E-nev-57c3c-led-and-successful-checking-chromium\trace.zip
+    Usage:
+
+        pnpm exec playwright show-trace test-results\phase7-profile\company-profile-edit-E-nev-57c3c-led-and-successful-checking-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[9/34] [chromium] › e2e\company-profile-edit.spec.ts:364:1 › E: removes the editor and its draft after effective permission revocation
+[10/34] [chromium] › e2e\company-profile-edit.spec.ts:384:1 › E: clears the protected profile and draft when read permission is revoked
+[11/34] [chromium] › e2e\company-profile-edit.spec.ts:408:5 › C–E visual: desktop light
+[12/34] [chromium] › e2e\company-profile-edit.spec.ts:408:5 › C–E visual: desktop dark
+[13/34] [chromium] › e2e\company-profile-edit.spec.ts:408:5 › C–E visual: tablet light
+[14/34] [chromium] › e2e\company-profile-edit.spec.ts:408:5 › C–E visual: tablet dark
+[15/34] [chromium] › e2e\company-profile-edit.spec.ts:408:5 › C–E visual: mobile light
+[16/34] [chromium] › e2e\company-profile-edit.spec.ts:408:5 › C–E visual: mobile dark
+(node:13928) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+
+(Use `node --trace-warnings ...` to show where the warning was created)
+[17/34] [chromium] › e2e\company-profile-logo.spec.ts:122:1 › preserves the valid proposal and text on cancellation, invalid content, size and pixels; undo affects only the logo
+[18/34] [chromium] › e2e\company-profile-logo.spec.ts:148:1 › keeps the proposal after a late server rejection and focuses the selector
+[19/34] [chromium] › e2e\company-profile-logo.spec.ts:177:1 › supports keyboard selection, undo, focus containment, discard and object URL release
+[20/34] [chromium] › e2e\company-profile-logo.spec.ts:248:5 › D–F visual: desktop light
+[21/34] [chromium] › e2e\company-profile-logo.spec.ts:248:5 › D–F visual: desktop dark
+[22/34] [chromium] › e2e\company-profile-logo.spec.ts:248:5 › D–F visual: tablet light
+[23/34] [chromium] › e2e\company-profile-logo.spec.ts:248:5 › D–F visual: tablet dark
+[24/34] [chromium] › e2e\company-profile-logo.spec.ts:248:5 › D–F visual: mobile light
+[25/34] [chromium] › e2e\company-profile-logo.spec.ts:248:5 › D–F visual: mobile dark
+[26/34] [chromium] › e2e\company-profile-read.spec.ts:37:1 › loads the empty profile from menu, reload and direct link
+[27/34] [chromium] › e2e\company-profile-read.spec.ts:57:1 › keeps the read-only route usable on mobile and hides editing
+[28/34] [chromium] › e2e\company-profile-recovery.spec.ts:25:1 › captures recorrido B without update permission across the three viewports
+[29/34] [chromium] › e2e\company-profile-recovery.spec.ts:53:1 › keeps the proposal after an ambiguous response and never retries PATCH automatically
+[30/34] [chromium] › e2e\company-profile-recovery.spec.ts:78:1 › allows retry only after a confirmed not_applied response and coordinates two editors
+[31/34] [chromium] › e2e\company-profile-recovery.spec.ts:106:1 › offers only another GET when confirmation and the check itself fail
+[32/34] [chromium] › e2e\company-profile-recovery.spec.ts:142:1 › captures recorrido G in desktop, tablet and 390px light and dark themes
+[33/34] [chromium] › e2e\company-profile-states.spec.ts:51:1 › preserves the requested destination before login
+[34/34] [chromium] › e2e\company-profile-states.spec.ts:57:1 › shows slow loading, retries a failed read, and never displays stale company data
+  1 failed
+    [chromium] › e2e\company-profile-edit.spec.ts:338:1 › E: never reissues an uncertain write, including failed and successful checking 
+  8 did not run
+  25 passed (3.0m)

@@ -4,7 +4,7 @@
 
 El prefijo efectivo del servidor es `/api/v1`. El OpenAPI generado en `backend/artifacts/openapi.json` se contrasta con los controladores en la suite e2e.
 
-- Todas las rutas requieren sesión vigente y autorización admin o super-admin sobre companyId.
+- Todas las rutas requieren sesión vigente, alcance sobre companyId y las concesiones explícitas de la [matriz de permisos](../permissions.md). Admin y super-admin reciben todas mediante migraciones; el nombre del rol no autoriza. Lectura es obligatoria y cada operación adicional exige su permiso específico.
 - Las respuestas usan la envoltura existente { statusCode, code, message, data, meta }; meta contiene requestId y timestamp UTC.
 - Los DTOs de transporte son independientes de TypeORM.
 - Los errores identifican campo, código y mensaje sin revelar datos de otra empresa.

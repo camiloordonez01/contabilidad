@@ -1,0 +1,82 @@
+
+> contabilidad-backend@0.1.0 verify:all
+> npm run verify && npm run test:integration && npm run test:e2e
+
+
+> contabilidad-backend@0.1.0 verify
+> npm run typecheck && npm run lint && npm run format:check && npm test && npm run test:architecture && npm run build
+
+
+> contabilidad-backend@0.1.0 typecheck
+> tsc --noEmit
+
+
+> contabilidad-backend@0.1.0 lint
+> eslint .
+
+
+> contabilidad-backend@0.1.0 format:check
+> prettier --check .
+
+Checking formatting...
+All matched files use Prettier code style!
+
+> contabilidad-backend@0.1.0 test
+> node --experimental-vm-modules node_modules/jest/bin/jest.js --selectProjects unit --runInBand
+
+Running one project: unit
+(node:15464) ExperimentalWarning: VM Modules is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+Test Suites: 49 passed, 49 total
+Tests:       416 passed, 416 total
+Snapshots:   0 total
+Time:        25.968 s
+Ran all test suites.
+
+> contabilidad-backend@0.1.0 test:architecture
+> node --experimental-vm-modules node_modules/jest/bin/jest.js --selectProjects architecture --runInBand
+
+Running one project: architecture
+(node:6112) ExperimentalWarning: VM Modules is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+Test Suites: 6 passed, 6 total
+Tests:       57 passed, 57 total
+Snapshots:   0 total
+Time:        31.523 s
+Ran all test suites.
+
+> contabilidad-backend@0.1.0 build
+> nest build && npm run build:tools
+
+
+> contabilidad-backend@0.1.0 build:tools
+> nest build --path tsconfig.tools.json
+
+
+> contabilidad-backend@0.1.0 test:integration
+> node --experimental-vm-modules node_modules/jest/bin/jest.js --selectProjects integration --runInBand
+
+Running one project: integration
+(node:15672) ExperimentalWarning: VM Modules is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+Test Suites: 23 passed, 23 total
+Tests:       171 passed, 171 total
+Snapshots:   0 total
+Time:        283.028 s
+Ran all test suites.
+
+> contabilidad-backend@0.1.0 test:e2e
+> node --experimental-vm-modules node_modules/jest/bin/jest.js --selectProjects e2e --runInBand
+
+Running one project: e2e
+(node:30628) ExperimentalWarning: VM Modules is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+Test Suites: 17 passed, 17 total
+Tests:       167 passed, 167 total
+Snapshots:   0 total
+Time:        155.815 s, estimated 174 s
+Ran all test suites.

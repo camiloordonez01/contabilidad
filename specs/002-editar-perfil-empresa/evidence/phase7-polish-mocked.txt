@@ -1,0 +1,88 @@
+$ playwright test "--workers=1" "--reporter=line" "--output=test-results/phase7-polish-mocked"
+[WebServer] (node:7160) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 77 tests using 1 worker
+
+(node:23412) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+[1/77] [chromium] › e2e\app.spec.ts:9:1 › restores the account on reload and synchronizes sign-out across tabs
+[2/77] [chromium] › e2e\app.spec.ts:36:1 › returns to the requested security page after login
+[3/77] [chromium] › e2e\app.spec.ts:46:1 › rejects invalid credentials on the login page
+[4/77] [chromium] › e2e\app.spec.ts:55:1 › only account routes are registered
+[5/77] [chromium] › e2e\app.spec.ts:63:1 › password confirmation errors are visible before any update
+[6/77] [chromium] › e2e\navigation.spec.ts:12:1 › account links remain accessible from the user menu when the desktop sidebar is collapsed
+[7/77] [chromium] › e2e\navigation.spec.ts:24:1 › mobile sidebar closes after selecting an account page
+[8/77] [chromium] › e2e\theme.spec.ts:8:1 › theme persists on login after reload
+[9/77] [chromium] › e2e\theme.spec.ts:17:1 › system preference responds to OS changes and explicit choice takes priority
+[10/77] [chromium] › e2e\theme.spec.ts:31:1 › theme selection works without localStorage, including the mobile layout
+[11/77] [chromium] › e2e\theme.spec.ts:48:1 › saved theme is applied before the application loads
+[12/77] [chromium] › e2e\third-parties-corrective.spec.ts:12:5 › single document errors and recovery 1440 light
+[13/77] [chromium] › e2e\third-parties-corrective.spec.ts:12:5 › single document errors and recovery 1440 dark
+[14/77] [chromium] › e2e\third-parties-corrective.spec.ts:12:5 › single document errors and recovery 390 light
+[15/77] [chromium] › e2e\third-parties-corrective.spec.ts:12:5 › single document errors and recovery 390 dark
+[16/77] [chromium] › e2e\third-parties-hierarchy.spec.ts:18:5 › AX06 rama profunda, movimiento y cascada desktop light
+[17/77] [chromium] › e2e\third-parties-hierarchy.spec.ts:18:5 › AX06 rama profunda, movimiento y cascada desktop dark
+[18/77] [chromium] › e2e\third-parties-hierarchy.spec.ts:18:5 › AX06 rama profunda, movimiento y cascada tablet light
+[19/77] [chromium] › e2e\third-parties-hierarchy.spec.ts:18:5 › AX06 rama profunda, movimiento y cascada tablet dark
+[20/77] [chromium] › e2e\third-parties-hierarchy.spec.ts:18:5 › AX06 rama profunda, movimiento y cascada mobile light
+[21/77] [chromium] › e2e\third-parties-hierarchy.spec.ts:18:5 › AX06 rama profunda, movimiento y cascada mobile dark
+[22/77] [chromium] › e2e\third-parties-lifecycle.spec.ts:4:1 › directory, cancel status, conflict review and confirmed status change
+[23/77] [chromium] › e2e\third-parties-mobile.spec.ts:27:5 › logout from third parties 1440 directorio
+[24/77] [chromium] › e2e\third-parties-mobile.spec.ts:27:5 › logout from third parties 1440 categorias
+[25/77] [chromium] › e2e\third-parties-mobile.spec.ts:27:5 › logout from third parties 1440 etiquetas
+[26/77] [chromium] › e2e\third-parties-mobile.spec.ts:27:5 › logout from third parties 390 directorio
+[27/77] [chromium] › e2e\third-parties-mobile.spec.ts:27:5 › logout from third parties 390 categorias
+[28/77] [chromium] › e2e\third-parties-mobile.spec.ts:27:5 › logout from third parties 390 etiquetas
+[29/77] [chromium] › e2e\third-parties-mobile.spec.ts:46:1 › logout in another tab leaves a dirty editor without blocking the login redirect
+[30/77] [chromium] › e2e\third-parties-mobile.spec.ts:65:5 › table rows and pagination 320 light
+[31/77] [chromium] › e2e\third-parties-mobile.spec.ts:65:5 › table rows and pagination 320 dark
+[32/77] [chromium] › e2e\third-parties-mobile.spec.ts:65:5 › table rows and pagination 390 light
+[33/77] [chromium] › e2e\third-parties-mobile.spec.ts:65:5 › table rows and pagination 390 dark
+[34/77] [chromium] › e2e\third-parties-mobile.spec.ts:65:5 › table rows and pagination 768 light
+[35/77] [chromium] › e2e\third-parties-mobile.spec.ts:65:5 › table rows and pagination 768 dark
+[36/77] [chromium] › e2e\third-parties-mobile.spec.ts:65:5 › table rows and pagination 1440 light
+[37/77] [chromium] › e2e\third-parties-mobile.spec.ts:65:5 › table rows and pagination 1440 dark
+[38/77] [chromium] › e2e\third-parties-native-zoom.spec.ts:9:1 › AX11 zoom nativo 200% en Chromium con perfil aislado
+[39/77] [chromium] › e2e\third-parties-permissions.spec.ts:27:5 › full and read-only access 1440 light
+[40/77] [chromium] › e2e\third-parties-permissions.spec.ts:27:5 › full and read-only access 1440 dark
+[41/77] [chromium] › e2e\third-parties-permissions.spec.ts:27:5 › full and read-only access 768 light
+[42/77] [chromium] › e2e\third-parties-permissions.spec.ts:27:5 › full and read-only access 768 dark
+[43/77] [chromium] › e2e\third-parties-permissions.spec.ts:27:5 › full and read-only access 390 light
+[44/77] [chromium] › e2e\third-parties-permissions.spec.ts:27:5 › full and read-only access 390 dark
+[45/77] [chromium] › e2e\third-parties-permissions.spec.ts:72:1 › blocks direct write URLs while preserving read access
+[46/77] [chromium] › e2e\third-parties-permissions.spec.ts:90:1 › hides navigation and avoids data requests when read is revoked
+[47/77] [chromium] › e2e\third-parties-permissions.spec.ts:112:1 › refreshes grants after an action denial and preserves the directory
+[48/77] [chromium] › e2e\third-parties-permissions.spec.ts:138:1 › allows the import screen with import and read but no manual write permissions
+[49/77] [chromium] › e2e\third-parties-polish.spec.ts:15:5 › shared collection, filters, keyboard and form desktop light
+[50/77] [chromium] › e2e\third-parties-polish.spec.ts:15:5 › shared collection, filters, keyboard and form desktop dark
+[51/77] [chromium] › e2e\third-parties-polish.spec.ts:15:5 › shared collection, filters, keyboard and form tablet light
+[52/77] [chromium] › e2e\third-parties-polish.spec.ts:15:5 › shared collection, filters, keyboard and form tablet dark
+[53/77] [chromium] › e2e\third-parties-polish.spec.ts:15:5 › shared collection, filters, keyboard and form mobile light
+[54/77] [chromium] › e2e\third-parties-polish.spec.ts:15:5 › shared collection, filters, keyboard and form mobile dark
+[55/77] [chromium] › e2e\third-parties-recovery.spec.ts:9:1 › dirty create draft survives cancelled navigation and validates identity without creating
+[56/77] [chromium] › e2e\third-parties-recovery.spec.ts:34:1 › direct missing and ambiguous records fail safely
+[57/77] [chromium] › e2e\third-parties-recovery.spec.ts:48:1 › import resumes from its URL with local storage blocked and lost confirmation acknowledgement
+[58/77] [chromium] › e2e\third-parties-recovery.spec.ts:77:1 › reflows to 320px and 200% CSS zoom with usable focus and scrolling
+[59/77] [chromium] › e2e\third-parties-refinements.spec.ts:28:1 › Kivo members reference
+[60/77] [chromium] › e2e\third-parties-refinements.spec.ts:43:3 › collection states and URL recovery desktop-light
+[61/77] [chromium] › e2e\third-parties-refinements.spec.ts:43:3 › collection states and URL recovery mobile-dark
+[62/77] [chromium] › e2e\third-parties-refinements.spec.ts:94:5 › directory, modal, optional fields, import and paginated taxonomy desktop light
+[63/77] [chromium] › e2e\third-parties-refinements.spec.ts:94:5 › directory, modal, optional fields, import and paginated taxonomy desktop dark
+[64/77] [chromium] › e2e\third-parties-refinements.spec.ts:94:5 › directory, modal, optional fields, import and paginated taxonomy tablet light
+[65/77] [chromium] › e2e\third-parties-refinements.spec.ts:94:5 › directory, modal, optional fields, import and paginated taxonomy tablet dark
+[66/77] [chromium] › e2e\third-parties-refinements.spec.ts:94:5 › directory, modal, optional fields, import and paginated taxonomy mobile light
+[67/77] [chromium] › e2e\third-parties-refinements.spec.ts:94:5 › directory, modal, optional fields, import and paginated taxonomy mobile dark
+[68/77] [chromium] › e2e\third-parties-refinements.spec.ts:281:1 › history and import review omit empty table headers
+[69/77] [chromium] › e2e\third-parties-singular.spec.ts:17:5 › single identity journeys desktop light
+[70/77] [chromium] › e2e\third-parties-singular.spec.ts:17:5 › single identity journeys desktop dark
+[71/77] [chromium] › e2e\third-parties-singular.spec.ts:17:5 › single identity journeys tablet light
+[72/77] [chromium] › e2e\third-parties-singular.spec.ts:17:5 › single identity journeys tablet dark
+[73/77] [chromium] › e2e\third-parties-singular.spec.ts:17:5 › single identity journeys mobile light
+[74/77] [chromium] › e2e\third-parties-singular.spec.ts:17:5 › single identity journeys mobile dark
+[75/77] [chromium] › e2e\third-parties-taxonomy.spec.ts:4:1 › organizes a contact with a category branch and labels, then updates visible paths
+[76/77] [chromium] › e2e\third-parties-v2.spec.ts:6:3 › legal person uses one identity shared by classifications 1440
+[77/77] [chromium] › e2e\third-parties-v2.spec.ts:6:3 › legal person uses one identity shared by classifications 390
+  77 passed (9.5m)

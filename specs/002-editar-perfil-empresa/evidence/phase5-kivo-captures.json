@@ -1,0 +1,80 @@
+[
+  {
+    "file": "phase5-kivo-desktop-light.png",
+    "url": "https://nextjs-project-management-dashboard-kivo.shadcnadmin.com/",
+    "theme": "light",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "documentWidth": 1440,
+    "font": "\"Instrument Sans\", \"Instrument Sans Fallback\", ui-sans-serif, system-ui, sans-serif",
+    "background": "rgb(244, 244, 242)",
+    "timestamp": "2026-12-28T20:18:15.284Z"
+  },
+  {
+    "file": "phase5-kivo-desktop-dark.png",
+    "url": "https://nextjs-project-management-dashboard-kivo.shadcnadmin.com/",
+    "theme": "dark",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "documentWidth": 1440,
+    "font": "\"Instrument Sans\", \"Instrument Sans Fallback\", ui-sans-serif, system-ui, sans-serif",
+    "background": "rgb(12, 12, 14)",
+    "timestamp": "2026-12-28T20:18:18.536Z"
+  },
+  {
+    "file": "phase5-kivo-tablet-light.png",
+    "url": "https://nextjs-project-management-dashboard-kivo.shadcnadmin.com/",
+    "theme": "light",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "documentWidth": 768,
+    "font": "\"Instrument Sans\", \"Instrument Sans Fallback\", ui-sans-serif, system-ui, sans-serif",
+    "background": "rgb(244, 244, 242)",
+    "timestamp": "2026-12-28T20:18:21.746Z"
+  },
+  {
+    "file": "phase5-kivo-tablet-dark.png",
+    "url": "https://nextjs-project-management-dashboard-kivo.shadcnadmin.com/",
+    "theme": "dark",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "documentWidth": 768,
+    "font": "\"Instrument Sans\", \"Instrument Sans Fallback\", ui-sans-serif, system-ui, sans-serif",
+    "background": "rgb(12, 12, 14)",
+    "timestamp": "2026-12-28T20:18:25.015Z"
+  },
+  {
+    "file": "phase5-kivo-mobile-light.png",
+    "url": "https://nextjs-project-management-dashboard-kivo.shadcnadmin.com/",
+    "theme": "light",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "documentWidth": 390,
+    "font": "\"Instrument Sans\", \"Instrument Sans Fallback\", ui-sans-serif, system-ui, sans-serif",
+    "background": "rgb(244, 244, 242)",
+    "timestamp": "2026-12-28T20:18:28.363Z"
+  },
+  {
+    "file": "phase5-kivo-mobile-dark.png",
+    "url": "https://nextjs-project-management-dashboard-kivo.shadcnadmin.com/",
+    "theme": "dark",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "documentWidth": 390,
+    "font": "\"Instrument Sans\", \"Instrument Sans Fallback\", ui-sans-serif, system-ui, sans-serif",
+    "background": "rgb(12, 12, 14)",
+    "timestamp": "2026-12-28T20:18:31.364Z"
+  }
+]

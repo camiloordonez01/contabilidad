@@ -1,0 +1,30 @@
+{
+  "recoveredAt": "2026-12-28T23:24:23.949879+00:00",
+  "source": "company-profile-phase5-tasks-baseline.md",
+  "sourceSha256": "3f311a4bc034dd8ff925128b988633b60c20cbc03a843b09004d99cb93daa318",
+  "normalizedSha256": "9b58d5e885cfe38ae863942a0fcc5ca9cebb504e2579f48fa4d2081282c86862",
+  "taskCount": 74,
+  "orderedIdsUnchanged": true,
+  "nonCheckboxBytesUnchanged": true,
+  "phase1To6Status": "T001-T066 completed, as instructed by the user",
+  "phase7CompletedAtRecovery": [
+    "T067",
+    "T068",
+    "T069"
+  ],
+  "finalCheckedAt": "2026-12-29T00:17:13.010371+00:00",
+  "canonicalSha256": "7961ed83ef0608776dae267eea86b866012a0f26a0e836a08a40e1c6f10166ba",
+  "phase7CompletedFinal": [
+    "T067",
+    "T068",
+    "T069",
+    "T070",
+    "T071",
+    "T072",
+    "T074"
+  ],
+  "phase7PendingFinal": [
+    "T073"
+  ],
+  "completedTaskCount": 73
+}

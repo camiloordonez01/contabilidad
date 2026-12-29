@@ -1,0 +1,7 @@
+{
+  "roles": 2,
+  "users": 1,
+  "grants": 22,
+  "personalGrants": 4,
+  "scopeDefault": "'frontoffice'::character varying"
+}

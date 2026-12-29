@@ -1,0 +1,21 @@
+Observed on 2026-12-28 in the local Windows workspace.
+
+Node.js: 24.18.1
+npm: 11.16.0
+pnpm: 11.20.0 (APPDATA/npm; placed before the NVM shim in PATH)
+PostgreSQL: 18.6 (Debian 18.6-1.pgdg12+2), loopback port 55433
+Garage: 2.4.1, isolated loopback port 53900
+Playwright: 1.65.0, Chromium project
+Storybook: 10.6.7
+Vite: 8.3.8
+Vitest: 5.1.0
+TypeScript: 6.0.3
+Pillow: 13.0.0 (review sheets only)
+
+Real frontend origin: http://127.0.0.1:4175
+Real test API: http://127.0.0.1:4176/api/v1
+Mocked frontend origin: http://127.0.0.1:5173
+Database: contabilidad_test; synthetic accounts/data only.
+PostgreSQL/Garage/4176 suites use one worker and run sequentially.
+requirements.md: 16 checked, 0 unchecked; no checklist markers changed.
+.specify/extensions.yml absent: no before_implement/after_implement hooks.

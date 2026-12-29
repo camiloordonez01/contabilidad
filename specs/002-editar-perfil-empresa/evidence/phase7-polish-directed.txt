@@ -1,0 +1,21 @@
+
+[WebServer] (node:15104) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] $ vite "--host" "127.0.0.1" "--port" "4175" "--strictPort"
+
+
+[WebServer] (node:15832) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 6 tests using 1 worker
+
+(node:23352) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+
+(Use `node --trace-warnings ...` to show where the warning was created)
+[1/6] [chromium] › e2e\company-profile-accessibility.spec.ts:13:1 › keeps the shared avatar readable across profile, account and Third Parties consumers
+[2/6] [chromium] › e2e\company-profile-recovery.spec.ts:27:1 › captures recorrido B without update permission across the three viewports
+[3/6] [chromium] › e2e\company-profile-recovery.spec.ts:56:1 › keeps the proposal after an ambiguous response and never retries PATCH automatically
+[4/6] [chromium] › e2e\company-profile-recovery.spec.ts:81:1 › allows retry only after a confirmed not_applied response and coordinates two editors
+[5/6] [chromium] › e2e\company-profile-recovery.spec.ts:109:1 › offers only another GET when confirmation and the check itself fail
+[6/6] [chromium] › e2e\company-profile-recovery.spec.ts:145:1 › captures recorrido G in desktop, tablet and 390px light and dark themes
+  6 passed (58.6s)

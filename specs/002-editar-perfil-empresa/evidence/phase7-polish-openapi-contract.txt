@@ -1,0 +1,11 @@
+
+> contabilidad-backend@0.1.0 test:architecture
+> node --experimental-vm-modules node_modules/jest/bin/jest.js --selectProjects architecture --runInBand --runTestsByPath tests/architecture/company-profile-openapi.spec.ts tests/architecture/third-parties-openapi.spec.ts
+
+Running one project: architecture
+
+Test Suites: 2 passed, 2 total
+Tests:       15 passed, 15 total
+Snapshots:   0 total
+Time:        6.176 s
+Ran all test suites within paths "tests/architecture/company-profile-openapi.spec.ts", "tests/architecture/third-parties-openapi.spec.ts".

@@ -1,0 +1,914 @@
+[
+  {
+    "file": "phase5-kivo-desktop-light.png",
+    "route": "Kivo",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "theme": "light",
+    "pngSize": [
+      1440,
+      900
+    ],
+    "sha256": "81eb33bee55add97cf7f699cc36f22fb903015d0135fad85e60bbc7618282449"
+  },
+  {
+    "file": "phase7-a-desktop-light.png",
+    "route": "A",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "theme": "light",
+    "pngSize": [
+      1440,
+      900
+    ],
+    "sha256": "0c79214dbcbb3238fc0571934748ca82fdc0aa07846153a91e54f7ac417305a8"
+  },
+  {
+    "file": "phase6-b-desktop-light.png",
+    "route": "B",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "theme": "light",
+    "pngSize": [
+      1440,
+      900
+    ],
+    "sha256": "50fb9c054d2840f93f9ec330433b43bacd929e5d24aff10d4549381cb9b3f666"
+  },
+  {
+    "file": "phase5-f-transparent-desktop-light.png",
+    "route": "F",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "theme": "light",
+    "pngSize": [
+      1440,
+      900
+    ],
+    "sha256": "e2c220d72fdf645b4caec202e38b3d78eb8dbdf20d36fae7fa191e464b30ff21"
+  },
+  {
+    "file": "phase6-g-desktop-light.png",
+    "route": "G",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "theme": "light",
+    "pngSize": [
+      1440,
+      900
+    ],
+    "sha256": "bb697779b30d5a88617182db18e01730b58155528cc0d356ddaadb3ea1ec0ffe"
+  },
+  {
+    "file": "phase4-c-desktop-light.png",
+    "route": "C",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "theme": "light",
+    "pngSize": [
+      1440,
+      900
+    ],
+    "sha256": "5a30755a9805b164a64b825861f0b69bb47dbcbeef3c977c74b0cf1a0d01a0f5"
+  },
+  {
+    "file": "phase5-d-desktop-light.png",
+    "route": "D",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "theme": "light",
+    "pngSize": [
+      1440,
+      900
+    ],
+    "sha256": "2de5dcef90a0ce37e16e7221f2aa2dbf2c89cd584d578623a2aad63dbad30905"
+  },
+  {
+    "file": "phase5-e-desktop-light.png",
+    "route": "E",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "theme": "light",
+    "pngSize": [
+      1440,
+      900
+    ],
+    "sha256": "9f31b60518c25407ff62565f7ab96af7cd3c1efa9df0fadd868541a01067a76d"
+  },
+  {
+    "file": "phase5-kivo-tablet-light.png",
+    "route": "Kivo",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "theme": "light",
+    "pngSize": [
+      768,
+      1024
+    ],
+    "sha256": "9addd6d3bb70bae686e898eff76e9795e332c6e88107670e756631c559405fdd"
+  },
+  {
+    "file": "phase7-a-tablet-light.png",
+    "route": "A",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "theme": "light",
+    "pngSize": [
+      768,
+      1024
+    ],
+    "sha256": "6e27327fda1cbaa5b874e4df7dca6467b8c04fb4469c4b5dbb8b32d4dffd8981"
+  },
+  {
+    "file": "phase6-b-tablet-light.png",
+    "route": "B",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "theme": "light",
+    "pngSize": [
+      768,
+      1024
+    ],
+    "sha256": "ff4a4a28b2cb82adc749fb57dad19cb4b857a591925f90b87db51152cb666f1e"
+  },
+  {
+    "file": "phase5-f-transparent-tablet-light.png",
+    "route": "F",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "theme": "light",
+    "pngSize": [
+      768,
+      1024
+    ],
+    "sha256": "fb76ee3176f7e96e7522112d2e524b60542c9e31c3e093ad8363596af593d9a1"
+  },
+  {
+    "file": "phase6-g-tablet-light.png",
+    "route": "G",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "theme": "light",
+    "pngSize": [
+      768,
+      1024
+    ],
+    "sha256": "d142db110a9a995ca92094672afc2fe08ed3fa059acad5b8f688a99d13b2bec3"
+  },
+  {
+    "file": "phase4-c-tablet-light.png",
+    "route": "C",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "theme": "light",
+    "pngSize": [
+      768,
+      1024
+    ],
+    "sha256": "5a93efbf6a30db1d169d86452f5625412b51a8b4a8f89fc6faf00b973b73c682"
+  },
+  {
+    "file": "phase5-d-tablet-light.png",
+    "route": "D",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "theme": "light",
+    "pngSize": [
+      768,
+      1024
+    ],
+    "sha256": "d9daaf8ba92a8b547ebe625a8d607e587f20cc62d8c3eb0fbfa017cb8588d47f"
+  },
+  {
+    "file": "phase5-e-tablet-light.png",
+    "route": "E",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "theme": "light",
+    "pngSize": [
+      768,
+      1024
+    ],
+    "sha256": "410e5763d367e4fe56e3ca685b99bcba357263cf846c3807e459351cb062a3d7"
+  },
+  {
+    "file": "phase5-kivo-mobile-light.png",
+    "route": "Kivo",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "theme": "light",
+    "pngSize": [
+      390,
+      844
+    ],
+    "sha256": "55f820a98f6df2de176f8ef923d7ae06e4e471f5509b0876be2fd01d086ee989"
+  },
+  {
+    "file": "phase7-a-mobile-light.png",
+    "route": "A",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "theme": "light",
+    "pngSize": [
+      390,
+      844
+    ],
+    "sha256": "4621174f926287a4415e17b8017e6122b34e1155a319f6d3c885655390eaaaff"
+  },
+  {
+    "file": "phase6-b-mobile-light.png",
+    "route": "B",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "theme": "light",
+    "pngSize": [
+      390,
+      844
+    ],
+    "sha256": "de336b0285d5e7f425d582e2674878daf575a68c531fef76c34814cd27ac44e4"
+  },
+  {
+    "file": "phase5-f-transparent-mobile-light.png",
+    "route": "F",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "theme": "light",
+    "pngSize": [
+      390,
+      844
+    ],
+    "sha256": "6422a1f6ce5c301f5321906a2ffbde4cd9512efea884e296c08ec9a9b5719b25"
+  },
+  {
+    "file": "phase6-g-mobile-light.png",
+    "route": "G",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "theme": "light",
+    "pngSize": [
+      390,
+      844
+    ],
+    "sha256": "42c0a051c4e4f6e7bd3a0041c5ff48d4655fdd557504199271070d68b9ab23a9"
+  },
+  {
+    "file": "phase4-c-mobile-light.png",
+    "route": "C",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "theme": "light",
+    "pngSize": [
+      390,
+      844
+    ],
+    "sha256": "35e56aea06089718362fdfb85bad0c5a7749f2f6167299a696a738cb3a9bfe0f"
+  },
+  {
+    "file": "phase5-d-mobile-light.png",
+    "route": "D",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "theme": "light",
+    "pngSize": [
+      390,
+      844
+    ],
+    "sha256": "114d6587282ed608d7c433f721c209fd909108f34aa2e6269a6c4f1fa8da32ab"
+  },
+  {
+    "file": "phase5-e-mobile-light.png",
+    "route": "E",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "theme": "light",
+    "pngSize": [
+      390,
+      844
+    ],
+    "sha256": "96e0aa13cbced2602236375a29eb9e7dd8ffeef6509ece28f005d56c85279352"
+  },
+  {
+    "file": "phase5-kivo-desktop-dark.png",
+    "route": "Kivo",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "theme": "dark",
+    "pngSize": [
+      1440,
+      900
+    ],
+    "sha256": "b0fa277b1cdef8b08d2ed461b16d142e46caefed75a43acffbff86300cb7b802"
+  },
+  {
+    "file": "phase7-a-desktop-dark.png",
+    "route": "A",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "theme": "dark",
+    "pngSize": [
+      1440,
+      900
+    ],
+    "sha256": "12b98225d9da258a611a367c8c19bf60ab1fbcda0734bacee7446dd446b9da9e"
+  },
+  {
+    "file": "phase6-b-desktop-dark.png",
+    "route": "B",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "theme": "dark",
+    "pngSize": [
+      1440,
+      900
+    ],
+    "sha256": "ad6c46bce9a783129e14fe7bfaa30d5dfa0bb01f5797a4c3a31882b91f8e0493"
+  },
+  {
+    "file": "phase5-f-transparent-desktop-dark.png",
+    "route": "F",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "theme": "dark",
+    "pngSize": [
+      1440,
+      900
+    ],
+    "sha256": "88ae25c3ad941c2e77bff75bb0965fe7f120a8158281a27f1c5fdc0250b4828d"
+  },
+  {
+    "file": "phase6-g-desktop-dark.png",
+    "route": "G",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "theme": "dark",
+    "pngSize": [
+      1440,
+      900
+    ],
+    "sha256": "3a6bce1c231bf3c449c91726a483fca3b9c4e55a2cdd99c8381a65d831e75485"
+  },
+  {
+    "file": "phase4-c-desktop-dark.png",
+    "route": "C",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "theme": "dark",
+    "pngSize": [
+      1440,
+      900
+    ],
+    "sha256": "e781fb2bac920c9cdb13391cd4ff0b87d993d53a17f7c92004a47cd6b8aed7e9"
+  },
+  {
+    "file": "phase5-d-desktop-dark.png",
+    "route": "D",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "theme": "dark",
+    "pngSize": [
+      1440,
+      900
+    ],
+    "sha256": "b2eac63c9b1e056f3a8dce5f1d800c65cf4dc66623c321c489b11adb6bc76d5b"
+  },
+  {
+    "file": "phase5-e-desktop-dark.png",
+    "route": "E",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "theme": "dark",
+    "pngSize": [
+      1440,
+      900
+    ],
+    "sha256": "60966e8e66962f23bf5e2c95ad9dafc71f433566647b4e03ded0fbc00b229a42"
+  },
+  {
+    "file": "phase5-kivo-tablet-dark.png",
+    "route": "Kivo",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "theme": "dark",
+    "pngSize": [
+      768,
+      1024
+    ],
+    "sha256": "4a50d1144d0b452ad4f2c50942afe83c52aeeeff008404d0e7e63fd31eebf42d"
+  },
+  {
+    "file": "phase7-a-tablet-dark.png",
+    "route": "A",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "theme": "dark",
+    "pngSize": [
+      768,
+      1024
+    ],
+    "sha256": "35e5ba3066dffd34ecfcf9450a08d0aff9947e044a32127d3e54d1559b625225"
+  },
+  {
+    "file": "phase6-b-tablet-dark.png",
+    "route": "B",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "theme": "dark",
+    "pngSize": [
+      768,
+      1024
+    ],
+    "sha256": "b2c9b64746b9ed232894495c7865f208b5aa62bda577d7cfaefabff2946c8dc6"
+  },
+  {
+    "file": "phase5-f-transparent-tablet-dark.png",
+    "route": "F",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "theme": "dark",
+    "pngSize": [
+      768,
+      1024
+    ],
+    "sha256": "b54157bffd06c69947258dac79dca189f6fd2eca5cc183c14dc7930103d4c4d2"
+  },
+  {
+    "file": "phase6-g-tablet-dark.png",
+    "route": "G",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "theme": "dark",
+    "pngSize": [
+      768,
+      1024
+    ],
+    "sha256": "7ddefe82c32cf4eebfdad845bd6cede8eec979166fd70e39942a6a32a6e511a6"
+  },
+  {
+    "file": "phase4-c-tablet-dark.png",
+    "route": "C",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "theme": "dark",
+    "pngSize": [
+      768,
+      1024
+    ],
+    "sha256": "8b2a618fb73a6c9bc59f741ff9bbd39a6c861b80385bc88f4593458e998c8a59"
+  },
+  {
+    "file": "phase5-d-tablet-dark.png",
+    "route": "D",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "theme": "dark",
+    "pngSize": [
+      768,
+      1024
+    ],
+    "sha256": "4bd46fb0d5f438925e8999c4fe0158a8d94b9c4a21a95062bd9688be95778219"
+  },
+  {
+    "file": "phase5-e-tablet-dark.png",
+    "route": "E",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "theme": "dark",
+    "pngSize": [
+      768,
+      1024
+    ],
+    "sha256": "ead41ccc72b6fe7a7327b1fbc93fd1da7d770871607952c68738406e018bba44"
+  },
+  {
+    "file": "phase5-kivo-mobile-dark.png",
+    "route": "Kivo",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "theme": "dark",
+    "pngSize": [
+      390,
+      844
+    ],
+    "sha256": "09752b01317d24ea2d6ca187a41719b2f31f0f67d64d114765783f65430f69d3"
+  },
+  {
+    "file": "phase7-a-mobile-dark.png",
+    "route": "A",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "theme": "dark",
+    "pngSize": [
+      390,
+      844
+    ],
+    "sha256": "b01382429aaa1f72f2171e222031cc29411ee45ba1c12c09ae2299011fba0723"
+  },
+  {
+    "file": "phase6-b-mobile-dark.png",
+    "route": "B",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "theme": "dark",
+    "pngSize": [
+      390,
+      844
+    ],
+    "sha256": "55c7bb4a0ee480839d76e7e92ab128dddcb9cf2dee7cf46e2dc3bf4661208dae"
+  },
+  {
+    "file": "phase5-f-transparent-mobile-dark.png",
+    "route": "F",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "theme": "dark",
+    "pngSize": [
+      390,
+      844
+    ],
+    "sha256": "aa1fb0f5f7105adb0dab3fc4b259cd9d0799e823c8084a18eeddf42fb49a0143"
+  },
+  {
+    "file": "phase6-g-mobile-dark.png",
+    "route": "G",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "theme": "dark",
+    "pngSize": [
+      390,
+      844
+    ],
+    "sha256": "92dc215f2a9cf34731afd834ca6b585578ad58f63d6e9e25f5d256c959dd3b68"
+  },
+  {
+    "file": "phase4-c-mobile-dark.png",
+    "route": "C",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "theme": "dark",
+    "pngSize": [
+      390,
+      844
+    ],
+    "sha256": "eaaeb9ef6e0ea50d61d8c68c199bc85745a542b57fe6eaeb90debeecc2c6b07c"
+  },
+  {
+    "file": "phase5-d-mobile-dark.png",
+    "route": "D",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "theme": "dark",
+    "pngSize": [
+      390,
+      844
+    ],
+    "sha256": "55e809d22032b40a12ec7b109ad329fda550fc380827313ccc92177f88d816f9"
+  },
+  {
+    "file": "phase5-e-mobile-dark.png",
+    "route": "E",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "theme": "dark",
+    "pngSize": [
+      390,
+      844
+    ],
+    "sha256": "eedd171edc6cc4d147700e99f4e8e74669731c5e3b5ba3d93257c0e2f31f7f83"
+  },
+  {
+    "file": "phase7-avatar-account-desktop-light.png",
+    "route": "/account/profile",
+    "theme": "light",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "sha256": "3cb0dd09025cb3c3a3d81bc0f8f9f72f5b9794f6d21766f72b495dfb0a5a021a"
+  },
+  {
+    "file": "phase7-avatar-company-desktop-light.png",
+    "route": "/settings/company-profile",
+    "theme": "light",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "sha256": "a46285254b8ec79612186675af118a8a337db51c70287781f1b501fccc54eeab"
+  },
+  {
+    "file": "phase7-avatar-third-parties-desktop-light.png",
+    "route": "/third-parties",
+    "theme": "light",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "sha256": "c61578126337db3ed5c7f57974e80cb7dd37d014de498f0bc07dd1c203abc5cc"
+  },
+  {
+    "file": "phase7-avatar-account-desktop-dark.png",
+    "route": "/account/profile",
+    "theme": "dark",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "sha256": "fb206687a0944ef130085557fc50f867e970c3d123b49d0395b13dfe98e9ba38"
+  },
+  {
+    "file": "phase7-avatar-company-desktop-dark.png",
+    "route": "/settings/company-profile",
+    "theme": "dark",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "sha256": "26ea34cd38d965f743d16f20e741fe641b55eaadadf7211a87a42fd207b8ed29"
+  },
+  {
+    "file": "phase7-avatar-third-parties-desktop-dark.png",
+    "route": "/third-parties",
+    "theme": "dark",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "sha256": "c3b3d7610abd1439539e63cf8722d28154d487ef369a6993fadec03914279849"
+  },
+  {
+    "file": "phase7-avatar-account-tablet-light.png",
+    "route": "/account/profile",
+    "theme": "light",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "sha256": "334872c476dd6f5d7800408d2a37a16cc0287c4c2bbd4e78b659ae91bf55e3aa"
+  },
+  {
+    "file": "phase7-avatar-company-tablet-light.png",
+    "route": "/settings/company-profile",
+    "theme": "light",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "sha256": "365263f7a06f2575598c6ef1461155c01ef0500cec37778624b46f70841c7f79"
+  },
+  {
+    "file": "phase7-avatar-third-parties-tablet-light.png",
+    "route": "/third-parties",
+    "theme": "light",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "sha256": "1c723d42eb5da9724ad80836d44328135e34f513f7c45f110dc0bd9616150bb6"
+  },
+  {
+    "file": "phase7-avatar-account-tablet-dark.png",
+    "route": "/account/profile",
+    "theme": "dark",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "sha256": "edf97cb57634076afa58ed842c7ee1753ace1de186411fb7de476460ed8390fb"
+  },
+  {
+    "file": "phase7-avatar-company-tablet-dark.png",
+    "route": "/settings/company-profile",
+    "theme": "dark",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "sha256": "d0aed78c15a1ff4511c11a92a9c3b4aec1291413173d9b8cd987f277be6c5807"
+  },
+  {
+    "file": "phase7-avatar-third-parties-tablet-dark.png",
+    "route": "/third-parties",
+    "theme": "dark",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "sha256": "04fd5e0e4d0fd08b365d1eff119daf0174c0ebea0ca1c1ebeface151cabd7e2e"
+  },
+  {
+    "file": "phase7-avatar-account-mobile-light.png",
+    "route": "/account/profile",
+    "theme": "light",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "sha256": "074d5d6c4bfecb8800d3f9af838965bc40985e58f1b8b650ab1e5454c80bf350"
+  },
+  {
+    "file": "phase7-avatar-company-mobile-light.png",
+    "route": "/settings/company-profile",
+    "theme": "light",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "sha256": "e0906199e7bd5be1bf8b4baf0445151f034a771938aecefaef5e9066ca052a27"
+  },
+  {
+    "file": "phase7-avatar-third-parties-mobile-light.png",
+    "route": "/third-parties",
+    "theme": "light",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "sha256": "7e67204df05571818582e206cfd8a0d312b76367449f8703e1691d02494fa2d2"
+  },
+  {
+    "file": "phase7-avatar-account-mobile-dark.png",
+    "route": "/account/profile",
+    "theme": "dark",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "sha256": "ee336a08d05374f1f1dd056e690561fb5de4a28e044633937bf08581113fb3c3"
+  },
+  {
+    "file": "phase7-avatar-company-mobile-dark.png",
+    "route": "/settings/company-profile",
+    "theme": "dark",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "sha256": "7ca08097c34dd4111d0cfd050b482871a25995d97ceb33ef49ed8ea6605580b4"
+  },
+  {
+    "file": "phase7-avatar-third-parties-mobile-dark.png",
+    "route": "/third-parties",
+    "theme": "dark",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "sha256": "c736583dec9242174e5299dcd99b75228e2ff33ac9393fb77f0e65f56e3ea04e"
+  },
+  {
+    "file": "phase7-before-a-desktop-light.png",
+    "source": "phase7-a-desktop-light.png",
+    "sha256": "35d9b08201ae345f8daa065b5b606b4ec866e0fbe8308839b6d58675b392cda6"
+  },
+  {
+    "file": "phase7-before-a-desktop-dark.png",
+    "source": "phase7-a-desktop-dark.png",
+    "sha256": "aafa22350763637bed04c504345ad834ad117246737e62b4122fed8c86131b17"
+  },
+  {
+    "file": "phase7-before-a-tablet-light.png",
+    "source": "phase7-a-tablet-light.png",
+    "sha256": "a2a82aa30a825159b50d5c209a4bbd36543cb9899fe622727827d0373346631e"
+  },
+  {
+    "file": "phase7-before-a-tablet-dark.png",
+    "source": "phase7-a-tablet-dark.png",
+    "sha256": "b25f84fb7a50d1e81e400cafb58c61a48e0e7f7b1571cf1c2013975a1858075b"
+  },
+  {
+    "file": "phase7-before-a-mobile-light.png",
+    "source": "phase7-a-mobile-light.png",
+    "sha256": "4621174f926287a4415e17b8017e6122b34e1155a319f6d3c885655390eaaaff"
+  },
+  {
+    "file": "phase7-before-a-mobile-dark.png",
+    "source": "phase7-a-mobile-dark.png",
+    "sha256": "b01382429aaa1f72f2171e222031cc29411ee45ba1c12c09ae2299011fba0723"
+  },
+  {
+    "file": "phase7-before-g-desktop-light.png",
+    "source": "phase6-g-desktop-light.png",
+    "sha256": "ec3ede906c7d0378abe3b05afeebb5b668023bec31f8687517c4118d6771e3a6"
+  },
+  {
+    "file": "phase7-before-g-desktop-dark.png",
+    "source": "phase6-g-desktop-dark.png",
+    "sha256": "38b43a8b7a946f04832dcaa38e3f48de9745652df7ab4581011915bef3f09a97"
+  },
+  {
+    "file": "phase7-before-g-tablet-light.png",
+    "source": "phase6-g-tablet-light.png",
+    "sha256": "cffa1ca221e1a1bbd83670e3ad3455eed27482d1bb769a2ef0975545ea6d4fe1"
+  },
+  {
+    "file": "phase7-before-g-tablet-dark.png",
+    "source": "phase6-g-tablet-dark.png",
+    "sha256": "327c44f7a695725d70e4c891b4512363491e6e6fe147c007da97ba09041069df"
+  },
+  {
+    "file": "phase7-before-g-mobile-light.png",
+    "source": "phase6-g-mobile-light.png",
+    "sha256": "8c1f9cccaf957db69f274215c86920b8c6fe42a2b3445a1af2498f203431798c"
+  },
+  {
+    "file": "phase7-before-g-mobile-dark.png",
+    "source": "phase6-g-mobile-dark.png",
+    "sha256": "04547720b1e48a5f6a1b9e7d420982be871368dfd79bc084fdbeea1d53da1592"
+  }
+]

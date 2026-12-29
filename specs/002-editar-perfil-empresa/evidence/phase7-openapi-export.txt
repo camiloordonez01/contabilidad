@@ -1,0 +1,56 @@
+
+> contabilidad-backend@0.1.0 openapi:export
+> ts-node scripts/export-openapi.ts
+
+{"level":"log","pid":27256,"timestamp":1798498570782,"message":{"message":"AccessController {/api/v1/me/access}:"}}
+{"level":"log","pid":27256,"timestamp":1798498570785,"message":{"message":"Mapped {/api/v1/me/access, GET} route"}}
+{"level":"log","pid":27256,"timestamp":1798498570785,"message":{"message":"AuthController {/api/v1/auth}:"}}
+{"level":"log","pid":27256,"timestamp":1798498570786,"message":{"message":"Mapped {/api/v1/auth/login, POST} route"}}
+{"level":"log","pid":27256,"timestamp":1798498570786,"message":{"message":"Mapped {/api/v1/auth/refresh, POST} route"}}
+{"level":"log","pid":27256,"timestamp":1798498570786,"message":{"message":"Mapped {/api/v1/auth/logout, POST} route"}}
+{"level":"log","pid":27256,"timestamp":1798498570786,"message":{"message":"PasswordController {/api/v1/me/password}:"}}
+{"level":"log","pid":27256,"timestamp":1798498570786,"message":{"message":"Mapped {/api/v1/me/password, POST} route"}}
+{"level":"log","pid":27256,"timestamp":1798498570786,"message":{"message":"ProfileController {/api/v1}:"}}
+{"level":"log","pid":27256,"timestamp":1798498570787,"message":{"message":"Mapped {/api/v1/me, GET} route"}}
+{"level":"log","pid":27256,"timestamp":1798498570787,"message":{"message":"Mapped {/api/v1/me/profile, PATCH} route"}}
+{"level":"log","pid":27256,"timestamp":1798498570788,"message":{"message":"Mapped {/api/v1/me/avatar, PUT} route"}}
+{"level":"log","pid":27256,"timestamp":1798498570788,"message":{"message":"Mapped {/api/v1/me/avatar, GET} route"}}
+{"level":"log","pid":27256,"timestamp":1798498570788,"message":{"message":"SessionsController {/api/v1/me/sessions}:"}}
+{"level":"log","pid":27256,"timestamp":1798498570788,"message":{"message":"Mapped {/api/v1/me/sessions, GET} route"}}
+{"level":"log","pid":27256,"timestamp":1798498570789,"message":{"message":"Mapped {/api/v1/me/sessions/:id, DELETE} route"}}
+{"level":"log","pid":27256,"timestamp":1798498570789,"message":{"message":"CompanyProfileController {/api/v1/companies/:companyId/profile}:"}}
+{"level":"log","pid":27256,"timestamp":1798498570789,"message":{"message":"Mapped {/api/v1/companies/:companyId/profile, GET} route"}}
+{"level":"log","pid":27256,"timestamp":1798498570789,"message":{"message":"Mapped {/api/v1/companies/:companyId/profile/logo, GET} route"}}
+{"level":"log","pid":27256,"timestamp":1798498570790,"message":{"message":"Mapped {/api/v1/companies/:companyId/profile, PATCH} route"}}
+{"level":"log","pid":27256,"timestamp":1798498570790,"message":{"message":"ThirdPartyImportController {/api/v1/companies/:companyId/third-parties}:"}}
+{"level":"log","pid":27256,"timestamp":1798498570790,"message":{"message":"Mapped {/api/v1/companies/:companyId/third-parties/import-template, GET} route"}}
+{"level":"log","pid":27256,"timestamp":1798498570790,"message":{"message":"Mapped {/api/v1/companies/:companyId/third-parties/imports, POST} route"}}
+{"level":"log","pid":27256,"timestamp":1798498570790,"message":{"message":"Mapped {/api/v1/companies/:companyId/third-parties/imports/:importId, GET} route"}}
+{"level":"log","pid":27256,"timestamp":1798498570790,"message":{"message":"Mapped {/api/v1/companies/:companyId/third-parties/imports/:importId/review, GET} route"}}
+{"level":"log","pid":27256,"timestamp":1798498570791,"message":{"message":"Mapped {/api/v1/companies/:companyId/third-parties/imports/:importId/errors.xlsx, GET} route"}}
+{"level":"log","pid":27256,"timestamp":1798498570791,"message":{"message":"Mapped {/api/v1/companies/:companyId/third-parties/imports/:importId/confirm, POST} route"}}
+{"level":"log","pid":27256,"timestamp":1798498570791,"message":{"message":"Mapped {/api/v1/companies/:companyId/third-parties/imports/:importId/cancel, POST} route"}}
+{"level":"log","pid":27256,"timestamp":1798498570791,"message":{"message":"Mapped {/api/v1/companies/:companyId/third-parties/imports/:importId/resume, POST} route"}}
+{"level":"log","pid":27256,"timestamp":1798498570791,"message":{"message":"ThirdPartyExportController {/api/v1/companies/:companyId/third-parties}:"}}
+{"level":"log","pid":27256,"timestamp":1798498570792,"message":{"message":"Mapped {/api/v1/companies/:companyId/third-parties/export, GET} route"}}
+{"level":"log","pid":27256,"timestamp":1798498570792,"message":{"message":"ThirdPartiesController {/api/v1/companies/:companyId/third-parties}:"}}
+{"level":"log","pid":27256,"timestamp":1798498570792,"message":{"message":"Mapped {/api/v1/companies/:companyId/third-parties, GET} route"}}
+{"level":"log","pid":27256,"timestamp":1798498570792,"message":{"message":"Mapped {/api/v1/companies/:companyId/third-parties/:id, GET} route"}}
+{"level":"log","pid":27256,"timestamp":1798498570792,"message":{"message":"Mapped {/api/v1/companies/:companyId/third-parties/:id, PATCH} route"}}
+{"level":"log","pid":27256,"timestamp":1798498570792,"message":{"message":"Mapped {/api/v1/companies/:companyId/third-parties/:id/status, POST} route"}}
+{"level":"log","pid":27256,"timestamp":1798498570792,"message":{"message":"Mapped {/api/v1/companies/:companyId/third-parties/:id/identification-history, GET} route"}}
+{"level":"log","pid":27256,"timestamp":1798498570793,"message":{"message":"Mapped {/api/v1/companies/:companyId/third-parties, POST} route"}}
+{"level":"log","pid":27256,"timestamp":1798498570793,"message":{"message":"TaxonomyController {/api/v1/companies/:companyId}:"}}
+{"level":"log","pid":27256,"timestamp":1798498570793,"message":{"message":"Mapped {/api/v1/companies/:companyId/categories, GET} route"}}
+{"level":"log","pid":27256,"timestamp":1798498570793,"message":{"message":"Mapped {/api/v1/companies/:companyId/categories, POST} route"}}
+{"level":"log","pid":27256,"timestamp":1798498570793,"message":{"message":"Mapped {/api/v1/companies/:companyId/categories/:id, PATCH} route"}}
+{"level":"log","pid":27256,"timestamp":1798498570793,"message":{"message":"Mapped {/api/v1/companies/:companyId/categories/:id, DELETE} route"}}
+{"level":"log","pid":27256,"timestamp":1798498570793,"message":{"message":"Mapped {/api/v1/companies/:companyId/labels, GET} route"}}
+{"level":"log","pid":27256,"timestamp":1798498570793,"message":{"message":"Mapped {/api/v1/companies/:companyId/labels, POST} route"}}
+{"level":"log","pid":27256,"timestamp":1798498570793,"message":{"message":"Mapped {/api/v1/companies/:companyId/labels/:id, PATCH} route"}}
+{"level":"log","pid":27256,"timestamp":1798498570794,"message":{"message":"Mapped {/api/v1/companies/:companyId/labels/:id, DELETE} route"}}
+{"level":"log","pid":27256,"timestamp":1798498570794,"message":{"message":"Mapped {/api/v1/companies/:companyId/third-parties/:id/assignments, PUT} route"}}
+{"level":"log","pid":27256,"timestamp":1798498570794,"message":{"message":"HealthController {/api/v1/health}:"}}
+{"level":"log","pid":27256,"timestamp":1798498570794,"message":{"message":"Mapped {/api/v1/health/live, GET} route"}}
+{"level":"log","pid":27256,"timestamp":1798498570794,"message":{"message":"Mapped {/api/v1/health/ready, GET} route"}}
+{"level":"log","pid":27256,"timestamp":1798498570798,"message":{"message":"Nest application successfully started"}}

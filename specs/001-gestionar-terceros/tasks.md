@@ -93,3 +93,14 @@ description: "Task list for the single-document third-party change"
 ## Cierre de implementación — 2026-12-26
 
 51/51 tareas completas. Validación y límites en [informe vigente](validation-single-identity.md); capturas y comparación en [evidencia de documento único](evidence/single-identity/README.md). La matriz completa backend pasó sin carga de navegador concurrente; el intento con contención se conserva por trazabilidad. Los estudios con participantes de SC-001/SC-002 no se ejecutaron.
+
+## Ampliación de permisos explícitos — 2026-12-27
+
+Trazabilidad: [matriz y decisiones](permissions.md), FR-001/FR-021 y [validación](validation-permissions.md).
+
+- [x] T052 Ampliar catálogo y política de identidad; crear migración reversible con concesiones explícitas para ambos roles y paridad ORM/SQL.
+- [x] T053 Autorizar todas las operaciones de terceros con lectura, permiso específico, sesión y empresa; eliminar listas de roles permitidos.
+- [x] T054 Separar preparación interna del alta manual; importar y revalidar por fila sin exigir crear/editar manualmente.
+- [x] T055 Aplicar capacidades a navegación, URLs, consultas, detalle, asignaciones, taxonomía e importación/exportación, conservando lectura tras rechazos de acciones.
+- [x] T056 Verificar instalación, evolución, reversión, acceso permitido/denegado, revocación y alcance con PostgreSQL y HTTP reales.
+- [x] T057 Verificar recorridos de permisos en navegador, foco y capturas en 1440/768/390 px, claro/oscuro; registrar evidencia y límites.
