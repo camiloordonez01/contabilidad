@@ -1,5 +1,5 @@
 {
-  "url": "http://127.0.0.1:5173/third-parties?vista=etiquetas&organizacionQ=inexistente&organizacionEstructura=all&status=active&page=1&pageSize=25",
+  "url": "http://127.0.0.1:5187/third-parties?vista=etiquetas&organizacionQ=inexistente&organizacionEstructura=all&status=active&page=1&pageSize=25",
   "viewport": {
     "width": 390,
     "height": 844

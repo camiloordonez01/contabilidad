@@ -1,5 +1,5 @@
 {
-  "url": "http://127.0.0.1:5173/third-parties?vista=directorio&organizacionEstructura=all&status=active&classifications=%5B%22supplier%22%5D&page=1&pageSize=25",
+  "url": "http://127.0.0.1:5187/third-parties?vista=directorio&organizacionEstructura=all&status=active&classifications=%5B%22supplier%22%5D&page=1&pageSize=25",
   "viewport": {
     "width": 768,
     "height": 1024

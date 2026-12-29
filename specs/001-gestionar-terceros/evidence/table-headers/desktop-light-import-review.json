@@ -1,5 +1,5 @@
 {
-  "url": "http://127.0.0.1:5173/third-parties?vista=importacion&importacion=3a8ff4a5-4574-4fd9-a0a2-000000000009&revisionPagina=1&organizacionEstructura=all&status=active&page=1&pageSize=25",
+  "url": "http://127.0.0.1:5187/third-parties?vista=importacion&importacion=3a8ff4a5-4574-4fd9-a0a2-000000000009&revisionPagina=1&organizacionEstructura=all&status=active&page=1&pageSize=25",
   "viewport": {
     "width": 1440,
     "height": 900
