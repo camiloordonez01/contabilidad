@@ -1,0 +1,150 @@
+
+[WebServer] (node:27000) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] $ vite "--host" "127.0.0.1" "--port" "4175" "--strictPort"
+
+
+[WebServer] (node:24252) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 44 tests using 1 worker
+
+(node:24164) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+
+(Use `node --trace-warnings ...` to show where the warning was created)
+[1/44] [chromium] › e2e\company-profile-edit.spec.ts:98:1 › C: validates all fields, links messages, focuses the first error and derives the NIT digit
+[2/44] [chromium] › e2e\company-profile-edit.spec.ts:134:1 › D: cancels only after confirmation through Cancel, Escape, close and outside click
+[3/44] [chromium] › e2e\company-profile-edit.spec.ts:178:1 › D: blocks browser Back and internal navigation, following the destination once on discard
+[4/44] [chromium] › e2e\company-profile-edit.spec.ts:207:1 › E: blocks duplicate submissions, editing and closure until a single confirmed save
+[5/44] [chromium] › e2e\company-profile-edit.spec.ts:244:1 › E: retains the original base version when the query refetches during editing
+[6/44] [chromium] › e2e\company-profile-edit.spec.ts:278:1 › E: associates server field errors and focuses the first field after re-enabling inputs
+[7/44] [chromium] › e2e\company-profile-edit.spec.ts:312:1 › E: keeps the draft for a confirmed rejection and retries with the original change identifier
+[8/44] [chromium] › e2e\company-profile-edit.spec.ts:338:1 › E: never reissues an uncertain write, including failed and successful checking
+  1) [chromium] › e2e\company-profile-edit.spec.ts:338:1 › E: never reissues an uncertain write, including failed and successful checking 
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByRole('dialog', { name: 'Editar perfil', exact: true }).getByText('La ficha vigente tiene diferencias. Revisa cada campo antes de guardar.')
+    Expected: visible
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" getByRole('dialog', { name: 'Editar perfil', exact: true }).getByText('La ficha vigente tiene diferencias. Revisa cada campo antes de guardar.') with timeout 5000ms
+      - waiting for getByRole('dialog', { name: 'Editar perfil', exact: true }).getByText('La ficha vigente tiene diferencias. Revisa cada campo antes de guardar.')
+
+
+      358 |   await expect(
+      359 |     editor.getByText('La ficha vigente tiene diferencias. Revisa cada campo antes de guardar.'),
+    > 360 |   ).toBeVisible()
+          |     ^
+      361 |   await expect(editor.locator('#company-profile-conflict-title')).toBeFocused()
+      362 |   await expect(editor.getByRole('button', { name: 'Guardar cambios' })).toBeDisabled()
+      363 |   await expect(editor.getByLabel('Ciudad')).toHaveValue('Borrador conservado')
+        at C:\Users\camilo\Documents\Proyectos\personales\contabilidad\frontend\e2e\company-profile-edit.spec.ts:360:5
+
+    Error Context: test-results\phase7-real\company-profile-edit-E-nev-57c3c-led-and-successful-checking-chromium\error-context.md
+
+    Error Context: test-results\phase7-real\company-profile-edit-E-nev-57c3c-led-and-successful-checking-chromium\error-context.md
+
+
+[9/44] [chromium] › e2e\company-profile-edit.spec.ts:367:1 › E: removes the editor and its draft after effective permission revocation
+[10/44] [chromium] › e2e\company-profile-edit.spec.ts:387:1 › E: clears the protected profile and draft when read permission is revoked
+[11/44] [chromium] › e2e\company-profile-edit.spec.ts:411:5 › C–E visual: desktop light
+[12/44] [chromium] › e2e\company-profile-edit.spec.ts:411:5 › C–E visual: desktop dark
+[13/44] [chromium] › e2e\company-profile-edit.spec.ts:411:5 › C–E visual: tablet light
+[14/44] [chromium] › e2e\company-profile-edit.spec.ts:411:5 › C–E visual: tablet dark
+[15/44] [chromium] › e2e\company-profile-edit.spec.ts:411:5 › C–E visual: mobile light
+[16/44] [chromium] › e2e\company-profile-edit.spec.ts:411:5 › C–E visual: mobile dark
+
+(node:31096) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[17/44] [chromium] › e2e\company-profile-logo.spec.ts:122:1 › preserves the valid proposal and text on cancellation, invalid content, size and pixels; undo affects only the logo
+[18/44] [chromium] › e2e\company-profile-logo.spec.ts:148:1 › keeps the proposal after a late server rejection and focuses the selector
+[19/44] [chromium] › e2e\company-profile-logo.spec.ts:177:1 › supports keyboard selection, undo, focus containment, discard and object URL release
+[20/44] [chromium] › e2e\company-profile-logo.spec.ts:248:5 › D–F visual: desktop light
+[21/44] [chromium] › e2e\company-profile-logo.spec.ts:248:5 › D–F visual: desktop dark
+[22/44] [chromium] › e2e\company-profile-logo.spec.ts:248:5 › D–F visual: tablet light
+[23/44] [chromium] › e2e\company-profile-logo.spec.ts:248:5 › D–F visual: tablet dark
+[24/44] [chromium] › e2e\company-profile-logo.spec.ts:248:5 › D–F visual: mobile light
+[25/44] [chromium] › e2e\company-profile-logo.spec.ts:248:5 › D–F visual: mobile dark
+[26/44] [chromium] › e2e\company-profile-read.spec.ts:38:1 › loads the empty profile from menu, reload and direct link
+  2) [chromium] › e2e\company-profile-read.spec.ts:38:1 › loads the empty profile from menu, reload and direct link 
+
+    Test timeout of 30000ms exceeded.
+
+    Error: locator.click: Test timeout of 30000ms exceeded.
+    Call log:
+      - waiting for getByRole('button', { name: '779dff4b-64d9-4c02-b127-5b53235567cd@example.com' })
+
+
+       at fixtures\real-identity.ts:7
+
+       5 |
+       6 | export async function signOut(page: Page, email: string) {
+    >  7 |   await page.getByRole('button', { name: email }).click()
+         |                                                   ^
+       8 |   await page.getByRole('menuitem', { name: 'Cerrar sesión' }).click()
+       9 |   await expect(page).toHaveURL(/\/login(?:\?|$)/)
+      10 | }
+        at signOut (C:\Users\camilo\Documents\Proyectos\personales\contabilidad\frontend\e2e\fixtures\real-identity.ts:7:51)
+        at C:\Users\camilo\Documents\Proyectos\personales\contabilidad\frontend\e2e\company-profile-read.spec.ts:100:9
+
+    Error Context: test-results\phase7-real\company-profile-read-loads-0df50-menu-reload-and-direct-link-chromium\error-context.md
+
+    Error Context: test-results\phase7-real\company-profile-read-loads-0df50-menu-reload-and-direct-link-chromium\error-context.md
+
+
+[27/44] [chromium] › e2e\company-profile-read.spec.ts:103:1 › keeps the read-only route usable on mobile and hides editing
+(node:25832) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+[28/44] [chromium] › e2e\company-profile-real.spec.ts:31:1 › US3: publishes a local logo to a second account, safely retries preparation failure and preserves the personal avatar
+[29/44] [chromium] › e2e\company-profile-real.spec.ts:154:1 › US2: saves text with keep when the private logo download fails
+[30/44] [chromium] › e2e\company-profile-real.spec.ts:190:1 › US2: shares confirmed text with the second editor, clears optionals and isolates B and My profile
+[31/44] [chromium] › e2e\company-profile-real.spec.ts:281:1 › renders the complete company B profile and its private logo
+[32/44] [chromium] › e2e\company-profile-real.spec.ts:307:1 › US4: two real editors advance one version and reject the stale proposal
+[33/44] [chromium] › e2e\company-profile-recovery.spec.ts:25:1 › captures recorrido B without update permission across the three viewports
+[34/44] [chromium] › e2e\company-profile-recovery.spec.ts:53:1 › keeps the proposal after an ambiguous response and never retries PATCH automatically
+[35/44] [chromium] › e2e\company-profile-recovery.spec.ts:78:1 › allows retry only after a confirmed not_applied response and coordinates two editors
+[36/44] [chromium] › e2e\company-profile-recovery.spec.ts:106:1 › offers only another GET when confirmation and the check itself fail
+[37/44] [chromium] › e2e\company-profile-recovery.spec.ts:142:1 › captures recorrido G in desktop, tablet and 390px light and dark themes
+[38/44] [chromium] › e2e\company-profile-states.spec.ts:51:1 › preserves the requested destination before login
+[39/44] [chromium] › e2e\company-profile-states.spec.ts:57:1 › shows slow loading, retries a failed read, and never displays stale company data
+[40/44] [chromium] › e2e\identity-real.spec.ts:17:1 › real backend: valid login, reload, effective access and logout
+[41/44] [chromium] › e2e\identity-real.spec.ts:28:1 › real backend: invalid credentials and anonymous refresh use credentials and CORS
+[42/44] [chromium] › e2e\identity-real.spec.ts:44:1 › real backend rejects disallowed Origin before changing cookies
+[43/44] [chromium] › e2e\identity-real.spec.ts:53:1 › real backend persists profile and avatar and rotates password sessions
+[44/44] [chromium] › e2e\third-parties-real.spec.ts:5:1 › real backend creates, replaces, audits and disables a singular identity from the browser
+  3) [chromium] › e2e\third-parties-real.spec.ts:5:1 › real backend creates, replaces, audits and disables a singular identity from the browser 
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByRole('heading', { name: 'Directorio de terceros', exact: true })
+    Expected: visible
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" getByRole('heading', { name: 'Directorio de terceros', exact: true }) with timeout 5000ms
+      - waiting for getByRole('heading', { name: 'Directorio de terceros', exact: true })
+
+
+      19 |     await expect(
+      20 |       page.getByRole('heading', { name: 'Directorio de terceros', exact: true }),
+    > 21 |     ).toBeVisible()
+         |       ^
+      22 |     await page.getByRole('link', { name: 'Nuevo', exact: true }).click()
+      23 |     const form = page.getByRole('dialog', { name: 'Nuevo tercero', exact: true })
+      24 |     await form.getByLabel('Nombres', { exact: true }).fill('Persona sintética de integración')
+        at C:\Users\camilo\Documents\Proyectos\personales\contabilidad\frontend\e2e\third-parties-real.spec.ts:21:7
+
+    Error Context: test-results\phase7-real\third-parties-real-real-ba-22d4f-r-identity-from-the-browser-chromium\error-context.md
+
+
+  3 failed
+    [chromium] › e2e\company-profile-edit.spec.ts:338:1 › E: never reissues an uncertain write, including failed and successful checking 
+    [chromium] › e2e\company-profile-read.spec.ts:38:1 › loads the empty profile from menu, reload and direct link 
+    [chromium] › e2e\third-parties-real.spec.ts:5:1 › real backend creates, replaces, audits and disables a singular identity from the browser 
+  9 did not run
+  32 passed (4.1m)

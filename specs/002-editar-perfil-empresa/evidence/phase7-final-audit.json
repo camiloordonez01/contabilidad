@@ -1,0 +1,24 @@
+{
+  "checkedAt": "2026-12-29T00:18:55.597152+00:00",
+  "checkedMarkdownFiles": 14,
+  "brokenLinks": [],
+  "screenshotSources": 78,
+  "changedScreenshotHashes": [],
+  "avatarCases": 18,
+  "minAvatarContrast": 5.649373792394581,
+  "axeViolations": 0,
+  "axeIncomplete": 0,
+  "gCaptures": 6,
+  "allGComparisonsAboveFooter": true,
+  "openapiOperations": 40,
+  "profileOperations": [
+    "get /api/v1/companies/{companyId}/profile",
+    "patch /api/v1/companies/{companyId}/profile",
+    "get /api/v1/companies/{companyId}/profile/logo"
+  ],
+  "taskCount": 74,
+  "pendingTasks": [
+    "T073"
+  ],
+  "taskBodyPreserved": true
+}

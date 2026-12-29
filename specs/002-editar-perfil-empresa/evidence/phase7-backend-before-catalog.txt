@@ -1,0 +1,227 @@
+
+> contabilidad-backend@0.1.0 verify:all
+> npm run verify && npm run test:integration && npm run test:e2e
+
+
+> contabilidad-backend@0.1.0 verify
+> npm run typecheck && npm run lint && npm run format:check && npm test && npm run test:architecture && npm run build
+
+
+> contabilidad-backend@0.1.0 typecheck
+> tsc --noEmit
+
+
+> contabilidad-backend@0.1.0 lint
+> eslint .
+
+
+> contabilidad-backend@0.1.0 format:check
+> prettier --check .
+
+Checking formatting...
+All matched files use Prettier code style!
+
+> contabilidad-backend@0.1.0 test
+> node --experimental-vm-modules node_modules/jest/bin/jest.js --selectProjects unit --runInBand
+
+Running one project: unit
+(node:22412) ExperimentalWarning: VM Modules is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+Test Suites: 49 passed, 49 total
+Tests:       416 passed, 416 total
+Snapshots:   0 total
+Time:        18.165 s
+Ran all test suites.
+
+> contabilidad-backend@0.1.0 test:architecture
+> node --experimental-vm-modules node_modules/jest/bin/jest.js --selectProjects architecture --runInBand
+
+Running one project: architecture
+(node:23204) ExperimentalWarning: VM Modules is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+Test Suites: 6 passed, 6 total
+Tests:       57 passed, 57 total
+Snapshots:   0 total
+Time:        18.67 s, estimated 22 s
+Ran all test suites.
+
+> contabilidad-backend@0.1.0 build
+> nest build && npm run build:tools
+
+
+> contabilidad-backend@0.1.0 build:tools
+> nest build --path tsconfig.tools.json
+
+
+> contabilidad-backend@0.1.0 test:integration
+> node --experimental-vm-modules node_modules/jest/bin/jest.js --selectProjects integration --runInBand
+
+Running one project: integration
+(node:30924) ExperimentalWarning: VM Modules is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+Test Suites: 23 passed, 23 total
+Tests:       171 passed, 171 total
+Snapshots:   0 total
+Time:        270.921 s
+Ran all test suites.
+
+> contabilidad-backend@0.1.0 test:e2e
+> node --experimental-vm-modules node_modules/jest/bin/jest.js --selectProjects e2e --runInBand
+
+Running one project: e2e
+(node:22440) ExperimentalWarning: VM Modules is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+FAIL e2e tests/e2e/http.e2e-spec.ts
+  ● HTTP contracts through the real application › shares the organization entry contract between HTTP and identity through real composition
+
+    Message is not registered: organizations.profile_read
+
+      89 |
+      90 |     if (!message) {
+    > 91 |       throw new Error(`Message is not registered: ${code}`);
+         |             ^
+      92 |     }
+      93 |
+      94 |     return message;
+
+      at MessageResolver.resolve (src/platform/messages/messages.ts:91:13)
+      at configureHttp (src/platform/http/configure-http.ts:96:20)
+      at Object.<anonymous> (tests/e2e/http.e2e-spec.ts:233:18)
+
+  ● HTTP contracts through the real application › returns success envelopes with the actual 200 and 201 states
+
+    Message is not registered: organizations.profile_read
+
+      89 |
+      90 |     if (!message) {
+    > 91 |       throw new Error(`Message is not registered: ${code}`);
+         |             ^
+      92 |     }
+      93 |
+      94 |     return message;
+
+      at MessageResolver.resolve (src/platform/messages/messages.ts:91:13)
+      at configureHttp (src/platform/http/configure-http.ts:96:20)
+      at Object.<anonymous> (tests/e2e/http.e2e-spec.ts:233:18)
+
+  ● HTTP contracts through the real application › returns Spanish field issues and rejects unknown fields without exposing values
+
+    Message is not registered: organizations.profile_read
+
+      89 |
+      90 |     if (!message) {
+    > 91 |       throw new Error(`Message is not registered: ${code}`);
+         |             ^
+      92 |     }
+      93 |
+      94 |     return message;
+
+      at MessageResolver.resolve (src/platform/messages/messages.ts:91:13)
+      at configureHttp (src/platform/http/configure-http.ts:96:20)
+      at Object.<anonymous> (tests/e2e/http.e2e-spec.ts:233:18)
+
+  ● HTTP contracts through the real application › formats invalid JSON, missing routes, authentication errors and mapped business errors
+
+    Message is not registered: organizations.profile_read
+
+      89 |
+      90 |     if (!message) {
+    > 91 |       throw new Error(`Message is not registered: ${code}`);
+         |             ^
+      92 |     }
+      93 |
+      94 |     return message;
+
+      at MessageResolver.resolve (src/platform/messages/messages.ts:91:13)
+      at configureHttp (src/platform/http/configure-http.ts:96:20)
+      at Object.<anonymous> (tests/e2e/http.e2e-spec.ts:233:18)
+
+  ● HTTP contracts through the real application › returns a generic 500 and logs the exception through the safe logger boundary
+
+    Message is not registered: organizations.profile_read
+
+      89 |
+      90 |     if (!message) {
+    > 91 |       throw new Error(`Message is not registered: ${code}`);
+         |             ^
+      92 |     }
+      93 |
+      94 |     return message;
+
+      at MessageResolver.resolve (src/platform/messages/messages.ts:91:13)
+      at configureHttp (src/platform/http/configure-http.ts:96:20)
+      at Object.<anonymous> (tests/e2e/http.e2e-spec.ts:233:18)
+
+  ● HTTP contracts through the real application › preserves bodyless, raw and file responses
+
+    Message is not registered: organizations.profile_read
+
+      89 |
+      90 |     if (!message) {
+    > 91 |       throw new Error(`Message is not registered: ${code}`);
+         |             ^
+      92 |     }
+      93 |
+      94 |     return message;
+
+      at MessageResolver.resolve (src/platform/messages/messages.ts:91:13)
+      at configureHttp (src/platform/http/configure-http.ts:96:20)
+      at Object.<anonymous> (tests/e2e/http.e2e-spec.ts:233:18)
+
+  ● HTTP contracts through the real application › keeps request IDs isolated and omits query strings from request logs
+
+    Message is not registered: organizations.profile_read
+
+      89 |
+      90 |     if (!message) {
+    > 91 |       throw new Error(`Message is not registered: ${code}`);
+         |             ^
+      92 |     }
+      93 |
+      94 |     return message;
+
+      at MessageResolver.resolve (src/platform/messages/messages.ts:91:13)
+      at configureHttp (src/platform/http/configure-http.ts:96:20)
+      at Object.<anonymous> (tests/e2e/http.e2e-spec.ts:233:18)
+
+  ● HTTP contracts through the real application › serves health endpoints and reports unavailable persistence as 503
+
+    Message is not registered: organizations.profile_read
+
+      89 |
+      90 |     if (!message) {
+    > 91 |       throw new Error(`Message is not registered: ${code}`);
+         |             ^
+      92 |     }
+      93 |
+      94 |     return message;
+
+      at MessageResolver.resolve (src/platform/messages/messages.ts:91:13)
+      at configureHttp (src/platform/http/configure-http.ts:96:20)
+      at Object.<anonymous> (tests/e2e/http.e2e-spec.ts:233:18)
+
+  ● HTTP contracts through the real application › serves Swagger UI and documents the actual response schema
+
+    Message is not registered: organizations.profile_read
+
+      89 |
+      90 |     if (!message) {
+    > 91 |       throw new Error(`Message is not registered: ${code}`);
+         |             ^
+      92 |     }
+      93 |
+      94 |     return message;
+
+      at MessageResolver.resolve (src/platform/messages/messages.ts:91:13)
+      at configureHttp (src/platform/http/configure-http.ts:96:20)
+      at Object.<anonymous> (tests/e2e/http.e2e-spec.ts:233:18)
+
+
+Test Suites: 1 failed, 16 passed, 17 total
+Tests:       9 failed, 158 passed, 167 total
+Snapshots:   0 total
+Time:        167.19 s
+Ran all test suites.

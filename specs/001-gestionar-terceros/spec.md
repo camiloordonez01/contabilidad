@@ -23,7 +23,7 @@ Este cambio reemplaza las reglas anteriores de documento principal, documentos a
 
 ## User Scenarios & Testing *(mandatory)*
 
-Las historias se prueban por separado con los roles autorizados admin y super-admin, cada uno dentro de su empresa.
+Las historias se prueban por separado con admin y super-admin, que reciben concesiones explícitas, y con subconjuntos de permisos para demostrar que el rol no sustituye la autorización. Cada actor opera dentro de su empresa.
 
 ### User Story 1 - Registrar un tercero con una identidad única (Priority: P1)
 
@@ -118,7 +118,7 @@ Como administrador quiero exportar el directorio que estoy consultando con una f
 
 #### Acceso e integridad
 
-- **FR-001**: Exigir sesión vigente, rol admin o super-admin y autorización sobre la empresa en cada consulta, alta, corrección, cambio de estado, importación, exportación, historial y reanudación.
+- **FR-001**: Exigir sesión vigente, autorización sobre la empresa y permisos explícitos vigentes en cada consulta, alta, corrección, cambio de estado, importación, exportación, historial y reanudación. Todas las operaciones requieren lectura y las acciones adicionales su concesión específica según la [matriz de permisos](permissions.md). Importación es independiente del alta y edición manual; el nombre del rol no concede acceso.
 - **FR-002**: Guardar cada cambio de ficha o cada alta importada de forma completa o no aplicar ningún cambio. Ante datos obsoletos, informar el conflicto y conservar los valores vigentes.
 
 #### Ficha e identidad

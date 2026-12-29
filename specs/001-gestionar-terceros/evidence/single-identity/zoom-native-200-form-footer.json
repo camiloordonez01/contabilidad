@@ -5,7 +5,7 @@
     "height": 900
   },
   "theme": "light",
-  "path": "/third-parties?vista=directorio&panel=alta&status=active&page=1&pageSize=25",
+  "path": "/third-parties?vista=directorio&panel=alta&organizacionEstructura=all&status=active&page=1&pageSize=25",
   "overflow": false,
   "result": "PASS"
 }

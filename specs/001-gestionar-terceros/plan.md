@@ -10,6 +10,10 @@ La solución reutiliza el contexto NestJS/TypeScript, PostgreSQL/TypeORM, React/
 
 ## Technical Context
 
+### Ampliación: permisos explícitos — 2026-12-27
+
+La [matriz de permisos](permissions.md) reemplaza las autorizaciones basadas en nombres de roles. Se amplían catálogo, validaciones de identidad y constraint ORM/SQL mediante una migración adicional; ambos roles reciben las siete concesiones. Cada caso de uso exige lectura y su operación. El importador utiliza un preparador interno sin escrituras y conserva autorización por fila sin requerir alta manual. El frontend consume capacidades explícitas y conserva consultas autorizadas después de un rechazo de escritura. Pruebas y evidencia se registran en [validación de permisos](validation-permissions.md).
+
 **Language/Version**: TypeScript; backend Node >=24.11 <25 con NestJS; frontend React 19.3.1 y Vite
 
 **Primary Dependencies**: TypeORM, pg, class-validator, Swagger, exceljs, TanStack Query/Router, Jest, Vitest y Playwright
@@ -34,7 +38,7 @@ _GATE: Must pass before Phase 0 research. Re-check after Phase 1 design._
 
 - **I. Límites arquitectónicos — PASS**. El dominio permanece en backend/src/contexts/third-parties y la interfaz en frontend/src/modules/third-parties. Los contratos públicos siguen en la raíz del contexto; el scheduler y almacenamiento quedan en sus adaptadores de plataforma.
 - **II. Compatibilidad de APIs — PASS CON CAMBIO EXPLÍCITO**. POST y PATCH pasan de identifications[] y classificationIdentifications a identification singular. contracts/http.md documenta el cambio y 422 para payloads antiguos; no hay conversión silenciosa.
-- **III. Autorización efectiva — PASS**. Las consultas, reemplazos, migración, importación, reanudación y descargas vuelven a comprobar actor, rol, empresa y recurso. El worker autoriza cada fila pendiente.
+- **III. Autorización efectiva — PASS**. Las consultas, reemplazos, importación, reanudación y descargas vuelven a comprobar actor, permisos explícitos, empresa y recurso según la [matriz de permisos](permissions.md). El worker autoriza cada fila pendiente; el nombre del rol no concede acceso.
 - **IV. Exactitud y persistencia — PASS**. La migración es forward-only, la selección canónica es auditable, el reemplazo es atómico y la unicidad se aplica también a fichas deshabilitadas. No hay cálculos monetarios.
 - **V. Pruebas según comportamiento y riesgo — PASS**. Se planifican invariantes de una identidad, migración con ambigüedad, carreras, conflictos de versión, API, Excel, idempotencia, permisos y e2e.
 - **VI. UI y UX — PASS CON EVIDENCIA PENDIENTE**. Se conserva Kivo y los componentes compartidos, se elimina el selector por clasificación y se exige Documento de identidad singular. La evidencia renderizada en los seis pares de viewport/tema, teclado y foco se registra durante implementación; la evidencia histórica no acredita este cambio.

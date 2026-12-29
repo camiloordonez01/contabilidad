@@ -1,0 +1,22 @@
+$ pnpm format:check && pnpm lint && pnpm typecheck && pnpm test && pnpm check:docs
+$ prettier --check .
+Checking formatting...
+All matched files use Prettier code style!
+$ eslint . --max-warnings 0
+$ tsc -b
+$ vitest run
+
+ RUN  v5.1.0 C:/Users/camilo/Documents/Proyectos/personales/contabilidad/frontend
+
+
+ Test Files  19 passed (19)
+      Tests  115 passed (115)
+   Start at  18:35:32
+   Duration  16.29s (environment 56%, setup 17%, import 14%, tests 11%, transform 1%)
+
+Environment  jsdom was created 19 times · 68.42s total, 56% of tracked time
+             create it once per worker with pool: 'vmThreads' (keeps per-file isolation) or isolate: false (shares it across files)
+             learn more: https://vitest.dev/guide/improving-performance#test-environments
+
+$ node scripts/check-docs.mjs
+Documentation links and shared-component story coverage: OK

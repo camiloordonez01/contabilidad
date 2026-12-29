@@ -43,6 +43,10 @@ La [revisión de tablas móviles y cierre de sesión](evidence/mobile-tables/REA
 
 ## Validación, permisos y mensajes
 
+La [ampliación de permisos explícitos](permissions.md) agrega lectura parcial, creación, edición, cambio de estado, gestión de taxonomía, importación y exportación. La navegación y las consultas requieren lectura; las acciones sin concesión se ocultan. La ficha presenta asignaciones como texto cuando no puede editarse y las tablas de taxonomía omiten su columna de acciones sin permiso de gestión. Las URLs directas de escritura muestran una explicación y vuelven a una vista autorizada.
+
+Un rechazo de una acción actualiza el acceso efectivo y cierra el panel afectado sin ocultar el directorio cuando persiste lectura. Perder lectura o cambiar de empresa elimina las consultas del contexto. Se conserva la composición Kivo existente, con teclado, foco visible y diseños móviles. La [validación de permisos](validation-permissions.md) enlaza capturas equivalentes de acceso completo y lectura en escritorio, tableta y móvil, en ambos temas.
+
 Cada campo tiene etiqueta y mensaje asociado; los inválidos exponen aria-invalid y aria-describedby. La validación de servidor sigue siendo autoritativa y verifica país/tipo/persona, DV, unicidad y permisos. Las mutaciones no se reintentan automáticamente. Duplicados y conflictos no cambian datos ni historial. Las consultas se separan por empresa y recurso; 403/404 no revelan recursos ajenos.
 
 Las fichas heredadas ambiguas se bloquean antes de elegir silenciosamente un documento. El despliegue exige una resolución explícita con actor, razón y documento propio de la ficha. Mientras no exista resolución, el detalle explica el bloqueo y no ofrece editar identidades ambiguas. La migración y sus pruebas reales se describen en [quickstart](quickstart.md).

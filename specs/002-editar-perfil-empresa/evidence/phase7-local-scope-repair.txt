@@ -1,0 +1,12 @@
+BEGIN
+DO
+LOCK TABLE
+SELECT 4
+ALTER TABLE
+DO
+ preserved_grants 
+------------------
+                4
+(1 row)
+
+COMMIT
