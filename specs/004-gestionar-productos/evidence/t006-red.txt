@@ -1,0 +1,163 @@
+
+> contabilidad-backend@0.1.0 test:integration
+> node --experimental-vm-modules node_modules/jest/bin/jest.js --selectProjects integration --runInBand --runTestsByPath tests/integration/inventory-access.integration-spec.ts
+
+Running one project: integration
+(node:23672) ExperimentalWarning: VM Modules is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+FAIL integration tests/integration/inventory-access.integration-spec.ts (7.107 s)
+  ● Inventory effective access with real Identity and PostgreSQL › permits a reader directly, independently of branch selection
+
+    Cannot find module 'C:\Users\camilo\Documents\Proyectos\personales\contabilidad\backend\src\contexts\inventory\modules\products\infrastructure\adapters\out\identity\inventory-access.adapter' from 'tests/integration/inventory-access.integration-spec.ts'
+
+      22 |   beforeAll(async () => {
+      23 |     // Runtime lookup keeps these acceptance cases discoverable before T010 exists.
+    > 24 |     const { InventoryAccessAdapter } = jest.requireActual<{ InventoryAccessAdapter: new (current: CurrentAccess) => AccessSubject }>(
+         |                                             ^
+      25 |       resolve('src/contexts/inventory/modules/products/infrastructure/adapters/out/identity/inventory-access.adapter'),
+      26 |     );
+      27 |     database = await inventoryDatabase();
+
+      at Resolver._throwModNotFoundError (node_modules/jest-resolve/build/index.js:1031:11)
+      at Object.<anonymous> (tests/integration/inventory-access.integration-spec.ts:24:45)
+
+  ● Inventory effective access with real Identity and PostgreSQL › denies incomplete grants for writerWithoutRead without deriving capabilities from the role
+
+    Cannot find module 'C:\Users\camilo\Documents\Proyectos\personales\contabilidad\backend\src\contexts\inventory\modules\products\infrastructure\adapters\out\identity\inventory-access.adapter' from 'tests/integration/inventory-access.integration-spec.ts'
+
+      22 |   beforeAll(async () => {
+      23 |     // Runtime lookup keeps these acceptance cases discoverable before T010 exists.
+    > 24 |     const { InventoryAccessAdapter } = jest.requireActual<{ InventoryAccessAdapter: new (current: CurrentAccess) => AccessSubject }>(
+         |                                             ^
+      25 |       resolve('src/contexts/inventory/modules/products/infrastructure/adapters/out/identity/inventory-access.adapter'),
+      26 |     );
+      27 |     database = await inventoryDatabase();
+
+      at Resolver._throwModNotFoundError (node_modules/jest-resolve/build/index.js:1031:11)
+      at Object.<anonymous> (tests/integration/inventory-access.integration-spec.ts:24:45)
+
+  ● Inventory effective access with real Identity and PostgreSQL › denies incomplete grants for taxonomyReader without deriving capabilities from the role
+
+    Cannot find module 'C:\Users\camilo\Documents\Proyectos\personales\contabilidad\backend\src\contexts\inventory\modules\products\infrastructure\adapters\out\identity\inventory-access.adapter' from 'tests/integration/inventory-access.integration-spec.ts'
+
+      22 |   beforeAll(async () => {
+      23 |     // Runtime lookup keeps these acceptance cases discoverable before T010 exists.
+    > 24 |     const { InventoryAccessAdapter } = jest.requireActual<{ InventoryAccessAdapter: new (current: CurrentAccess) => AccessSubject }>(
+         |                                             ^
+      25 |       resolve('src/contexts/inventory/modules/products/infrastructure/adapters/out/identity/inventory-access.adapter'),
+      26 |     );
+      27 |     database = await inventoryDatabase();
+
+      at Resolver._throwModNotFoundError (node_modules/jest-resolve/build/index.js:1031:11)
+      at Object.<anonymous> (tests/integration/inventory-access.integration-spec.ts:24:45)
+
+  ● Inventory effective access with real Identity and PostgreSQL › denies incomplete grants for priceListReader without deriving capabilities from the role
+
+    Cannot find module 'C:\Users\camilo\Documents\Proyectos\personales\contabilidad\backend\src\contexts\inventory\modules\products\infrastructure\adapters\out\identity\inventory-access.adapter' from 'tests/integration/inventory-access.integration-spec.ts'
+
+      22 |   beforeAll(async () => {
+      23 |     // Runtime lookup keeps these acceptance cases discoverable before T010 exists.
+    > 24 |     const { InventoryAccessAdapter } = jest.requireActual<{ InventoryAccessAdapter: new (current: CurrentAccess) => AccessSubject }>(
+         |                                             ^
+      25 |       resolve('src/contexts/inventory/modules/products/infrastructure/adapters/out/identity/inventory-access.adapter'),
+      26 |     );
+      27 |     database = await inventoryDatabase();
+
+      at Resolver._throwModNotFoundError (node_modules/jest-resolve/build/index.js:1031:11)
+      at Object.<anonymous> (tests/integration/inventory-access.integration-spec.ts:24:45)
+
+  ● Inventory effective access with real Identity and PostgreSQL › denies incomplete grants for assignerWithoutCustomers without deriving capabilities from the role
+
+    Cannot find module 'C:\Users\camilo\Documents\Proyectos\personales\contabilidad\backend\src\contexts\inventory\modules\products\infrastructure\adapters\out\identity\inventory-access.adapter' from 'tests/integration/inventory-access.integration-spec.ts'
+
+      22 |   beforeAll(async () => {
+      23 |     // Runtime lookup keeps these acceptance cases discoverable before T010 exists.
+    > 24 |     const { InventoryAccessAdapter } = jest.requireActual<{ InventoryAccessAdapter: new (current: CurrentAccess) => AccessSubject }>(
+         |                                             ^
+      25 |       resolve('src/contexts/inventory/modules/products/infrastructure/adapters/out/identity/inventory-access.adapter'),
+      26 |     );
+      27 |     database = await inventoryDatabase();
+
+      at Resolver._throwModNotFoundError (node_modules/jest-resolve/build/index.js:1031:11)
+      at Object.<anonymous> (tests/integration/inventory-access.integration-spec.ts:24:45)
+
+  ● Inventory effective access with real Identity and PostgreSQL › denies incomplete grants for resolverWithoutCustomers without deriving capabilities from the role
+
+    Cannot find module 'C:\Users\camilo\Documents\Proyectos\personales\contabilidad\backend\src\contexts\inventory\modules\products\infrastructure\adapters\out\identity\inventory-access.adapter' from 'tests/integration/inventory-access.integration-spec.ts'
+
+      22 |   beforeAll(async () => {
+      23 |     // Runtime lookup keeps these acceptance cases discoverable before T010 exists.
+    > 24 |     const { InventoryAccessAdapter } = jest.requireActual<{ InventoryAccessAdapter: new (current: CurrentAccess) => AccessSubject }>(
+         |                                             ^
+      25 |       resolve('src/contexts/inventory/modules/products/infrastructure/adapters/out/identity/inventory-access.adapter'),
+      26 |     );
+      27 |     database = await inventoryDatabase();
+
+      at Resolver._throwModNotFoundError (node_modules/jest-resolve/build/index.js:1031:11)
+      at Object.<anonymous> (tests/integration/inventory-access.integration-spec.ts:24:45)
+
+  ● Inventory effective access with real Identity and PostgreSQL › denies incomplete grants for reader without deriving capabilities from the role
+
+    Cannot find module 'C:\Users\camilo\Documents\Proyectos\personales\contabilidad\backend\src\contexts\inventory\modules\products\infrastructure\adapters\out\identity\inventory-access.adapter' from 'tests/integration/inventory-access.integration-spec.ts'
+
+      22 |   beforeAll(async () => {
+      23 |     // Runtime lookup keeps these acceptance cases discoverable before T010 exists.
+    > 24 |     const { InventoryAccessAdapter } = jest.requireActual<{ InventoryAccessAdapter: new (current: CurrentAccess) => AccessSubject }>(
+         |                                             ^
+      25 |       resolve('src/contexts/inventory/modules/products/infrastructure/adapters/out/identity/inventory-access.adapter'),
+      26 |     );
+      27 |     database = await inventoryDatabase();
+
+      at Resolver._throwModNotFoundError (node_modules/jest-resolve/build/index.js:1031:11)
+      at Object.<anonymous> (tests/integration/inventory-access.integration-spec.ts:24:45)
+
+  ● Inventory effective access with real Identity and PostgreSQL › denies another company, including a fully privileged foreign actor
+
+    Cannot find module 'C:\Users\camilo\Documents\Proyectos\personales\contabilidad\backend\src\contexts\inventory\modules\products\infrastructure\adapters\out\identity\inventory-access.adapter' from 'tests/integration/inventory-access.integration-spec.ts'
+
+      22 |   beforeAll(async () => {
+      23 |     // Runtime lookup keeps these acceptance cases discoverable before T010 exists.
+    > 24 |     const { InventoryAccessAdapter } = jest.requireActual<{ InventoryAccessAdapter: new (current: CurrentAccess) => AccessSubject }>(
+         |                                             ^
+      25 |       resolve('src/contexts/inventory/modules/products/infrastructure/adapters/out/identity/inventory-access.adapter'),
+      26 |     );
+      27 |     database = await inventoryDatabase();
+
+      at Resolver._throwModNotFoundError (node_modules/jest-resolve/build/index.js:1031:11)
+      at Object.<anonymous> (tests/integration/inventory-access.integration-spec.ts:24:45)
+
+  ● Inventory effective access with real Identity and PostgreSQL › rechecks revoked grants at commit after an allowed opening
+
+    Cannot find module 'C:\Users\camilo\Documents\Proyectos\personales\contabilidad\backend\src\contexts\inventory\modules\products\infrastructure\adapters\out\identity\inventory-access.adapter' from 'tests/integration/inventory-access.integration-spec.ts'
+
+      22 |   beforeAll(async () => {
+      23 |     // Runtime lookup keeps these acceptance cases discoverable before T010 exists.
+    > 24 |     const { InventoryAccessAdapter } = jest.requireActual<{ InventoryAccessAdapter: new (current: CurrentAccess) => AccessSubject }>(
+         |                                             ^
+      25 |       resolve('src/contexts/inventory/modules/products/infrastructure/adapters/out/identity/inventory-access.adapter'),
+      26 |     );
+      27 |     database = await inventoryDatabase();
+
+      at Resolver._throwModNotFoundError (node_modules/jest-resolve/build/index.js:1031:11)
+      at Object.<anonymous> (tests/integration/inventory-access.integration-spec.ts:24:45)
+
+  ● Inventory effective access with real Identity and PostgreSQL › rejects a revoked session on direct invocation
+
+    Cannot find module 'C:\Users\camilo\Documents\Proyectos\personales\contabilidad\backend\src\contexts\inventory\modules\products\infrastructure\adapters\out\identity\inventory-access.adapter' from 'tests/integration/inventory-access.integration-spec.ts'
+
+      22 |   beforeAll(async () => {
+      23 |     // Runtime lookup keeps these acceptance cases discoverable before T010 exists.
+    > 24 |     const { InventoryAccessAdapter } = jest.requireActual<{ InventoryAccessAdapter: new (current: CurrentAccess) => AccessSubject }>(
+         |                                             ^
+      25 |       resolve('src/contexts/inventory/modules/products/infrastructure/adapters/out/identity/inventory-access.adapter'),
+      26 |     );
+      27 |     database = await inventoryDatabase();
+
+      at Resolver._throwModNotFoundError (node_modules/jest-resolve/build/index.js:1031:11)
+      at Object.<anonymous> (tests/integration/inventory-access.integration-spec.ts:24:45)
+
+Test Suites: 1 failed, 1 total
+Tests:       10 failed, 10 total
+Snapshots:   0 total
+Time:        7.177 s
+Ran all test suites within paths "tests/integration/inventory-access.integration-spec.ts".

@@ -1,0 +1,15 @@
+# Evolución de Productos · FR-028 a FR-030
+
+La verificación usa PostgreSQL 18 y Garage de pruebas, Node 24.18.1 y Chromium. Los datos son sintéticos. La migración se ejercitó en bases aisladas con el esquema anterior y con instalación limpia.
+
+- El DBML exporta 12 tablas, 10 claves foráneas y 18 comprobaciones. La prueba de migración verifica la numeración por recibo, las raíces, las asignaciones previas y la correspondencia con TypeORM.
+- La integración de Inventario comprobó 50 altas simultáneas con nombre y referencia repetidos, reintento, rollback por código de barras duplicado y paso a 1000000. El árbol se probó con homónimos, ciclos, traslado de hojas, filtrado por ancestros e impacto obsoleto.
+- SC-002 alcanzó 40 de 40 búsquedas correctas sobre 10 000 productos entre 211,5 y 408,2 ms, sin filas duplicadas. La primera ejecución falló al buscar un selector HTML retirado. Se corrigió la medición para escuchar el control enfocado y se repitieron las 40 consultas. [Resultados](sc002-results.json).
+- Los 24 escenarios de clasificación en Chromium pasaron. Se verificaron expansión, búsqueda, selección por ruta, filtros, edición, teclado y tacto. [Árbol](ui/clasificacion/evolution-tree.png) · [Código](ui/clasificacion/evolution-code.png) · [Selector](ui/clasificacion/evolution-selector.png).
+- En escritorio, tablet y móvil, en ambos temas, la revisión comprobó los controles compartidos, el ajuste de nombres largos, el foco, la tipografía Instrument Sans y la ausencia de desbordamiento en los directorios. [Móvil oscuro](ui/clasificacion/h4-mobile-dark-directory.png) · [Tablet clara](ui/clasificacion/h4-tablet-light-directory.png) · [Escritorio oscuro](ui/clasificacion/h4-desktop-dark-directory.png).
+- El contrato OpenAPI se exportó con el harness de pruebas después de que el comando de exportación local fallara al inicializar la aplicación. Se comprobó la ruta del árbol y el formato UUID opcional de `parentId`. La prueba de OpenAPI ampliada pasó sus 38 casos.
+- Backend con `npm run verify` en verde. Pasaron 552 pruebas unitarias, 105 de arquitectura, 250 de integración en PostgreSQL y 215 HTTP. También pasaron lint, formato, tipos y compilación. Frontend con 166 pruebas unitarias, tipos, lint, formato, documentación, Vite y Storybook en verde. Se usaron los ejecutables locales de Node porque pnpm no detectaba la instalación.
+- Pasaron 44 escenarios de precios y acceso en Playwright. El filtro por categoría, etiqueta y marca se comprobó con el backend real.
+- Con el backend real pasaron los seis recorridos integrados en 1440, 768 y 390 px, en claro y oscuro, más mantenimiento de productos y precios. El [registro de 66 capturas](integrated-manifest.json) muestra cero desbordamientos. La prueba de tarifas se actualizó para consultar el precio en el diálogo y reconocer el código junto al nombre de producto. La repetición pasó.
+- Se detuvieron PostgreSQL y Garage de pruebas tras completar las verificaciones. La migración está disponible para el despliegue coordinado.
+- T093 sigue pendiente de participantes para SC-001 y SC-003.

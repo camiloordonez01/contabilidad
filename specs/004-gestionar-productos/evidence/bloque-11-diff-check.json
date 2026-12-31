@@ -1,0 +1,18 @@
+{
+  "root": {
+    "exitCode": 0,
+    "details": ""
+  },
+  "frontend": {
+    "exitCode": 0,
+    "details": ""
+  },
+  "backend": {
+    "exitCode": 0,
+    "details": ""
+  },
+  "infrastructure": {
+    "exitCode": 0,
+    "details": ""
+  }
+}

@@ -1,0 +1,659 @@
+{
+  "date": "2026-12-30",
+  "captures": 42,
+  "extraCaptures": 8,
+  "records": [
+    {
+      "name": "h4-desktop-light-directory",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "theme": "light",
+      "path": "/inventory/products?vista=categorias&status=active&page=1&pageSize=25",
+      "overflow": false,
+      "dialogOverflow": false,
+      "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+      "focus": "Telas · materiales especializados para confección y mantenimiento de exteriores "
+    },
+    {
+      "name": "h4-desktop-light-form-error",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "theme": "light",
+      "path": "/inventory/products?vista=categorias&status=active&page=1&pageSize=25",
+      "overflow": false,
+      "dialogOverflow": false,
+      "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+      "focus": "Saltar al contenidobalance.Toda la compañíaAdministradorMi cuentaInventarioProdu"
+    },
+    {
+      "name": "h4-desktop-light-confirmation",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "theme": "light",
+      "path": "/inventory/products?vista=categorias&status=active&page=1&pageSize=25&id=00000000-0000-4000-8000-000000000201",
+      "overflow": false,
+      "dialogOverflow": false,
+      "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+      "focus": "Cancelar"
+    },
+    {
+      "name": "h4-desktop-light-associations",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "theme": "light",
+      "path": "/inventory/products?id=00000000-0000-4000-8000-000000000101&vista=directorio&status=active&page=1&pageSize=25",
+      "overflow": false,
+      "dialogOverflow": false,
+      "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+      "focus": ""
+    },
+    {
+      "name": "h4-desktop-light-filters",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "theme": "light",
+      "path": "/inventory/products?vista=directorio&status=active&page=1&pageSize=25",
+      "overflow": false,
+      "dialogOverflow": false,
+      "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+      "focus": "Marca"
+    },
+    {
+      "name": "h4-desktop-light-products-after",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "theme": "light",
+      "path": "/inventory/products?vista=directorio&status=active&page=1&pageSize=25",
+      "overflow": false,
+      "dialogOverflow": false,
+      "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+      "focus": "Saltar al contenidobalance.Toda la compañíaAdministradorMi cuentaInventarioProdu"
+    },
+    {
+      "name": "h4-desktop-light-third-parties-after",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "theme": "light",
+      "path": "/third-parties?vista=directorio&organizacionEstructura=all&status=active&page=1&pageSize=25",
+      "overflow": false,
+      "dialogOverflow": false,
+      "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+      "focus": "Cambiar tema"
+    },
+    {
+      "name": "h4-desktop-dark-directory",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "theme": "dark",
+      "path": "/inventory/products?vista=categorias&status=active&page=1&pageSize=25",
+      "overflow": false,
+      "dialogOverflow": false,
+      "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+      "focus": "Telas · materiales especializados para confección y mantenimiento de exteriores "
+    },
+    {
+      "name": "h4-desktop-dark-form-error",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "theme": "dark",
+      "path": "/inventory/products?vista=categorias&status=active&page=1&pageSize=25",
+      "overflow": false,
+      "dialogOverflow": false,
+      "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+      "focus": "Saltar al contenidobalance.Toda la compañíaAdministradorMi cuentaInventarioProdu"
+    },
+    {
+      "name": "h4-desktop-dark-confirmation",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "theme": "dark",
+      "path": "/inventory/products?vista=categorias&status=active&page=1&pageSize=25&id=00000000-0000-4000-8000-000000000201",
+      "overflow": false,
+      "dialogOverflow": false,
+      "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+      "focus": "Cancelar"
+    },
+    {
+      "name": "h4-desktop-dark-associations",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "theme": "dark",
+      "path": "/inventory/products?id=00000000-0000-4000-8000-000000000101&vista=directorio&status=active&page=1&pageSize=25",
+      "overflow": false,
+      "dialogOverflow": false,
+      "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+      "focus": ""
+    },
+    {
+      "name": "h4-desktop-dark-filters",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "theme": "dark",
+      "path": "/inventory/products?vista=directorio&status=active&page=1&pageSize=25",
+      "overflow": false,
+      "dialogOverflow": false,
+      "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+      "focus": "Marca"
+    },
+    {
+      "name": "h4-desktop-dark-products-after",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "theme": "dark",
+      "path": "/inventory/products?vista=directorio&status=active&page=1&pageSize=25",
+      "overflow": false,
+      "dialogOverflow": false,
+      "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+      "focus": "Saltar al contenidobalance.Toda la compañíaAdministradorMi cuentaInventarioProdu"
+    },
+    {
+      "name": "h4-desktop-dark-third-parties-after",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "theme": "dark",
+      "path": "/third-parties?vista=directorio&organizacionEstructura=all&status=active&page=1&pageSize=25",
+      "overflow": false,
+      "dialogOverflow": false,
+      "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+      "focus": "Cambiar tema"
+    },
+    {
+      "name": "h4-tablet-light-directory",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "theme": "light",
+      "path": "/inventory/products?vista=categorias&status=active&page=1&pageSize=25",
+      "overflow": false,
+      "dialogOverflow": false,
+      "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+      "focus": "Telas · materiales especializados para confección y mantenimiento de exteriores "
+    },
+    {
+      "name": "h4-tablet-light-form-error",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "theme": "light",
+      "path": "/inventory/products?vista=categorias&status=active&page=1&pageSize=25",
+      "overflow": false,
+      "dialogOverflow": false,
+      "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+      "focus": "Saltar al contenidobalance.Toda la compañíaAdministradorMi cuentaInventarioProdu"
+    },
+    {
+      "name": "h4-tablet-light-confirmation",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "theme": "light",
+      "path": "/inventory/products?vista=categorias&status=active&page=1&pageSize=25&id=00000000-0000-4000-8000-000000000201",
+      "overflow": false,
+      "dialogOverflow": false,
+      "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+      "focus": "Cancelar"
+    },
+    {
+      "name": "h4-tablet-light-associations",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "theme": "light",
+      "path": "/inventory/products?id=00000000-0000-4000-8000-000000000101&vista=directorio&status=active&page=1&pageSize=25",
+      "overflow": false,
+      "dialogOverflow": false,
+      "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+      "focus": ""
+    },
+    {
+      "name": "h4-tablet-light-filters",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "theme": "light",
+      "path": "/inventory/products?vista=directorio&status=active&page=1&pageSize=25",
+      "overflow": false,
+      "dialogOverflow": false,
+      "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+      "focus": "Marca"
+    },
+    {
+      "name": "h4-tablet-light-products-after",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "theme": "light",
+      "path": "/inventory/products?vista=directorio&status=active&page=1&pageSize=25",
+      "overflow": false,
+      "dialogOverflow": false,
+      "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+      "focus": "Saltar al contenidobalance.Toda la compañíaAdministradorMi cuentaInventarioProdu"
+    },
+    {
+      "name": "h4-tablet-light-third-parties-after",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "theme": "light",
+      "path": "/third-parties?vista=directorio&organizacionEstructura=all&status=active&page=1&pageSize=25",
+      "overflow": false,
+      "dialogOverflow": false,
+      "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+      "focus": "Cambiar tema"
+    },
+    {
+      "name": "h4-tablet-dark-directory",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "theme": "dark",
+      "path": "/inventory/products?vista=categorias&status=active&page=1&pageSize=25",
+      "overflow": false,
+      "dialogOverflow": false,
+      "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+      "focus": "Telas · materiales especializados para confección y mantenimiento de exteriores "
+    },
+    {
+      "name": "h4-tablet-dark-form-error",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "theme": "dark",
+      "path": "/inventory/products?vista=categorias&status=active&page=1&pageSize=25",
+      "overflow": false,
+      "dialogOverflow": false,
+      "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+      "focus": "Saltar al contenidobalance.Toda la compañíaAdministradorMi cuentaInventarioProdu"
+    },
+    {
+      "name": "h4-tablet-dark-confirmation",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "theme": "dark",
+      "path": "/inventory/products?vista=categorias&status=active&page=1&pageSize=25&id=00000000-0000-4000-8000-000000000201",
+      "overflow": false,
+      "dialogOverflow": false,
+      "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+      "focus": "Cancelar"
+    },
+    {
+      "name": "h4-tablet-dark-associations",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "theme": "dark",
+      "path": "/inventory/products?id=00000000-0000-4000-8000-000000000101&vista=directorio&status=active&page=1&pageSize=25",
+      "overflow": false,
+      "dialogOverflow": false,
+      "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+      "focus": ""
+    },
+    {
+      "name": "h4-tablet-dark-filters",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "theme": "dark",
+      "path": "/inventory/products?vista=directorio&status=active&page=1&pageSize=25",
+      "overflow": false,
+      "dialogOverflow": false,
+      "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+      "focus": "Marca"
+    },
+    {
+      "name": "h4-tablet-dark-products-after",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "theme": "dark",
+      "path": "/inventory/products?vista=directorio&status=active&page=1&pageSize=25",
+      "overflow": false,
+      "dialogOverflow": false,
+      "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+      "focus": "Saltar al contenidobalance.Toda la compañíaAdministradorMi cuentaInventarioProdu"
+    },
+    {
+      "name": "h4-tablet-dark-third-parties-after",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "theme": "dark",
+      "path": "/third-parties?vista=directorio&organizacionEstructura=all&status=active&page=1&pageSize=25",
+      "overflow": false,
+      "dialogOverflow": false,
+      "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+      "focus": "Cambiar tema"
+    },
+    {
+      "name": "h4-mobile-light-directory",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "theme": "light",
+      "path": "/inventory/products?vista=categorias&status=active&page=1&pageSize=25",
+      "overflow": false,
+      "dialogOverflow": false,
+      "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+      "focus": "Telas · materiales especializados para confección y mantenimiento de exteriores "
+    },
+    {
+      "name": "h4-mobile-light-form-error",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "theme": "light",
+      "path": "/inventory/products?vista=categorias&status=active&page=1&pageSize=25",
+      "overflow": false,
+      "dialogOverflow": false,
+      "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+      "focus": "Saltar al contenidoToggle SidebarInventarioCategoríasCategoríasEtiquetasProducto"
+    },
+    {
+      "name": "h4-mobile-light-confirmation",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "theme": "light",
+      "path": "/inventory/products?vista=categorias&status=active&page=1&pageSize=25&id=00000000-0000-4000-8000-000000000201",
+      "overflow": false,
+      "dialogOverflow": false,
+      "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+      "focus": "Cancelar"
+    },
+    {
+      "name": "h4-mobile-light-associations",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "theme": "light",
+      "path": "/inventory/products?id=00000000-0000-4000-8000-000000000101&vista=directorio&status=active&page=1&pageSize=25",
+      "overflow": false,
+      "dialogOverflow": false,
+      "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+      "focus": ""
+    },
+    {
+      "name": "h4-mobile-light-filters",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "theme": "light",
+      "path": "/inventory/products?vista=directorio&status=active&page=1&pageSize=25",
+      "overflow": false,
+      "dialogOverflow": false,
+      "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+      "focus": "Marca"
+    },
+    {
+      "name": "h4-mobile-light-products-after",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "theme": "light",
+      "path": "/inventory/products?vista=directorio&status=active&page=1&pageSize=25",
+      "overflow": false,
+      "dialogOverflow": false,
+      "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+      "focus": "Saltar al contenidoToggle SidebarInventarioProductosCategoríasEtiquetasProductos"
+    },
+    {
+      "name": "h4-mobile-light-third-parties-after",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "theme": "light",
+      "path": "/third-parties?vista=directorio&organizacionEstructura=all&status=active&page=1&pageSize=25",
+      "overflow": false,
+      "dialogOverflow": false,
+      "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+      "focus": "Cambiar tema"
+    },
+    {
+      "name": "h4-mobile-dark-directory",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "theme": "dark",
+      "path": "/inventory/products?vista=categorias&status=active&page=1&pageSize=25",
+      "overflow": false,
+      "dialogOverflow": false,
+      "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+      "focus": "Telas · materiales especializados para confección y mantenimiento de exteriores "
+    },
+    {
+      "name": "h4-mobile-dark-form-error",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "theme": "dark",
+      "path": "/inventory/products?vista=categorias&status=active&page=1&pageSize=25",
+      "overflow": false,
+      "dialogOverflow": false,
+      "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+      "focus": "Saltar al contenidoToggle SidebarInventarioCategoríasCategoríasEtiquetasProducto"
+    },
+    {
+      "name": "h4-mobile-dark-confirmation",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "theme": "dark",
+      "path": "/inventory/products?vista=categorias&status=active&page=1&pageSize=25&id=00000000-0000-4000-8000-000000000201",
+      "overflow": false,
+      "dialogOverflow": false,
+      "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+      "focus": "Cancelar"
+    },
+    {
+      "name": "h4-mobile-dark-associations",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "theme": "dark",
+      "path": "/inventory/products?id=00000000-0000-4000-8000-000000000101&vista=directorio&status=active&page=1&pageSize=25",
+      "overflow": false,
+      "dialogOverflow": false,
+      "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+      "focus": ""
+    },
+    {
+      "name": "h4-mobile-dark-filters",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "theme": "dark",
+      "path": "/inventory/products?vista=directorio&status=active&page=1&pageSize=25",
+      "overflow": false,
+      "dialogOverflow": false,
+      "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+      "focus": "Marca"
+    },
+    {
+      "name": "h4-mobile-dark-products-after",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "theme": "dark",
+      "path": "/inventory/products?vista=directorio&status=active&page=1&pageSize=25",
+      "overflow": false,
+      "dialogOverflow": false,
+      "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+      "focus": "Saltar al contenidoToggle SidebarInventarioProductosCategoríasEtiquetasProductos"
+    },
+    {
+      "name": "h4-mobile-dark-third-parties-after",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "theme": "dark",
+      "path": "/third-parties?vista=directorio&organizacionEstructura=all&status=active&page=1&pageSize=25",
+      "overflow": false,
+      "dialogOverflow": false,
+      "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+      "focus": "Cambiar tema"
+    }
+  ],
+  "extraRecords": [
+    {
+      "name": "h4-error",
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "theme": "light",
+      "path": "/inventory/products?vista=categorias&status=active&page=1&pageSize=25",
+      "overflow": false,
+      "dialogOverflow": false,
+      "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+      "focus": "Saltar al contenidobalance.Toda la compañíaAdministradorMi cuentaInventarioProdu"
+    },
+    {
+      "name": "h4-empty-search",
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "theme": "light",
+      "path": "/inventory/products?vista=categorias&status=active&page=1&pageSize=25&q=No+existe",
+      "overflow": false,
+      "dialogOverflow": false,
+      "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+      "focus": "Buscar categorías"
+    },
+    {
+      "name": "h4-read-only",
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "theme": "light",
+      "path": "/inventory/products?vista=categorias&status=active&page=1&pageSize=25&id=00000000-0000-4000-8000-000000000201",
+      "overflow": false,
+      "dialogOverflow": false,
+      "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+      "focus": "Saltar al contenidobalance.Toda la compañíaAdministradorMi cuentaInventarioCateg"
+    },
+    {
+      "name": "h4-rename-reactivate",
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "theme": "light",
+      "path": "/inventory/products?vista=categorias&id=00000000-0000-4000-8000-000000000201&status=active&page=1&pageSize=25",
+      "overflow": false,
+      "dialogOverflow": false,
+      "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+      "focus": "Deshabilitar categoría"
+    },
+    {
+      "name": "h4-loading",
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "theme": "light",
+      "path": "/inventory/products?vista=categorias&status=active&page=1&pageSize=25",
+      "overflow": false,
+      "dialogOverflow": false,
+      "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+      "focus": "Saltar al contenidobalance.Toda la compañíaAdministradorMi cuentaInventarioProdu"
+    },
+    {
+      "name": "h4-empty-collection",
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "theme": "light",
+      "path": "/inventory/products?vista=categorias&status=active&page=1&pageSize=25",
+      "overflow": false,
+      "dialogOverflow": false,
+      "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+      "focus": "Saltar al contenidobalance.Toda la compañíaAdministradorMi cuentaInventarioProdu"
+    },
+    {
+      "name": "h4-ambiguous-save",
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "theme": "light",
+      "path": "/inventory/products?vista=categorias&status=active&page=1&pageSize=25",
+      "overflow": false,
+      "dialogOverflow": false,
+      "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+      "focus": "Saltar al contenidobalance.Toda la compañíaAdministradorMi cuentaInventarioProdu"
+    },
+    {
+      "name": "h4-restricted-impact",
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "theme": "light",
+      "path": "/inventory/products?vista=categorias&id=00000000-0000-4000-8000-000000000201&status=active&page=1&pageSize=25",
+      "overflow": false,
+      "dialogOverflow": false,
+      "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+      "focus": "Cancelar"
+    }
+  ]
+}

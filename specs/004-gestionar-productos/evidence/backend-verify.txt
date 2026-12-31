@@ -1,0 +1,52 @@
+
+> contabilidad-backend@0.1.0 verify
+> npm run typecheck && npm run lint && npm run format:check && npm test && npm run test:architecture && npm run build
+
+
+> contabilidad-backend@0.1.0 typecheck
+> tsc --noEmit
+
+
+> contabilidad-backend@0.1.0 lint
+> eslint .
+
+
+> contabilidad-backend@0.1.0 format:check
+> prettier --check .
+
+Checking formatting...
+All matched files use Prettier code style!
+
+> contabilidad-backend@0.1.0 test
+> node --experimental-vm-modules node_modules/jest/bin/jest.js --selectProjects unit --runInBand
+
+Running one project: unit
+(node:8496) ExperimentalWarning: VM Modules is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+Test Suites: 56 passed, 56 total
+Tests:       471 passed, 471 total
+Snapshots:   0 total
+Time:        35.292 s
+Ran all test suites.
+
+> contabilidad-backend@0.1.0 test:architecture
+> node --experimental-vm-modules node_modules/jest/bin/jest.js --selectProjects architecture --runInBand
+
+Running one project: architecture
+(node:21144) ExperimentalWarning: VM Modules is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+Test Suites: 8 passed, 8 total
+Tests:       68 passed, 68 total
+Snapshots:   0 total
+Time:        27.952 s, estimated 30 s
+Ran all test suites.
+
+> contabilidad-backend@0.1.0 build
+> nest build && npm run build:tools
+
+
+> contabilidad-backend@0.1.0 build:tools
+> nest build --path tsconfig.tools.json
+

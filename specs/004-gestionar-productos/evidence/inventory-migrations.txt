@@ -1,0 +1,10 @@
+
+> contabilidad-backend@0.1.0 test:integration
+> node --experimental-vm-modules node_modules/jest/bin/jest.js --selectProjects integration --runInBand --runTestsByPath tests/integration/inventory-migrations.integration-spec.ts
+
+Running one project: integration
+Test Suites: 1 passed, 1 total
+Tests:       4 passed, 4 total
+Snapshots:   0 total
+Time:        5.81 s
+Ran all test suites within paths "tests/integration/inventory-migrations.integration-spec.ts".

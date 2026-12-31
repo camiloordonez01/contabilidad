@@ -1,0 +1,21 @@
+
+> contabilidad-backend@0.1.0 test:integration
+> node --experimental-vm-modules node_modules/jest/bin/jest.js --selectProjects integration --runInBand --runTestsByPath tests/integration/inventory-access.integration-spec.ts
+
+Running one project: integration
+(node:31720) ExperimentalWarning: VM Modules is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+FAIL integration tests/integration/inventory-access.integration-spec.ts (7.526 s)
+  ● Inventory effective access with real Identity and PostgreSQL › rejects a revoked session on direct invocation
+
+    QueryFailedError: new row for relation "sessions" violates check constraint "sessions_revocation"
+
+      at PostgresQueryRunner.query (src/driver/postgres/PostgresQueryRunner.ts:345:19)
+      at DataSource.query (src/data-source/DataSource.ts:520:20)
+      at Object.<anonymous> (tests/integration/inventory-access.integration-spec.ts:136:5)
+
+Test Suites: 1 failed, 1 total
+Tests:       1 failed, 9 passed, 10 total
+Snapshots:   0 total
+Time:        7.609 s, estimated 8 s
+Ran all test suites within paths "tests/integration/inventory-access.integration-spec.ts".

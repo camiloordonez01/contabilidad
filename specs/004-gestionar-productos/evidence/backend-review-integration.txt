@@ -1,0 +1,9 @@
+Running one project: integration
+(node:31356) ExperimentalWarning: VM Modules is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+Test Suites: 9 passed, 9 total
+Tests:       60 passed, 60 total
+Snapshots:   0 total
+Time:        50.139 s
+Ran all test suites matching (inventory|price-list|product).

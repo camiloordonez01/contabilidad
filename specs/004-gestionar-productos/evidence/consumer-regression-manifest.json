@@ -1,0 +1,1646 @@
+[
+  {
+    "source": "specs/001-gestionar-terceros/evidence/mobile-tables/1440-dark-Directorio-rows.png",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/mobile-tables/1440-dark-Directorio-rows.png",
+    "sha256": "9a5a8f02ebcaf8b9c49daa0c230786427b9045b664e8a62c2c5c3c986b0ee3b4",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/mobile-tables/320-dark-Categorías-footer.png",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/mobile-tables/320-dark-Categorías-footer.png",
+    "sha256": "02be213a0713b6536eff86bc7b583bbe9d3f9e2e30d6429cfffe9d683d4aba01",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/mobile-tables/320-dark-Directorio-rows.png",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/mobile-tables/320-dark-Directorio-rows.png",
+    "sha256": "8c4c8aa35d54460f5f2a3459e6608b6b3868a72fd561c13625c22304ac819f1d",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/mobile-tables/320-dark-Etiquetas-footer.png",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/mobile-tables/320-dark-Etiquetas-footer.png",
+    "sha256": "890e6d65b981c75254d55eea7866c95002af183aa08fac3bbd4833cc71badf96",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/mobile-tables/320-light-Categorías-footer.png",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/mobile-tables/320-light-Categorías-footer.png",
+    "sha256": "d36db3e8a8e8e780c2927baab1c412257fdd457b70953ef565d86120696fabf3",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/mobile-tables/320-light-Directorio-rows.png",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/mobile-tables/320-light-Directorio-rows.png",
+    "sha256": "33a2410ff8d611b2e0e4324904e966a13b13d7cddf46a1e8bab5deb39de4b6e4",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/mobile-tables/320-light-Etiquetas-footer.png",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/mobile-tables/320-light-Etiquetas-footer.png",
+    "sha256": "d417eea7a313f62568296e33cc613a412bd6f90f8a4d70065457d1d91fd93f5a",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/mobile-tables/390-dark-Categorías-footer.png",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/mobile-tables/390-dark-Categorías-footer.png",
+    "sha256": "0c598bf6a478feb2be2ed12e3015dcab48d3ee468c72b5b1fd36582e028200e7",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/mobile-tables/390-dark-Directorio-rows.png",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/mobile-tables/390-dark-Directorio-rows.png",
+    "sha256": "e50c08c688115fb240ad261b0433ba6a598be1b63d24d95aeeb610b91984ec29",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/mobile-tables/768-light-Directorio-footer.png",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/mobile-tables/768-light-Directorio-footer.png",
+    "sha256": "945d48e5aa85bcc05d3418bd2f3f137b225f5121040634a33c4ba04af88fff85",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/mobile-tables/768-light-Directorio-rows.png",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/mobile-tables/768-light-Directorio-rows.png",
+    "sha256": "8908231f11bd7f079b1f951dbca975223aa06edf0c375777fbd417d8433bafdc",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/mobile-tables/768-light-Etiquetas-footer.png",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/mobile-tables/768-light-Etiquetas-footer.png",
+    "sha256": "cf13b0a0b33fb8cba1594309f8ec22c47fa4f527603cc32d04898f14c959b5bb",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/mobile-tables/768-light-Etiquetas-rows.png",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/mobile-tables/768-light-Etiquetas-rows.png",
+    "sha256": "283686fc2bd792ddd4430fea94937980609780dad8394c1bf5f38198b4d120c6",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/permissions/390-dark-full.png",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/permissions/390-dark-full.png",
+    "sha256": "91ed849c6695c5c6263192bd459f089785725dca885081d50abaf582da79dd3c",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/permissions/390-dark-read-only.png",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/permissions/390-dark-read-only.png",
+    "sha256": "f4e6c1a00501d7728784f099462af819c1504fab56bbe5ae1e7760d317010d22",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/permissions/390-dark-taxonomy.png",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/permissions/390-dark-taxonomy.png",
+    "sha256": "63bc3b2a1c7b04932de5c58bba270646e18263ec030b8fdbd14612389d9c230a",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/permissions/390-light-read-only.png",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/permissions/390-light-read-only.png",
+    "sha256": "95ca0821a8a889833fe925c314d2cd79debc078ff37658a90e211a167b191710",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/permissions/390-light-taxonomy.png",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/permissions/390-light-taxonomy.png",
+    "sha256": "6d5f079a8d0b2a3b6eef7754f720c06207ade615b931b176747d77fe2069d6f4",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/permissions/768-light-full.png",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/permissions/768-light-full.png",
+    "sha256": "c745e6a365f0f8708e8f34f0e815aab7a96ba63cc66fbdae7a3c73195579aa69",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/permissions/768-light-taxonomy.png",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/permissions/768-light-taxonomy.png",
+    "sha256": "ece7ab4ad1c9122b08435103abd2ab724d8d509e011ddaeeeb520fcbf5bf63ab",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/single-identity/desktop-dark-detail.png",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/single-identity/desktop-dark-detail.png",
+    "sha256": "d96171751ae0c913a182ec73d9f9e651f34e05cc1e66aac8935609c0fd33649f",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/single-identity/desktop-dark-import-review.png",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/single-identity/desktop-dark-import-review.png",
+    "sha256": "31233e8cca4ae849793ade2ba864d55909fc2a37faf289b79b67bedd24ea88ee",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/single-identity/desktop-light-create.png",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/single-identity/desktop-light-create.png",
+    "sha256": "ab1b7611736089cbbed5f412325832b82003386674bf0a2e4d23951bfc284a0f",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/single-identity/desktop-light-detail.png",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/single-identity/desktop-light-detail.png",
+    "sha256": "97665e3c93873907a42c5bf3bceb900fe0468b5621a62bce92f1e9c76541835d",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/single-identity/desktop-light-edit.png",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/single-identity/desktop-light-edit.png",
+    "sha256": "05123d4f7a98e1c0577f18bf7b5dfb5431c9895b363cdb210de11572224c8dec",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/single-identity/desktop-light-import-progress.png",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/single-identity/desktop-light-import-progress.png",
+    "sha256": "8adeb7e7f534fcbd51ace643e1ffbfbd9b8c66c9101096677eef547e1c94b411",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/single-identity/layout-mobile-dark-Etiquetas.png",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/single-identity/layout-mobile-dark-Etiquetas.png",
+    "sha256": "8156c7984fff07cc738618d26f4060ae9c51c7875057d6faf66005fe6ab3b803",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/single-identity/layout-mobile-light-Etiquetas.png",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/single-identity/layout-mobile-light-Etiquetas.png",
+    "sha256": "b49c4c4994648a09681d7c0178b23d023f5f22d0367f58b9d21deb2c59795745",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/single-identity/legal-1440.png",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/single-identity/legal-1440.png",
+    "sha256": "42ad08264d94705295434c07e53410e0a72e518249ad6d1e685d0defd8cbf7e0",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/single-identity/mobile-dark-create.png",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/single-identity/mobile-dark-create.png",
+    "sha256": "a647330af9a2450e6a6f8bbe335295c5d121db00c0ccfb692a5eaced241be17a",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/single-identity/mobile-dark-directory.png",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/single-identity/mobile-dark-directory.png",
+    "sha256": "493187b5f2025cbc3b863afc0eebe855705c62dff8070d4fd81dae0ce30eefc9",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/single-identity/mobile-dark-import-review.png",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/single-identity/mobile-dark-import-review.png",
+    "sha256": "679c082aa382b67db1e9c382d94225793b74981c9e7e8a8b7a608d345dac679b",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/single-identity/mobile-light-create.png",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/single-identity/mobile-light-create.png",
+    "sha256": "0b59eaf28ec18f51b9386548c0440ba799f0c2a94c542dba5d71d43d0a4c4c4a",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/single-identity/mobile-light-import-review.png",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/single-identity/mobile-light-import-review.png",
+    "sha256": "f1872a95d5e97ba9fc5ac9bd843fa23d36963f65f33bdda06be01c765e245014",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/single-identity/real-backend-disabled.json",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/single-identity/real-backend-disabled.json",
+    "sha256": "998b4d8c9abeee1069d95ec3aa828ceb06cbe4b736e19f769c5ff87c909feb54",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/single-identity/real-backend-disabled.png",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/single-identity/real-backend-disabled.png",
+    "sha256": "7cc111f0298a6c6364e874f97e0543c56018bcde6ea6f25085c98aae9a4a1e43",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/single-identity/real-backend-replacement-history.json",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/single-identity/real-backend-replacement-history.json",
+    "sha256": "2f9ed08c62c95ffaecc7680eebcbf0eced43e1520e0228c95f1f0382b0a925b3",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/single-identity/real-backend-replacement-history.png",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/single-identity/real-backend-replacement-history.png",
+    "sha256": "00726f168e7239a93df3b9e0c8f95b82337df0c47ce342be000dba35f7124476",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/single-identity/states-1440-dark-empty.png",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/single-identity/states-1440-dark-empty.png",
+    "sha256": "1e6cef03591a96124a07f8bcdcb8f7737fdcc71b89d59af4dcffb140e3a4bad0",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/single-identity/states-1440-dark-zero-valid.png",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/single-identity/states-1440-dark-zero-valid.png",
+    "sha256": "444d536aab74a66a6f21503a712209fbff920587435370e9c9771d58a8c2b396",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/single-identity/states-1440-light-directory-error.png",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/single-identity/states-1440-light-directory-error.png",
+    "sha256": "f86818ea9776f6f577d5beadba57fe3a7882c679c16a352916a40896f767b5c7",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/single-identity/states-1440-light-empty.png",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/single-identity/states-1440-light-empty.png",
+    "sha256": "2fb0943e62c1374a68f2c001b9cf59d2f7cc019695696d4f3675205f7e7daa71",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/single-identity/states-390-dark-directory-error.png",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/single-identity/states-390-dark-directory-error.png",
+    "sha256": "fb181eb8f97cc52045242ec9f14c7d205ffd5b1b75a43b45b4809ce8310017eb",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/single-identity/states-390-light-cancelled.png",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/single-identity/states-390-light-cancelled.png",
+    "sha256": "d60f9e5d83dc53f684006d031178f91c8a4fd0195548fd7612890ee372ab0e08",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/single-identity/states-390-light-directory-error.png",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/single-identity/states-390-light-directory-error.png",
+    "sha256": "43f05c1a64e5a6b390383e2ee4d2beb35aaefdf9d792016d077a9483c3feb032",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/single-identity/tablet-dark-edit.png",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/single-identity/tablet-dark-edit.png",
+    "sha256": "70bf41c0b951ebce46bd6c112748fd52c53c068c76c04ed01cc9cfe9be1d33b9",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/single-identity/tablet-dark-taxonomy.png",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/single-identity/tablet-dark-taxonomy.png",
+    "sha256": "0385fe080733a081747b821c69bc9906746fd05b65953aec59e72e6949caeaa6",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/single-identity/tablet-light-assignments.png",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/single-identity/tablet-light-assignments.png",
+    "sha256": "e379195ca00d05bad4d6e986d0650336ded29fcb0c855ef496357d4440eca673",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/single-identity/tablet-light-directory.png",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/single-identity/tablet-light-directory.png",
+    "sha256": "c745e6a365f0f8708e8f34f0e815aab7a96ba63cc66fbdae7a3c73195579aa69",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/single-identity/tablet-light-edit.png",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/single-identity/tablet-light-edit.png",
+    "sha256": "a61250903d37145e64981c7106afcd377c6e39809232d6872754109557f5d894",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/single-identity/tablet-light-import-progress.png",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/single-identity/tablet-light-import-progress.png",
+    "sha256": "5aa6a454a1379665f1cc05b142f12a14bf0f3ec65ecf02e0f0535f068200d213",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/single-identity/tablet-light-taxonomy.png",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/single-identity/tablet-light-taxonomy.png",
+    "sha256": "12a709da9174738aeb6e62a0cc8f13f4273f9dcaa3ffe13defb5d2495db7b061",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/table-headers/desktop-dark-categories-collapsed.json",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/table-headers/desktop-dark-categories-collapsed.json",
+    "sha256": "f08e34cedd8567d451cc173907bca3c4836b0b60bd433ac7fa07d20700d849c0",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/table-headers/desktop-dark-categories-filter-menu.json",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/table-headers/desktop-dark-categories-filter-menu.json",
+    "sha256": "f08e34cedd8567d451cc173907bca3c4836b0b60bd433ac7fa07d20700d849c0",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/table-headers/desktop-dark-categories-filter-menu.png",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/table-headers/desktop-dark-categories-filter-menu.png",
+    "sha256": "7e0d8a40d810ec1dea7568c34a8cc123c99e1ab35f17999fafbed47e5c833369",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/table-headers/desktop-dark-categorías.json",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/table-headers/desktop-dark-categorías.json",
+    "sha256": "19be044cea108422669b4212e99b17e195a44115cf39d06f4f44fac7532f5523",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/table-headers/desktop-dark-directory.json",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/table-headers/desktop-dark-directory.json",
+    "sha256": "3473660d8c5fdbe38511b33be1fed7e0de4fbc725cf49e1235409f5317d8388e",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/table-headers/desktop-dark-etiquetas.json",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/table-headers/desktop-dark-etiquetas.json",
+    "sha256": "124730c83476572e2b41a845ad74684fb0631ba5256ad862422f297e611f3d63",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/table-headers/desktop-dark-filters-menu.json",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/table-headers/desktop-dark-filters-menu.json",
+    "sha256": "3fdfedd360bc58c392a1ff060eec60bdd4a48bd35334a2017797c9bd4b528fb0",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/table-headers/desktop-dark-import.json",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/table-headers/desktop-dark-import.json",
+    "sha256": "fa1ce4079408140cd8a5fe3ec76580911774e7811f83d322708f74c12c3a3392",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/table-headers/desktop-dark-optional-fields.json",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/table-headers/desktop-dark-optional-fields.json",
+    "sha256": "04c207e549e4e020e615f649f2b0564ef38e85a2b28c91c1d69e259e42dba389",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/table-headers/desktop-dark-optional-fields.png",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/table-headers/desktop-dark-optional-fields.png",
+    "sha256": "f2ce31abfe98206de2664e2758641678a8e0eb2bb343b82133019125316f95af",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/table-headers/desktop-light-categories-collapsed.json",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/table-headers/desktop-light-categories-collapsed.json",
+    "sha256": "f08e34cedd8567d451cc173907bca3c4836b0b60bd433ac7fa07d20700d849c0",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/table-headers/desktop-light-categories-filter-menu.json",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/table-headers/desktop-light-categories-filter-menu.json",
+    "sha256": "f08e34cedd8567d451cc173907bca3c4836b0b60bd433ac7fa07d20700d849c0",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/table-headers/desktop-light-categories-filter-menu.png",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/table-headers/desktop-light-categories-filter-menu.png",
+    "sha256": "5708a88bc00059a9b456ccdf70a1615041d62970cb632ee1c3325c8d2e350544",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/table-headers/desktop-light-categorías.json",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/table-headers/desktop-light-categorías.json",
+    "sha256": "19be044cea108422669b4212e99b17e195a44115cf39d06f4f44fac7532f5523",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/table-headers/desktop-light-directory.json",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/table-headers/desktop-light-directory.json",
+    "sha256": "3473660d8c5fdbe38511b33be1fed7e0de4fbc725cf49e1235409f5317d8388e",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/table-headers/desktop-light-empty.json",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/table-headers/desktop-light-empty.json",
+    "sha256": "d74d62859932b20d7d5e72e49a13898aaf0b89e72bf73784866cdf13623a2c2a",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/table-headers/desktop-light-empty.png",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/table-headers/desktop-light-empty.png",
+    "sha256": "39717ed92970197ea27b7159067efe1f5421e8ba0c84039541a5a5dc5c4aed87",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/table-headers/desktop-light-error.json",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/table-headers/desktop-light-error.json",
+    "sha256": "d74d62859932b20d7d5e72e49a13898aaf0b89e72bf73784866cdf13623a2c2a",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/table-headers/desktop-light-etiquetas.json",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/table-headers/desktop-light-etiquetas.json",
+    "sha256": "124730c83476572e2b41a845ad74684fb0631ba5256ad862422f297e611f3d63",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/table-headers/desktop-light-filters-menu.json",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/table-headers/desktop-light-filters-menu.json",
+    "sha256": "3fdfedd360bc58c392a1ff060eec60bdd4a48bd35334a2017797c9bd4b528fb0",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/table-headers/desktop-light-history.json",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/table-headers/desktop-light-history.json",
+    "sha256": "a970d4804baebf3540b41979ed70e3607f1fa801c87ec35ac3919948253a431c",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/table-headers/desktop-light-import-review.json",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/table-headers/desktop-light-import-review.json",
+    "sha256": "93ce09e12c79d73f8f5696aa15b0fd58029757745a11ae926a8495d2a9fa89d2",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/table-headers/desktop-light-import.json",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/table-headers/desktop-light-import.json",
+    "sha256": "fa1ce4079408140cd8a5fe3ec76580911774e7811f83d322708f74c12c3a3392",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/table-headers/desktop-light-loading.json",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/table-headers/desktop-light-loading.json",
+    "sha256": "3473660d8c5fdbe38511b33be1fed7e0de4fbc725cf49e1235409f5317d8388e",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/table-headers/desktop-light-loading.png",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/table-headers/desktop-light-loading.png",
+    "sha256": "6a428b59ed4f5c121b932ece1f7139e56cb7bcfaf824040229f6f037b0fcf756",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/table-headers/desktop-light-optional-fields.json",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/table-headers/desktop-light-optional-fields.json",
+    "sha256": "04c207e549e4e020e615f649f2b0564ef38e85a2b28c91c1d69e259e42dba389",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/table-headers/desktop-light-taxonomy-empty.json",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/table-headers/desktop-light-taxonomy-empty.json",
+    "sha256": "cf4e682a0e466962a05f6af9904511ba617c71ba00dd8d14fc862a408b208834",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/table-headers/mobile-dark-categories-collapsed.json",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/table-headers/mobile-dark-categories-collapsed.json",
+    "sha256": "03d183e59df7b42da8ef999a45982847d92e30e0008ab5623b019e186413dcc8",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/table-headers/mobile-dark-categories-filter-menu.json",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/table-headers/mobile-dark-categories-filter-menu.json",
+    "sha256": "03d183e59df7b42da8ef999a45982847d92e30e0008ab5623b019e186413dcc8",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/table-headers/mobile-dark-categories-filter-menu.png",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/table-headers/mobile-dark-categories-filter-menu.png",
+    "sha256": "fbec27e26f9fc0a2e816dbbff67fcdc1309621c7a74c1034cc2af9952b84e68f",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/table-headers/mobile-dark-categorías.json",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/table-headers/mobile-dark-categorías.json",
+    "sha256": "82a94e02e296dae1e961a6b005e3f40ba7525c279c536bdcb3e3b2eb6e809851",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/table-headers/mobile-dark-directory.json",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/table-headers/mobile-dark-directory.json",
+    "sha256": "1a496a837d41266512eff5a0bbd19e2bfe74ff5e73a3c681d648357c18691709",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/table-headers/mobile-dark-empty.json",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/table-headers/mobile-dark-empty.json",
+    "sha256": "babb3036f5925d32bf3d592478ff273dc99f6e0d45538a8c0e54702e65299519",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/table-headers/mobile-dark-empty.png",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/table-headers/mobile-dark-empty.png",
+    "sha256": "141ed3f8d77938036f12ca36d5cf7b9d6fb18fb9291e6f1f392278a1968bfef5",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/table-headers/mobile-dark-error.json",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/table-headers/mobile-dark-error.json",
+    "sha256": "babb3036f5925d32bf3d592478ff273dc99f6e0d45538a8c0e54702e65299519",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/table-headers/mobile-dark-error.png",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/table-headers/mobile-dark-error.png",
+    "sha256": "fb181eb8f97cc52045242ec9f14c7d205ffd5b1b75a43b45b4809ce8310017eb",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/table-headers/mobile-dark-etiquetas.json",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/table-headers/mobile-dark-etiquetas.json",
+    "sha256": "bfc9862c1d7e0e6f7f914315ec0776f4da89a99749f066f471893d7439ff9f5e",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/table-headers/mobile-dark-filters-menu.json",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/table-headers/mobile-dark-filters-menu.json",
+    "sha256": "a7b1c916684fdf89c84f3f12722658ec8abc32a9ad8eeff966c674ae2b21d8d5",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/table-headers/mobile-dark-import.json",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/table-headers/mobile-dark-import.json",
+    "sha256": "90a236d65ac1a7d697ecabf3ff19d89c2331e96b580e2ea00da1b2bcd1b24db7",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/table-headers/mobile-dark-loading.json",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/table-headers/mobile-dark-loading.json",
+    "sha256": "1a496a837d41266512eff5a0bbd19e2bfe74ff5e73a3c681d648357c18691709",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/table-headers/mobile-dark-loading.png",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/table-headers/mobile-dark-loading.png",
+    "sha256": "c026fcd789bfa0b2d40dabcf3f9e68cb2aa1c04ca1c2249d11d3f1b7e9c440ca",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/table-headers/mobile-dark-optional-fields.json",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/table-headers/mobile-dark-optional-fields.json",
+    "sha256": "1a32bd00206bcd8a33bf038fc31222823f6f56c00070ed70877475789ad3abb6",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/table-headers/mobile-dark-taxonomy-empty.json",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/table-headers/mobile-dark-taxonomy-empty.json",
+    "sha256": "feae6cdaa7fdd6d834fcf5d01fb65def78de6b782315368a0cbe3780ab16c6d7",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/table-headers/mobile-light-categories-collapsed.json",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/table-headers/mobile-light-categories-collapsed.json",
+    "sha256": "03d183e59df7b42da8ef999a45982847d92e30e0008ab5623b019e186413dcc8",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/table-headers/mobile-light-categories-collapsed.png",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/table-headers/mobile-light-categories-collapsed.png",
+    "sha256": "5a25e053e35db5b4b252302566dc040f219fa8f50d3a504a434d7bacbbfa9517",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/table-headers/mobile-light-categories-filter-menu.json",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/table-headers/mobile-light-categories-filter-menu.json",
+    "sha256": "03d183e59df7b42da8ef999a45982847d92e30e0008ab5623b019e186413dcc8",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/table-headers/mobile-light-categorías.json",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/table-headers/mobile-light-categorías.json",
+    "sha256": "82a94e02e296dae1e961a6b005e3f40ba7525c279c536bdcb3e3b2eb6e809851",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/table-headers/mobile-light-directory.json",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/table-headers/mobile-light-directory.json",
+    "sha256": "1a496a837d41266512eff5a0bbd19e2bfe74ff5e73a3c681d648357c18691709",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/table-headers/mobile-light-etiquetas.json",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/table-headers/mobile-light-etiquetas.json",
+    "sha256": "bfc9862c1d7e0e6f7f914315ec0776f4da89a99749f066f471893d7439ff9f5e",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/table-headers/mobile-light-filters-menu.json",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/table-headers/mobile-light-filters-menu.json",
+    "sha256": "a7b1c916684fdf89c84f3f12722658ec8abc32a9ad8eeff966c674ae2b21d8d5",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/table-headers/mobile-light-filters-menu.png",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/table-headers/mobile-light-filters-menu.png",
+    "sha256": "3d6e42b84cc169fbc0967e211cf1f60e9a751e4454a9c4b730123fc9628436c9",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/table-headers/mobile-light-import.json",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/table-headers/mobile-light-import.json",
+    "sha256": "90a236d65ac1a7d697ecabf3ff19d89c2331e96b580e2ea00da1b2bcd1b24db7",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/table-headers/mobile-light-optional-fields.json",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/table-headers/mobile-light-optional-fields.json",
+    "sha256": "1a32bd00206bcd8a33bf038fc31222823f6f56c00070ed70877475789ad3abb6",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/table-headers/reference-kivo-members.png",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/table-headers/reference-kivo-members.png",
+    "sha256": "8c631493d0da04964ef88446acc0bdfa37de9301a8cb2303c1e8191330e0c570",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/table-headers/tablet-dark-categories-collapsed.json",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/table-headers/tablet-dark-categories-collapsed.json",
+    "sha256": "7fbe19604a54541071d5bf3a335326cbfdad28650386d9603d9dcde5d6d5b48a",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/table-headers/tablet-dark-categories-filter-menu.json",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/table-headers/tablet-dark-categories-filter-menu.json",
+    "sha256": "7fbe19604a54541071d5bf3a335326cbfdad28650386d9603d9dcde5d6d5b48a",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/table-headers/tablet-dark-categories-filter-menu.png",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/table-headers/tablet-dark-categories-filter-menu.png",
+    "sha256": "0fcd614b8c6b465bd4f9f8fed29f8fef629e4465ad6552330aa58db0cf3e3f2d",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/table-headers/tablet-dark-categorías.json",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/table-headers/tablet-dark-categorías.json",
+    "sha256": "3a56924becde396a9638544d1028a13ae726c4c4f6cf1f86929afb687ca754a8",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/table-headers/tablet-dark-directory.json",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/table-headers/tablet-dark-directory.json",
+    "sha256": "6b1975ba0d2b561128f9cfa25665480e14fca1f7dfcb443f331cf3ed53150be2",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/table-headers/tablet-dark-etiquetas.json",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/table-headers/tablet-dark-etiquetas.json",
+    "sha256": "7feeedc3311482c615802c3973f852bcdf57e19974262e2ade7b8f2b0231a7eb",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/table-headers/tablet-dark-filters-menu.json",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/table-headers/tablet-dark-filters-menu.json",
+    "sha256": "a22cdc3b8f47ae08bedd34128f331e0226d4db0d628ca5a157723190092ece9f",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/table-headers/tablet-dark-import.json",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/table-headers/tablet-dark-import.json",
+    "sha256": "d555a7d3a8f7ab14f9519d2813edcaef7527f5697eef7c7c4b0aaee42b7fe139",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/table-headers/tablet-dark-optional-fields.json",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/table-headers/tablet-dark-optional-fields.json",
+    "sha256": "ad746e287c63754a9d3355aa0a989904c07d93bd5883e7624b992aa6f10d078b",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/table-headers/tablet-light-categories-collapsed.json",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/table-headers/tablet-light-categories-collapsed.json",
+    "sha256": "7fbe19604a54541071d5bf3a335326cbfdad28650386d9603d9dcde5d6d5b48a",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/table-headers/tablet-light-categories-collapsed.png",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/table-headers/tablet-light-categories-collapsed.png",
+    "sha256": "320759742d81cbeeef0ed56a51f93e0777c93c9e855e42678a9fda27b3512190",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/table-headers/tablet-light-categories-filter-menu.json",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/table-headers/tablet-light-categories-filter-menu.json",
+    "sha256": "7fbe19604a54541071d5bf3a335326cbfdad28650386d9603d9dcde5d6d5b48a",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/table-headers/tablet-light-categories-filter-menu.png",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/table-headers/tablet-light-categories-filter-menu.png",
+    "sha256": "8fe777255d8416bcf3794caa950b328162b0b6eaaa219c27be771c23bd914dfb",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/table-headers/tablet-light-categorías.json",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/table-headers/tablet-light-categorías.json",
+    "sha256": "3a56924becde396a9638544d1028a13ae726c4c4f6cf1f86929afb687ca754a8",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/table-headers/tablet-light-categorías.png",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/table-headers/tablet-light-categorías.png",
+    "sha256": "a61dcf4cbebbdd12cc37a4842b789716eda923ab3011dfffd9984f12ac2791ac",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/table-headers/tablet-light-directory.json",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/table-headers/tablet-light-directory.json",
+    "sha256": "6b1975ba0d2b561128f9cfa25665480e14fca1f7dfcb443f331cf3ed53150be2",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/table-headers/tablet-light-etiquetas.json",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/table-headers/tablet-light-etiquetas.json",
+    "sha256": "7feeedc3311482c615802c3973f852bcdf57e19974262e2ade7b8f2b0231a7eb",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/table-headers/tablet-light-filters-menu.json",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/table-headers/tablet-light-filters-menu.json",
+    "sha256": "a22cdc3b8f47ae08bedd34128f331e0226d4db0d628ca5a157723190092ece9f",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/table-headers/tablet-light-import.json",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/table-headers/tablet-light-import.json",
+    "sha256": "d555a7d3a8f7ab14f9519d2813edcaef7527f5697eef7c7c4b0aaee42b7fe139",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/table-headers/tablet-light-optional-fields.json",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/table-headers/tablet-light-optional-fields.json",
+    "sha256": "ad746e287c63754a9d3355aa0a989904c07d93bd5883e7624b992aa6f10d078b",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/ui-ux-v3/captures/desktop-dark-AX05-category-confirm.png",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/ui-ux-v3/captures/desktop-dark-AX05-category-confirm.png",
+    "sha256": "3d426241f937bf2351a3445517c722c3f848cefaf0377146adf0bd744cfdd1b0",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/ui-ux-v3/captures/desktop-light-AX05-category-confirm.png",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/ui-ux-v3/captures/desktop-light-AX05-category-confirm.png",
+    "sha256": "f29bfe00c179fe1aa4f5693488b5dec848f7957895bc04b529045f6182fa6d69",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/ui-ux-v3/captures/mobile-dark-AX05-category-confirm.png",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/ui-ux-v3/captures/mobile-dark-AX05-category-confirm.png",
+    "sha256": "87e791c8a1622d5b0a57648fcc3b62c16d19a29245f448e93fb50a8992f1b4d3",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/ui-ux-v3/captures/mobile-dark-AX06-disabled-branch.png",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/ui-ux-v3/captures/mobile-dark-AX06-disabled-branch.png",
+    "sha256": "289df8036d2dbe624c6aaad4f8907ab6cc5e1460fca7e1e2520f4e382c538107",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/ui-ux-v3/captures/mobile-light-AX06-deep-tree.png",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/ui-ux-v3/captures/mobile-light-AX06-deep-tree.png",
+    "sha256": "4ad0e172bb14c69af8e5a96adaf995c6cbd48ec455e3be4584fe6540b5725631",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/ui-ux-v3/captures/reflow-320-tree-dark.png",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/ui-ux-v3/captures/reflow-320-tree-dark.png",
+    "sha256": "17002d9d08acfd588d67a74d3015d4fff5b8a06b7ac66de4d72626637af7c811",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/ui-ux-v3/captures/reflow-320-tree-light.png",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/ui-ux-v3/captures/reflow-320-tree-light.png",
+    "sha256": "ae3bc212e754499d36786cf609e37d0c20f4fcac6ce219ff32ac18f43e944f71",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/ui-ux-v3/captures/tablet-dark-AX05-category-confirm.png",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/ui-ux-v3/captures/tablet-dark-AX05-category-confirm.png",
+    "sha256": "f08b560fec386ea29b15e21dbf6c5487aa3afd81b88216007dcc7fda1c187ce4",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/ui-ux-v3/captures/tablet-light-AX05-category-confirm.png",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/ui-ux-v3/captures/tablet-light-AX05-category-confirm.png",
+    "sha256": "6cb25eac110da057fb9f672012ce234e0a81e29c9cfb5de1959cb7b1de633905",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/company-profile-a-mobile-dark.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/company-profile-a-mobile-dark.png",
+    "sha256": "885a8e2ac93a2bd3b21c24d6b5157804c9bd4351bcc46e7cac49a9b3c32e586c",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/company-profile-a-mobile.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/company-profile-a-mobile.png",
+    "sha256": "9111dd3b060c6cf57a3e386e5a75bc7f897f486107fd1d121e5864877e3b184b",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/company-profile-a-tablet.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/company-profile-a-tablet.png",
+    "sha256": "fdf04e935adfc4198957fcdcf4a9dcc9f0a8ea5099cb834c0630f3ff7512a6ff",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/company-profile-a.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/company-profile-a.png",
+    "sha256": "e1c599ce756567dc197bb6c240cb6bbcfe0fe9c7631e185a6e92e21aa753f039",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/company-profile-b-dark.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/company-profile-b-dark.png",
+    "sha256": "67c897051ca6c54944b8710e73aebef7c33b531208a762eb519eafa04264d052",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/company-profile-b.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/company-profile-b.png",
+    "sha256": "a226f03f83d9d78f8cbdb48169835453e019b967bc691938b35f1aefbd5da37e",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase4-c-desktop-dark.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase4-c-desktop-dark.png",
+    "sha256": "a45703bdd516793a69f9a2c5646f5ec8f996db29ed47ebae06245f2236aedefc",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase4-c-desktop-light.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase4-c-desktop-light.png",
+    "sha256": "f6dbd0cfd92f605590b57f9d38bb10ef71c13f23a81e706d42b6ebbbb14a19f7",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase4-c-mobile-dark.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase4-c-mobile-dark.png",
+    "sha256": "f03baf7fc07523fa3908be7df06d0fef3ce6d34214d6febd8a784f708874a120",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase4-c-mobile-light.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase4-c-mobile-light.png",
+    "sha256": "5e482b1bfd2b21c92c92f9da7583f3009ccb5e63e3c870d8daf19ea52d5ba506",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase4-c-tablet-dark.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase4-c-tablet-dark.png",
+    "sha256": "fc165f3ef8d4b6435a95824530eea1c4b95397c3faca9084e1ca8b7c756620b0",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase4-c-tablet-light.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase4-c-tablet-light.png",
+    "sha256": "9fb181fe9769b9df879d707be08a67796f32adc34717f0781ae137fcd18d7db0",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase4-c-validation.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase4-c-validation.png",
+    "sha256": "93179ddf9d4dbdbe33a421cb71b9358ee73a38dcd62cca912d5e10c5f211ec04",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase4-captures.jsonl",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase4-captures.jsonl",
+    "sha256": "786047c3f8ad14b1fc7b457ed4ce578a9b2b71a8e61d217e52eea9844d255bdc",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase4-d-desktop-dark.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase4-d-desktop-dark.png",
+    "sha256": "a9fc9b4c3b6ae7e0146f4a0a7273e19dca5d4328b73a94583fbad9b90cb96360",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase4-d-desktop-light.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase4-d-desktop-light.png",
+    "sha256": "2baf714d398eed808508d90b5bdc512f17b0f2cb2d257b6db45a20f756db4705",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase4-d-mobile-dark.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase4-d-mobile-dark.png",
+    "sha256": "6851bcb4cf5f03c237fa66ff8ef76789365e2b7528778b1e622455e8af48cd3d",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase4-d-mobile-light.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase4-d-mobile-light.png",
+    "sha256": "c4624e1702fc06644bda2e917e5546160b754b49136fe6e8db535e40f238aeca",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase4-d-tablet-dark.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase4-d-tablet-dark.png",
+    "sha256": "9fe3ddffa815c5ce7e03d4319807a0d6f8b60fefeb25e0f58b110e82e5f84d6f",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase4-d-tablet-light.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase4-d-tablet-light.png",
+    "sha256": "04484f3c36b5b529c62b9028496b0df35bcdcb44963a72288ad8c6006c90be7f",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase4-e-desktop-dark.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase4-e-desktop-dark.png",
+    "sha256": "190021dde6780d22af79971e6eb62f068ec0e11af782ffc213e2389d232b0f35",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase4-e-desktop-light.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase4-e-desktop-light.png",
+    "sha256": "3bb6aa7efd90ce3c49c8513a35a78a565312c85a20a06fcd3737fbc6c4b78b37",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase4-e-mobile-dark.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase4-e-mobile-dark.png",
+    "sha256": "2fa05bc8f1ef59f1526bcb50971eb6f9a8a5f91d9dd786e72be6331c9fe22571",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase4-e-mobile-light.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase4-e-mobile-light.png",
+    "sha256": "a5d86fd2dc68ef1f68ec741a1951c9a92d6fe6ccb53b92edc999098401225364",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase4-e-tablet-dark.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase4-e-tablet-dark.png",
+    "sha256": "30aa30b44c622dd8d48bfb75fcca52ac1ba0ae5504178c19245bdd7b975c6f35",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase4-e-tablet-light.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase4-e-tablet-light.png",
+    "sha256": "c3cdd4c70c0b1d97bf90832e9f123cb104486e6a85c3a19382bba67043e97ded",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase5-captures.jsonl",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase5-captures.jsonl",
+    "sha256": "7c1d292e3ff66cf83a7528c742ed779e94694e44571c8d5f7ae091d38fdd38f5",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase5-d-desktop-dark.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase5-d-desktop-dark.png",
+    "sha256": "78841ba08e7e8db29d3ece0466e96914dd017f0d2b4759e98f372813d81038ad",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase5-d-desktop-light.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase5-d-desktop-light.png",
+    "sha256": "d991001434fabdbe5f7ef33d784972c6ec253a8f624d8fe2aa584664aef0dfdc",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase5-d-mobile-dark.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase5-d-mobile-dark.png",
+    "sha256": "94aa52a3aa9dd1334e27e89d76a749db1d7016f8b416d3cce2d92c1d47cb14f2",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase5-d-mobile-light.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase5-d-mobile-light.png",
+    "sha256": "e65c19a5b812a5209ef42608d919821f6bfbae4eda260e56fcb0338a87a0217e",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase5-d-tablet-dark.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase5-d-tablet-dark.png",
+    "sha256": "edf1acd4b7de12ccabdf3187eaead00ac5c208cadf9fb477ae37ad2f6379075a",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase5-d-tablet-light.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase5-d-tablet-light.png",
+    "sha256": "3f921ddc0886b231bd7451436e68c8d56890cdafc5834206eb417929ea647a7c",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase5-e-desktop-dark.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase5-e-desktop-dark.png",
+    "sha256": "68b5bbfa3889d73956a0872d39edc7f12dc193095b318ab00c7f5fa8df2e7982",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase5-e-desktop-light.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase5-e-desktop-light.png",
+    "sha256": "1c5dd9ff404db86b053c77309fab0bba1438f853dbd567d38b278cbbcbd49f52",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase5-e-mobile-dark.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase5-e-mobile-dark.png",
+    "sha256": "d6707103d6b18307285ead66e97b661dc76f590ee96cb5754d7476ff32316483",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase5-e-mobile-light.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase5-e-mobile-light.png",
+    "sha256": "c29142c17162a3fe68cb1b186d51beffb1969165ce99bff952937703ebd884fd",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase5-e-tablet-dark.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase5-e-tablet-dark.png",
+    "sha256": "c2a757b22e7b38fdf05a4804818334be00923ae263dff368371bb874891b8903",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase5-e-tablet-light.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase5-e-tablet-light.png",
+    "sha256": "446c61e24fbb54b0c5e80d14a73aa6fec543f60ac547c3471082ad68d12461d2",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase5-f-detail-horizontal-desktop-dark.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase5-f-detail-horizontal-desktop-dark.png",
+    "sha256": "9817c395a4a2661d0105fac165f8a322af325ecd7f2808c6e4969cddd9e77490",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase5-f-detail-horizontal-desktop-light.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase5-f-detail-horizontal-desktop-light.png",
+    "sha256": "18a0a687e448561fcd0cee765edf526c56fc5749a43055e2d268b81ee6f83c22",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase5-f-detail-horizontal-mobile-dark.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase5-f-detail-horizontal-mobile-dark.png",
+    "sha256": "7a583c1d12bc180dc5e8b1794a2453d557175b971af5dc49ccb8a7b31a173054",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase5-f-detail-horizontal-mobile-light.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase5-f-detail-horizontal-mobile-light.png",
+    "sha256": "8a159476e94c98ac5b22407050c5a8b41049857366cda8770e995920b26e902b",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase5-f-detail-horizontal-tablet-dark.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase5-f-detail-horizontal-tablet-dark.png",
+    "sha256": "6211767b3ef8a14953d1c910393e51ea0e2bcfa3963eb417abfbb6e675c4fa1d",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase5-f-detail-horizontal-tablet-light.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase5-f-detail-horizontal-tablet-light.png",
+    "sha256": "9a839516bf3952005f974fa898e5ef9f627cbd04c09ae0a3f883f25a177bfde8",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase5-f-detail-transparent-desktop-dark.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase5-f-detail-transparent-desktop-dark.png",
+    "sha256": "5de6cccf384f7775430fed02fd8f90f35bcb9a9ecde734a0984b68428e593b77",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase5-f-detail-transparent-desktop-light.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase5-f-detail-transparent-desktop-light.png",
+    "sha256": "4172d30949d119f6d6eb830f439e29c9599811a7870c3905677afdf10786fa5a",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase5-f-detail-transparent-mobile-dark.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase5-f-detail-transparent-mobile-dark.png",
+    "sha256": "ea804130a51a442adf85a56b598f358e1085d7031a7bd2f7d3a5161bf5a303b1",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase5-f-detail-transparent-mobile-light.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase5-f-detail-transparent-mobile-light.png",
+    "sha256": "ee4da8072d1258e234d8fc70bae6370103f0cd950e8f6e2d265a088ad927437d",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase5-f-detail-transparent-tablet-dark.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase5-f-detail-transparent-tablet-dark.png",
+    "sha256": "88a41e189c9b264fcab2c05655847c96ddb9b70a8626be9f6c821929d4bc0755",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase5-f-detail-transparent-tablet-light.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase5-f-detail-transparent-tablet-light.png",
+    "sha256": "2c1e14a3e4a3e112019e6a1c32025fde6d66e5dd9f929e3833e45ae937269ad0",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase5-f-detail-vertical-desktop-dark.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase5-f-detail-vertical-desktop-dark.png",
+    "sha256": "23c1107daa68462506f8b555f05c9612fab00b2807de62a86b48b6ab5e670dd6",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase5-f-detail-vertical-desktop-light.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase5-f-detail-vertical-desktop-light.png",
+    "sha256": "443a55177c7504eae74af85d5ca75e696c1cc30a69616dca612aa47bb37fc951",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase5-f-detail-vertical-mobile-dark.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase5-f-detail-vertical-mobile-dark.png",
+    "sha256": "2b02df145480a2ebacca9f3d7d784a5cb422a14aa4add9f1f6f1bf83b57504bc",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase5-f-detail-vertical-mobile-light.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase5-f-detail-vertical-mobile-light.png",
+    "sha256": "277b4615a1e81cfbfdf5d0b356bdf30d56f71e3cfefe83d6441dfe187a3df6d7",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase5-f-detail-vertical-tablet-dark.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase5-f-detail-vertical-tablet-dark.png",
+    "sha256": "0fc61d640f672378533350f5cb94da00a2b3e047eabb61e6496db1d96b373334",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase5-f-detail-vertical-tablet-light.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase5-f-detail-vertical-tablet-light.png",
+    "sha256": "999d8721c7a52f2c8ce96f788bef165375a94d45b4a775f3301573b879cd4c2a",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase5-f-error-desktop-dark.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase5-f-error-desktop-dark.png",
+    "sha256": "b4b780606d9c485b9d0cf8383960e58d771a01cc686f168e65ce412fbefecd45",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase5-f-error-desktop-light.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase5-f-error-desktop-light.png",
+    "sha256": "9ae1e9cec925ce15a0d284457f9352372b2faf71e92eac36c86c3e40a61e8a59",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase5-f-error-mobile-dark.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase5-f-error-mobile-dark.png",
+    "sha256": "9230b885822b9d5bb148192d43d1cc40a12a334457e51afd8720579a449b8d48",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase5-f-error-mobile-light.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase5-f-error-mobile-light.png",
+    "sha256": "58e0f9b75678432554a81ff1efd5ea2802e20208fec9ff63731bab15e2bb9d5f",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase5-f-error-tablet-dark.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase5-f-error-tablet-dark.png",
+    "sha256": "4a802156293c4b4c9389fea17b2284c2270090064b50ee292aca23e7dcb7bb0c",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase5-f-error-tablet-light.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase5-f-error-tablet-light.png",
+    "sha256": "9713e2855bc1e706053e6924a5526f0a6583470c7ccb03e827841fe796fd0714",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase5-f-horizontal-desktop-dark.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase5-f-horizontal-desktop-dark.png",
+    "sha256": "3868838938ed8a27240e8af8446df8b12aeb42d9085914a29319583bc941d350",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase5-f-horizontal-desktop-light.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase5-f-horizontal-desktop-light.png",
+    "sha256": "0d3c2e64aaef7934574212320c0236a65167274e8056c10bd56559ab00938ecc",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase5-f-horizontal-mobile-dark.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase5-f-horizontal-mobile-dark.png",
+    "sha256": "befdd2944e57029b3ddecb4ab7f72443562280482e342e61817583edda412477",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase5-f-horizontal-mobile-light.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase5-f-horizontal-mobile-light.png",
+    "sha256": "bbde594ffe484bd8c34fefc9da4936549704fdaf8fa779ee304e58df80021600",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase5-f-horizontal-tablet-dark.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase5-f-horizontal-tablet-dark.png",
+    "sha256": "6b5d7bc1b1f2d5b8972fd9334eea053e7b8eb4960276467b3c63751bc22b4982",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase5-f-horizontal-tablet-light.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase5-f-horizontal-tablet-light.png",
+    "sha256": "01da649c77ef21524d8bcc82a856d7a2ef95b755129539caf445ea15022a9e64",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase5-f-remove-desktop-dark.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase5-f-remove-desktop-dark.png",
+    "sha256": "dd9a4be33ad12202feb8d6d657f737495437e420fc85161aa93035fe7abb4554",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase5-f-remove-desktop-light.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase5-f-remove-desktop-light.png",
+    "sha256": "4d833a009c038a74952746ff41e04f9d19be39ded1a82b4208caf94d52692fb7",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase5-f-remove-mobile-dark.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase5-f-remove-mobile-dark.png",
+    "sha256": "5e94d684d4113528c02f07d8fb1f7823358e8d41c76d12bbdba6ed49a75304c8",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase5-f-remove-mobile-light.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase5-f-remove-mobile-light.png",
+    "sha256": "34404dbec195e977c8eab77a86e2ec488f40db2bafdb8e2126857761a99e0486",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase5-f-remove-tablet-dark.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase5-f-remove-tablet-dark.png",
+    "sha256": "cb2ea55c781097c0aa8317cd9ede2882a8f08bfb239b398eff8a609010cb05ce",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase5-f-remove-tablet-light.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase5-f-remove-tablet-light.png",
+    "sha256": "40b5f0a644c1ba15bdab5187625c03d8e8295b8bbe167469dae5bec04fa74cbb",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase5-f-transparent-desktop-dark.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase5-f-transparent-desktop-dark.png",
+    "sha256": "3c86b4c111846c5240370b135b11f3e539d6669d49ed0f34109c7fae0bd5c016",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase5-f-transparent-desktop-light.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase5-f-transparent-desktop-light.png",
+    "sha256": "cfbd8a82c5128b790dcbff6a365a79a6e73cc92ca293ad597d847b96ab8991a3",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase5-f-transparent-mobile-dark.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase5-f-transparent-mobile-dark.png",
+    "sha256": "7512f6ff307deba34965b87e1030a1e202e03c4276508abd07b357b640f346a2",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase5-f-transparent-mobile-light.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase5-f-transparent-mobile-light.png",
+    "sha256": "5f1849df66167e630c6574b58be93800249f65cb92588c24d2af3cff1ca4912f",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase5-f-transparent-tablet-dark.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase5-f-transparent-tablet-dark.png",
+    "sha256": "61a0b4d2bae9b83e325b0111126b2a2fa7410240b00af73455e24c1600770db1",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase5-f-transparent-tablet-light.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase5-f-transparent-tablet-light.png",
+    "sha256": "a2b79756620c21cae4db7de8c606f5d737528600378e9c2f991cedb0cb3bfd8d",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase5-f-vertical-desktop-dark.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase5-f-vertical-desktop-dark.png",
+    "sha256": "be38139d804e9f824d58e89331f1b8a7ac2877a6ef5a0ed6aa2f1a2fb6011d26",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase5-f-vertical-desktop-light.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase5-f-vertical-desktop-light.png",
+    "sha256": "0299659c175e484f692ff1b4dd6252525e5b52259ddffc6552b0a5016783874a",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase5-f-vertical-mobile-dark.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase5-f-vertical-mobile-dark.png",
+    "sha256": "0a9237abd63941fec5ec2dfcf7653fb6368befa9154bdc6557818079ef708557",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase5-f-vertical-mobile-light.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase5-f-vertical-mobile-light.png",
+    "sha256": "191926c845effe1c4c667652f66c026bcc6d3a481da67f52a0e5c777f7dbe7d6",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase5-f-vertical-tablet-dark.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase5-f-vertical-tablet-dark.png",
+    "sha256": "b21257cc9ceb8d7393795ec944f300e1d1b72d3e5772e31b897f3c93e300364d",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase5-f-vertical-tablet-light.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase5-f-vertical-tablet-light.png",
+    "sha256": "903d17d559f927096f9baacebb9f6902f51d441f1538c64793ed7d015ec5823c",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase6-b-desktop-dark.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase6-b-desktop-dark.png",
+    "sha256": "48cb856e9ebe76268b355c3ed4403979aba28387c10dfd6831d46e614437afc5",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase6-b-desktop-light.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase6-b-desktop-light.png",
+    "sha256": "3a7e04dffd757f86990426e32e9f60507443094451575fa0ae8a51125dd7bf3b",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase6-b-mobile-dark.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase6-b-mobile-dark.png",
+    "sha256": "42bb7669d6236ac7b0522c6d8336320d8cd845220b559d0f0fe0162ac6c9d4a2",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase6-b-mobile-light.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase6-b-mobile-light.png",
+    "sha256": "9111dd3b060c6cf57a3e386e5a75bc7f897f486107fd1d121e5864877e3b184b",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase6-b-tablet-dark.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase6-b-tablet-dark.png",
+    "sha256": "63c4ed69513595b768ca4badaf7a477d97801583e2011b1882670ac4460904a4",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase6-b-tablet-light.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase6-b-tablet-light.png",
+    "sha256": "a1c2b21329e7d3709914432d61297e7df38f5ac8419449128469369f66b23632",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase6-g-desktop-dark.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase6-g-desktop-dark.png",
+    "sha256": "f2280782f4a42dd60d30efb8b7662de9d75f7cf813898618206cd32035aae1cc",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase6-g-desktop-light.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase6-g-desktop-light.png",
+    "sha256": "d1a89f1ea2d84f6fc20814885096b5091f3a70090b16c1d49bf8c8bba8176d27",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase6-g-mobile-dark.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase6-g-mobile-dark.png",
+    "sha256": "b91ada949bd605b688e60e912fcd18bd13a2624263a1801a51bbec5505a7edcb",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase6-g-mobile-light.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase6-g-mobile-light.png",
+    "sha256": "eab7dd7c66ff275b320fbca213bc258113fd01c06fa5d49c7feb802d7d4d4e0b",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase6-g-tablet-dark.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase6-g-tablet-dark.png",
+    "sha256": "0536fe50c74591972e0eb2b4240c9643bacd00eb4de9548058ce29685fe7584b",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase6-g-tablet-light.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase6-g-tablet-light.png",
+    "sha256": "7c1127d9cf935764bf0e0e478acbd9d599db56eee7f2d688291f104903c1c8fc",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase7-a-captures.jsonl",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase7-a-captures.jsonl",
+    "sha256": "105c0c6022b5d753659fae819b1bb7ba8076ea63495b9e6512c43dfe1ff6dcec",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase7-a-desktop-dark.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase7-a-desktop-dark.png",
+    "sha256": "b5d8ee574b16eaff39781da9466f8ecb3f499cc8bd201ad816fdacc76df93c83",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase7-a-desktop-light.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase7-a-desktop-light.png",
+    "sha256": "07ee86c66ea329f546bf113ae573d6c9867290bb2e0447cb1168b26d319ce5a8",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase7-a-mobile-dark.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase7-a-mobile-dark.png",
+    "sha256": "5e2460b948245f03caa78d8c43784334cd0dd940390cc2aa441a8686d3d3f2aa",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase7-a-mobile-light.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase7-a-mobile-light.png",
+    "sha256": "aabab4ed8d2a94d83531197b4b99ad6f01ba8dcb579c3af28eedb978136dfd62",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase7-a-tablet-dark.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase7-a-tablet-dark.png",
+    "sha256": "d1596ceee98ca01f8ab62178a81fe2d65ae2f139d29e9999df914854ce3d958a",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase7-a-tablet-light.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase7-a-tablet-light.png",
+    "sha256": "96f4b3ecd32705f79f57e9db34cd2cd3fb479ecb739089f7ac090a82f89d2ab5",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase7-avatar-account-desktop-dark.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase7-avatar-account-desktop-dark.png",
+    "sha256": "e08236d6755623e99593d29a82bb366cb5c68983878f458fb1cca1f402acb158",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase7-avatar-account-desktop-light.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase7-avatar-account-desktop-light.png",
+    "sha256": "56b5aaecf3390ddb8a002026829db8a9e982d379d60b91a7742037d473f360cb",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase7-avatar-account-mobile-dark.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase7-avatar-account-mobile-dark.png",
+    "sha256": "c7821f35d5ae08e1906c808954ecd6e344173ae18e42c1f7e3f22101bff61729",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase7-avatar-account-mobile-light.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase7-avatar-account-mobile-light.png",
+    "sha256": "289cdeac713a1c226c26954d929409ddc69eb97c60b9093c18ed28bbd4a6498b",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase7-avatar-account-tablet-dark.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase7-avatar-account-tablet-dark.png",
+    "sha256": "66a00f49a4672be7907bb900d268163413140672e119b7b0d60d247128c21c47",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase7-avatar-account-tablet-light.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase7-avatar-account-tablet-light.png",
+    "sha256": "c1883b78c136332ea21c8db0e960c27024a96499bffd312e68999753ebdc069d",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase7-avatar-company-desktop-dark.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase7-avatar-company-desktop-dark.png",
+    "sha256": "3f4fcaa782e975e2c0539b29303c38ee548c56eb3416f783d044d67e119f3842",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase7-avatar-company-desktop-light.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase7-avatar-company-desktop-light.png",
+    "sha256": "2971560371d0a2311b1ec6896799b330468cd4359f2596d3a267233643cfb88b",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase7-avatar-company-mobile-dark.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase7-avatar-company-mobile-dark.png",
+    "sha256": "62f320f43b1e6f47b591faf052839d150e29801cf207bcb08555bbb06b194c4b",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase7-avatar-company-mobile-light.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase7-avatar-company-mobile-light.png",
+    "sha256": "f65eb1195ce9969bcf4b88bbb1006c8eac5017cb0b6985a956d5a263eb6b9925",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase7-avatar-company-tablet-dark.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase7-avatar-company-tablet-dark.png",
+    "sha256": "a30c470e6e77ca3e97334c8b7b20891e6af17572ab5484bb896d48df1ff49d7a",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase7-avatar-company-tablet-light.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase7-avatar-company-tablet-light.png",
+    "sha256": "44809405aae63def62f812db5f0039db90cee678f77375775b8a25c0a440db2a",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase7-avatar-contrast.jsonl",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase7-avatar-contrast.jsonl",
+    "sha256": "aaf4802afe6e5791bd0531a095adf68f9e47bac2d2b543dc748d1a29923ab68c",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase7-avatar-third-parties-desktop-dark.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase7-avatar-third-parties-desktop-dark.png",
+    "sha256": "68747bb31317ef8b62235a8f80c147125d28200dd61160bca9156cc25ae77f5b",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase7-avatar-third-parties-desktop-light.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase7-avatar-third-parties-desktop-light.png",
+    "sha256": "ccbcba4e4c66bc0bd715e75a72317805e5072a2ab01370b4fd02a159d5ee5901",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase7-avatar-third-parties-mobile-dark.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase7-avatar-third-parties-mobile-dark.png",
+    "sha256": "9999b2bc0999df376a3c2f8242713c15ba59a9a520aa30f92e2002b7309de6d3",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase7-avatar-third-parties-mobile-light.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase7-avatar-third-parties-mobile-light.png",
+    "sha256": "2d2e5752039d9639bf0263afa24104f9b4ec2ae7f114494f8c2ad5fa129f8708",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase7-avatar-third-parties-tablet-dark.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase7-avatar-third-parties-tablet-dark.png",
+    "sha256": "dcd3cabbf1dd0c470cf3e18b0bcbdd9c3db6d6deb532ac809dbaa2cfab157eba",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase7-avatar-third-parties-tablet-light.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase7-avatar-third-parties-tablet-light.png",
+    "sha256": "e5e263e3988a5edee0dd8db6ddc45dc938eb04a80e5d269fe12f98f4d7190e5e",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/phase7-g-captures.jsonl",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/phase7-g-captures.jsonl",
+    "sha256": "e4e0b86f9b009ca8388ea54753fcd856188fc1a750816154af4092c6c6a7bef8",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/settings-card/1440-dark.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/settings-card/1440-dark.png",
+    "sha256": "89433b3950c681c9ca9f8ccf8b249d3600a0e5d010d10e8012585b1db1634865",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/settings-card/1440-discard.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/settings-card/1440-discard.png",
+    "sha256": "b3941d10aacf8331be7da7ad525deeb934f411edd0952e2089d686bb7adba7ba",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/settings-card/1440-light.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/settings-card/1440-light.png",
+    "sha256": "fe923947d8daaa7a6f1f21f734d8eca3a0caa22298701e7a6f178063de5fa5b7",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/settings-card/1440-retry.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/settings-card/1440-retry.png",
+    "sha256": "2e6d93e551ccf463d567f22b5546810a0bcee83a91b0c761a4be5ededffd1fd4",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/settings-card/1440-validation.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/settings-card/1440-validation.png",
+    "sha256": "cff07bacaf3f8f752b69b43df98f4330b982247cef6c314227313f579185fa05",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/settings-card/390-dark.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/settings-card/390-dark.png",
+    "sha256": "56b26dd85f5e6578366e4a4de60a435c67690e57450801f1ed1897b11aaafd8b",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/settings-card/390-light-footer.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/settings-card/390-light-footer.png",
+    "sha256": "684202b82754c86f4c2f7bf3140b913020c57444383889313d08f507cbb652d4",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/settings-card/390-light.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/settings-card/390-light.png",
+    "sha256": "fabff615293548fe6e26d2a6e1022b188a0a5e98cfcd100f770743323d98217d",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/settings-card/768-dark-footer.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/settings-card/768-dark-footer.png",
+    "sha256": "bb682ff7627609d7c1bc708945805f5c04b21477b421b1b3b0edfa99a09df620",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/settings-card/768-dark.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/settings-card/768-dark.png",
+    "sha256": "5dd4dde20f8ddbd52dac6d21192aba3550d8db58c6c1ef48d2a01c3b646c9a5a",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/002-editar-perfil-empresa/evidence/settings-card/768-light.png",
+    "archived": "consumer-regression/specs/002-editar-perfil-empresa/evidence/settings-card/768-light.png",
+    "sha256": "7e623a3af732c80880a95ed2b8727cb4f07fd8b4bbd15a865599e8843b1804f6",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/single-identity/zoom-native-200-directory.json",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/single-identity/zoom-native-200-directory.json",
+    "sha256": "13a4ddacbaab53a68ef4efc8aab7ed4a39c348fa73fbc3e83dd1010184e8152c",
+    "tracked_baseline_restored": true
+  },
+  {
+    "source": "specs/001-gestionar-terceros/evidence/single-identity/zoom-native-200-form-footer.json",
+    "archived": "consumer-regression/specs/001-gestionar-terceros/evidence/single-identity/zoom-native-200-form-footer.json",
+    "sha256": "74d0fbd61ce2a1048a06fd253461b3938ee573e9d8f0daf96b4b861783fdcc8b",
+    "tracked_baseline_restored": true
+  }
+]

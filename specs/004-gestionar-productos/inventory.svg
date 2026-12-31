@@ -1,0 +1,326 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1692" height="1330" viewBox="0 0 1692 1330" role="img" aria-labelledby="title desc"><title id="title">Inventario · Productos</title><desc id="desc">Doce tablas y nueve relaciones de Inventario. Los vínculos con otros contextos son lógicos.</desc><rect width="1692" height="1330" fill="#F3F6F8"/><style>text{font-family:Segoe UI,Arial,sans-serif;fill:#193142}.title{font-size:36px;font-weight:700}.sm{font-size:16px;fill:#486175}.head{font-size:18px;fill:white;font-weight:600}.mono{font-family:Consolas,monospace;font-size:16px}.ty{font-size:14px;fill:#526978}.key{font-size:12px;fill:#216863;font-weight:700}.note{font-size:16px;font-weight:600}</style><defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#557287"/></marker></defs>
+<text class="title" x="42" y="51">Inventario · Productos</text>
+<text class="sm" x="42" y="87">Esquema inventory     /     PostgreSQL     /     11 tablas     /     9 relaciones internas</text>
+<text class="note" x="1650" y="49" text-anchor="end">BALANCE     /     004</text>
+<text class="sm" x="1650" y="86" text-anchor="end">PK   Clave primaria      ·      FK   Clave externa      ·      ?   Admite nulo</text>
+<text class="note" x="42" y="138">01    Clasificación y unidades</text>
+<text class="note" x="458" y="138">02    Catálogo</text>
+<text class="note" x="874" y="138">03    Imágenes y precios</text>
+<text class="note" x="1290" y="138">04    Control y clientes</text>
+<rect x="42" y="164" width="360" height="116" rx="11" fill="white" stroke="#CCD8DF"/><path fill="#25635B" d="M42 206v-31q0 -11 11 -11h338q11 0 11 11v31Z"/>
+<text class="head" x="56" y="192">unit_of_measure</text>
+<text class="key" x="51" y="233">PK</text>
+<text class="mono" x="97" y="233">code</text>
+<text class="ty" x="390" y="233" text-anchor="end">varchar(16)</text>
+<rect x="43" y="243" width="358" height="29" fill="#F3F7F9"/>
+<text class="key" x="51" y="263"></text>
+<text class="mono" x="97" y="263">name</text>
+<text class="ty" x="390" y="263" text-anchor="end">varchar(80)</text>
+<rect x="42" y="320" width="360" height="236" rx="11" fill="white" stroke="#CCD8DF"/><path fill="#25635B" d="M42 362v-31q0 -11 11 -11h338q11 0 11 11v31Z"/>
+<text class="head" x="56" y="348">product_category</text>
+<text class="key" x="51" y="389">PK</text>
+<text class="mono" x="97" y="389">id</text>
+<text class="ty" x="390" y="389" text-anchor="end">uuid</text>
+<rect x="43" y="399" width="358" height="29" fill="#F3F7F9"/>
+<text class="key" x="51" y="419"></text>
+<text class="mono" x="97" y="419">company_id</text>
+<text class="ty" x="390" y="419" text-anchor="end">uuid</text>
+<text class="key" x="51" y="449"></text>
+<text class="mono" x="97" y="449">name</text>
+<text class="ty" x="390" y="449" text-anchor="end">varchar(120)</text>
+<rect x="43" y="459" width="358" height="29" fill="#F3F7F9"/>
+<text class="key" x="51" y="479">FK</text>
+<text class="mono" x="97" y="479">parent_id</text>
+<text class="ty" x="390" y="479" text-anchor="end">uuid ?</text>
+<text class="key" x="51" y="509"></text>
+<text class="mono" x="97" y="509">status</text>
+<text class="ty" x="390" y="509" text-anchor="end">varchar(8)</text>
+<rect x="43" y="519" width="358" height="29" fill="#F3F7F9"/>
+<text class="key" x="51" y="539"></text>
+<text class="mono" x="97" y="539">version</text>
+<text class="ty" x="390" y="539" text-anchor="end">integer</text>
+<rect x="42" y="786" width="360" height="236" rx="11" fill="white" stroke="#CCD8DF"/><path fill="#25635B" d="M42 828v-31q0 -11 11 -11h338q11 0 11 11v31Z"/>
+<text class="head" x="56" y="814">product_label</text>
+<text class="key" x="51" y="855">PK</text>
+<text class="mono" x="97" y="855">id</text>
+<text class="ty" x="390" y="855" text-anchor="end">uuid</text>
+<rect x="43" y="865" width="358" height="29" fill="#F3F7F9"/>
+<text class="key" x="51" y="885"></text>
+<text class="mono" x="97" y="885">company_id</text>
+<text class="ty" x="390" y="885" text-anchor="end">uuid</text>
+<text class="key" x="51" y="915"></text>
+<text class="mono" x="97" y="915">name</text>
+<text class="ty" x="390" y="915" text-anchor="end">varchar(120)</text>
+<rect x="43" y="925" width="358" height="29" fill="#F3F7F9"/>
+<text class="key" x="51" y="945"></text>
+<text class="mono" x="97" y="945"></text>
+<text class="ty" x="390" y="945" text-anchor="end"></text>
+<text class="key" x="51" y="975"></text>
+<text class="mono" x="97" y="975">status</text>
+<text class="ty" x="390" y="975" text-anchor="end">varchar(8)</text>
+<rect x="43" y="985" width="358" height="29" fill="#F3F7F9"/>
+<text class="key" x="51" y="1005"></text>
+<text class="mono" x="97" y="1005">version</text>
+<text class="ty" x="390" y="1005" text-anchor="end">integer</text>
+<rect x="458" y="164" width="360" height="656" rx="11" fill="white" stroke="#CCD8DF"/><path fill="#164E63" d="M458 206v-31q0 -11 11 -11h338q11 0 11 11v31Z"/>
+<text class="head" x="472" y="192">product</text>
+<text class="key" x="467" y="233">PK</text>
+<text class="mono" x="513" y="233">id</text>
+<text class="ty" x="806" y="233" text-anchor="end">uuid</text>
+<rect x="459" y="243" width="358" height="29" fill="#F3F7F9"/>
+<text class="key" x="467" y="263">FK</text>
+<text class="mono" x="513" y="263">company_id</text>
+<text class="ty" x="806" y="263" text-anchor="end">uuid</text>
+<text class="key" x="467" y="293"></text>
+<text class="mono" x="513" y="293">kind</text>
+<text class="ty" x="806" y="293" text-anchor="end">varchar(8)</text>
+<rect x="459" y="303" width="358" height="29" fill="#F3F7F9"/>
+<text class="key" x="467" y="323">FK</text>
+<text class="mono" x="513" y="323">unit_code</text>
+<text class="ty" x="806" y="323" text-anchor="end">varchar(16)</text>
+<text class="key" x="467" y="353"></text>
+<text class="mono" x="513" y="353">name</text>
+<text class="ty" x="806" y="353" text-anchor="end">varchar(200)</text>
+<rect x="459" y="363" width="358" height="29" fill="#F3F7F9"/>
+<text class="key" x="467" y="383"></text>
+<text class="mono" x="513" y="383">code</text>
+<text class="ty" x="806" y="383" text-anchor="end">integer</text>
+<text class="key" x="467" y="413"></text>
+<text class="mono" x="513" y="413">reference</text>
+<text class="ty" x="806" y="413" text-anchor="end">varchar(100) ?</text>
+<rect x="459" y="423" width="358" height="29" fill="#F3F7F9"/>
+<text class="key" x="467" y="443"></text>
+<text class="mono" x="513" y="443"></text>
+<text class="ty" x="806" y="443" text-anchor="end"></text>
+<text class="key" x="467" y="473"></text>
+<text class="mono" x="513" y="473">barcode</text>
+<text class="ty" x="806" y="473" text-anchor="end">varchar(100) ?</text>
+<rect x="459" y="483" width="358" height="29" fill="#F3F7F9"/>
+<text class="key" x="467" y="503"></text>
+<text class="mono" x="513" y="503"></text>
+<text class="ty" x="806" y="503" text-anchor="end"></text>
+<text class="key" x="467" y="533"></text>
+<text class="mono" x="513" y="533">description</text>
+<text class="ty" x="806" y="533" text-anchor="end">text ?</text>
+<rect x="459" y="543" width="358" height="29" fill="#F3F7F9"/>
+<text class="key" x="467" y="563"></text>
+<text class="mono" x="513" y="563">brand</text>
+<text class="ty" x="806" y="563" text-anchor="end">varchar(120) ?</text>
+<text class="key" x="467" y="593"></text>
+<text class="mono" x="513" y="593">manufacturer</text>
+<text class="ty" x="806" y="593" text-anchor="end">varchar(120) ?</text>
+<rect x="459" y="603" width="358" height="29" fill="#F3F7F9"/>
+<text class="key" x="467" y="623"></text>
+<text class="mono" x="513" y="623">location</text>
+<text class="ty" x="806" y="623" text-anchor="end">varchar(250) ?</text>
+<text class="key" x="467" y="653">FK</text>
+<text class="mono" x="513" y="653">category_id</text>
+<text class="ty" x="806" y="653" text-anchor="end">uuid ?</text>
+<rect x="459" y="663" width="358" height="29" fill="#F3F7F9"/>
+<text class="key" x="467" y="683"></text>
+<text class="mono" x="513" y="683">base_price</text>
+<text class="ty" x="806" y="683" text-anchor="end">numeric(14,2) ?</text>
+<text class="key" x="467" y="713"></text>
+<text class="mono" x="513" y="713">status</text>
+<text class="ty" x="806" y="713" text-anchor="end">varchar(8)</text>
+<rect x="459" y="723" width="358" height="29" fill="#F3F7F9"/>
+<text class="key" x="467" y="743"></text>
+<text class="mono" x="513" y="743">version</text>
+<text class="ty" x="806" y="743" text-anchor="end">integer</text>
+<text class="key" x="467" y="773"></text>
+<text class="mono" x="513" y="773">updated_by</text>
+<text class="ty" x="806" y="773" text-anchor="end">uuid</text>
+<rect x="459" y="783" width="358" height="29" fill="#F3F7F9"/>
+<text class="key" x="467" y="803"></text>
+<text class="mono" x="513" y="803">updated_at</text>
+<text class="ty" x="806" y="803" text-anchor="end">timestamptz</text>
+<rect x="42" y="576" width="360" height="146" rx="11" fill="white" stroke="#CCD8DF"/><path fill="#25635B" d="M42 618v-31q0 -11 11 -11h338q11 0 11 11v31Z"/>
+<text class="head" x="56" y="604">product_label_link</text>
+<text class="key" x="51" y="645">PK·FK</text>
+<text class="mono" x="97" y="645">company_id</text>
+<text class="ty" x="390" y="645" text-anchor="end">uuid</text>
+<rect x="43" y="655" width="358" height="29" fill="#F3F7F9"/>
+<text class="key" x="51" y="675">PK·FK</text>
+<text class="mono" x="97" y="675">product_id</text>
+<text class="ty" x="390" y="675" text-anchor="end">uuid</text>
+<text class="key" x="51" y="705">PK·FK</text>
+<text class="mono" x="97" y="705">label_id</text>
+<text class="ty" x="390" y="705" text-anchor="end">uuid</text>
+<rect x="458" y="886" width="360" height="206" rx="11" fill="white" stroke="#CCD8DF"/><path fill="#164E63" d="M458 928v-31q0 -11 11 -11h338q11 0 11 11v31Z"/>
+<text class="head" x="472" y="914">product_field</text>
+<text class="key" x="467" y="955">FK</text>
+<text class="mono" x="513" y="955">company_id</text>
+<text class="ty" x="806" y="955" text-anchor="end">uuid</text>
+<rect x="459" y="965" width="358" height="29" fill="#F3F7F9"/>
+<text class="key" x="467" y="985">FK</text>
+<text class="mono" x="513" y="985">product_id</text>
+<text class="ty" x="806" y="985" text-anchor="end">uuid</text>
+<text class="key" x="467" y="1015"></text>
+<text class="mono" x="513" y="1015">name</text>
+<text class="ty" x="806" y="1015" text-anchor="end">varchar(120)</text>
+<rect x="459" y="1025" width="358" height="29" fill="#F3F7F9"/>
+<text class="key" x="467" y="1045">PK</text>
+<text class="mono" x="513" y="1045">id</text>
+<text class="ty" x="806" y="1045" text-anchor="end">uuid</text>
+<text class="key" x="467" y="1075"></text>
+<text class="mono" x="513" y="1075">value</text>
+<text class="ty" x="806" y="1075" text-anchor="end">varchar(500)</text>
+<rect x="874" y="164" width="360" height="266" rx="11" fill="white" stroke="#CCD8DF"/><path fill="#164E63" d="M874 206v-31q0 -11 11 -11h338q11 0 11 11v31Z"/>
+<text class="head" x="888" y="192">product_image</text>
+<text class="key" x="883" y="233">PK</text>
+<text class="mono" x="929" y="233">id</text>
+<text class="ty" x="1222" y="233" text-anchor="end">uuid</text>
+<rect x="875" y="243" width="358" height="29" fill="#F3F7F9"/>
+<text class="key" x="883" y="263">FK</text>
+<text class="mono" x="929" y="263">company_id</text>
+<text class="ty" x="1222" y="263" text-anchor="end">uuid</text>
+<text class="key" x="883" y="293">FK</text>
+<text class="mono" x="929" y="293">product_id</text>
+<text class="ty" x="1222" y="293" text-anchor="end">uuid</text>
+<rect x="875" y="303" width="358" height="29" fill="#F3F7F9"/>
+<text class="key" x="883" y="323"></text>
+<text class="mono" x="929" y="323">position</text>
+<text class="ty" x="1222" y="323" text-anchor="end">smallint</text>
+<text class="key" x="883" y="353"></text>
+<text class="mono" x="929" y="353">is_primary</text>
+<text class="ty" x="1222" y="353" text-anchor="end">boolean</text>
+<rect x="875" y="363" width="358" height="29" fill="#F3F7F9"/>
+<text class="key" x="883" y="383"></text>
+<text class="mono" x="929" y="383">image_key</text>
+<text class="ty" x="1222" y="383" text-anchor="end">text</text>
+<text class="key" x="883" y="413"></text>
+<text class="mono" x="929" y="413">thumbnail_key</text>
+<text class="ty" x="1222" y="413" text-anchor="end">text</text>
+<rect x="874" y="688" width="360" height="356" rx="11" fill="white" stroke="#CCD8DF"/><path fill="#8C4E28" d="M874 730v-31q0 -11 11 -11h338q11 0 11 11v31Z"/>
+<text class="head" x="888" y="716">price_list</text>
+<text class="key" x="883" y="757">PK</text>
+<text class="mono" x="929" y="757">id</text>
+<text class="ty" x="1222" y="757" text-anchor="end">uuid</text>
+<rect x="875" y="767" width="358" height="29" fill="#F3F7F9"/>
+<text class="key" x="883" y="787"></text>
+<text class="mono" x="929" y="787">company_id</text>
+<text class="ty" x="1222" y="787" text-anchor="end">uuid</text>
+<text class="key" x="883" y="817"></text>
+<text class="mono" x="929" y="817">name</text>
+<text class="ty" x="1222" y="817" text-anchor="end">varchar(120)</text>
+<rect x="875" y="827" width="358" height="29" fill="#F3F7F9"/>
+<text class="key" x="883" y="847"></text>
+<text class="mono" x="929" y="847"></text>
+<text class="ty" x="1222" y="847" text-anchor="end"></text>
+<text class="key" x="883" y="877"></text>
+<text class="mono" x="929" y="877">status</text>
+<text class="ty" x="1222" y="877" text-anchor="end">varchar(8)</text>
+<rect x="875" y="887" width="358" height="29" fill="#F3F7F9"/>
+<text class="key" x="883" y="907"></text>
+<text class="mono" x="929" y="907">valid_from</text>
+<text class="ty" x="1222" y="907" text-anchor="end">date ?</text>
+<text class="key" x="883" y="937"></text>
+<text class="mono" x="929" y="937">valid_to</text>
+<text class="ty" x="1222" y="937" text-anchor="end">date ?</text>
+<rect x="875" y="947" width="358" height="29" fill="#F3F7F9"/>
+<text class="key" x="883" y="967"></text>
+<text class="mono" x="929" y="967">version</text>
+<text class="ty" x="1222" y="967" text-anchor="end">integer</text>
+<text class="key" x="883" y="997"></text>
+<text class="mono" x="929" y="997">updated_by</text>
+<text class="ty" x="1222" y="997" text-anchor="end">uuid</text>
+<rect x="875" y="1007" width="358" height="29" fill="#F3F7F9"/>
+<text class="key" x="883" y="1027"></text>
+<text class="mono" x="929" y="1027">updated_at</text>
+<text class="ty" x="1222" y="1027" text-anchor="end">timestamptz</text>
+<rect x="874" y="469" width="360" height="176" rx="11" fill="white" stroke="#CCD8DF"/><path fill="#8C4E28" d="M874 511v-31q0 -11 11 -11h338q11 0 11 11v31Z"/>
+<text class="head" x="888" y="497">price_list_item</text>
+<text class="key" x="883" y="538">PK·FK</text>
+<text class="mono" x="929" y="538">company_id</text>
+<text class="ty" x="1222" y="538" text-anchor="end">uuid</text>
+<rect x="875" y="548" width="358" height="29" fill="#F3F7F9"/>
+<text class="key" x="883" y="568">PK·FK</text>
+<text class="mono" x="929" y="568">price_list_id</text>
+<text class="ty" x="1222" y="568" text-anchor="end">uuid</text>
+<text class="key" x="883" y="598">PK·FK</text>
+<text class="mono" x="929" y="598">product_id</text>
+<text class="ty" x="1222" y="598" text-anchor="end">uuid</text>
+<rect x="875" y="608" width="358" height="29" fill="#F3F7F9"/>
+<text class="key" x="883" y="628"></text>
+<text class="mono" x="929" y="628">amount</text>
+<text class="ty" x="1222" y="628" text-anchor="end">numeric(14,2)</text>
+<rect x="1290" y="688" width="360" height="236" rx="11" fill="white" stroke="#CCD8DF"/><path fill="#8C4E28" d="M1290 730v-31q0 -11 11 -11h338q11 0 11 11v31Z"/>
+<text class="head" x="1304" y="716">customer_price_list</text>
+<text class="key" x="1299" y="757">PK·FK</text>
+<text class="mono" x="1345" y="757">company_id</text>
+<text class="ty" x="1638" y="757" text-anchor="end">uuid</text>
+<rect x="1291" y="767" width="358" height="29" fill="#F3F7F9"/>
+<text class="key" x="1299" y="787">PK</text>
+<text class="mono" x="1345" y="787">third_party_id</text>
+<text class="ty" x="1638" y="787" text-anchor="end">uuid</text>
+<text class="key" x="1299" y="817">FK</text>
+<text class="mono" x="1345" y="817">price_list_id</text>
+<text class="ty" x="1638" y="817" text-anchor="end">uuid ?</text>
+<rect x="1291" y="827" width="358" height="29" fill="#F3F7F9"/>
+<text class="key" x="1299" y="847"></text>
+<text class="mono" x="1345" y="847">version</text>
+<text class="ty" x="1638" y="847" text-anchor="end">integer</text>
+<text class="key" x="1299" y="877"></text>
+<text class="mono" x="1345" y="877">updated_by</text>
+<text class="ty" x="1638" y="877" text-anchor="end">uuid</text>
+<rect x="1291" y="887" width="358" height="29" fill="#F3F7F9"/>
+<text class="key" x="1299" y="907"></text>
+<text class="mono" x="1345" y="907">updated_at</text>
+<text class="ty" x="1638" y="907" text-anchor="end">timestamptz</text>
+<rect x="1290" y="164" width="360" height="296" rx="11" fill="white" stroke="#CCD8DF"/><path fill="#596478" d="M1290 206v-31q0 -11 11 -11h338q11 0 11 11v31Z"/>
+<text class="head" x="1304" y="192">write_receipt</text>
+<text class="key" x="1299" y="233">PK</text>
+<text class="mono" x="1345" y="233">company_id</text>
+<text class="ty" x="1638" y="233" text-anchor="end">uuid</text>
+<rect x="1291" y="243" width="358" height="29" fill="#F3F7F9"/>
+<text class="key" x="1299" y="263">PK</text>
+<text class="mono" x="1345" y="263">actor_id</text>
+<text class="ty" x="1638" y="263" text-anchor="end">uuid</text>
+<text class="key" x="1299" y="293">PK</text>
+<text class="mono" x="1345" y="293">operation_id</text>
+<text class="ty" x="1638" y="293" text-anchor="end">uuid</text>
+<rect x="1291" y="303" width="358" height="29" fill="#F3F7F9"/>
+<text class="key" x="1299" y="323"></text>
+<text class="mono" x="1345" y="323">operation</text>
+<text class="ty" x="1638" y="323" text-anchor="end">varchar(100)</text>
+<text class="key" x="1299" y="353"></text>
+<text class="mono" x="1345" y="353">request_fingerprint</text>
+<text class="ty" x="1638" y="353" text-anchor="end">varchar(64)</text>
+<rect x="1291" y="363" width="358" height="29" fill="#F3F7F9"/>
+<text class="key" x="1299" y="383"></text>
+<text class="mono" x="1345" y="383">resource_id</text>
+<text class="ty" x="1638" y="383" text-anchor="end">uuid</text>
+<text class="key" x="1299" y="413"></text>
+<text class="mono" x="1345" y="413">result_version</text>
+<text class="ty" x="1638" y="413" text-anchor="end">integer</text>
+<rect x="1291" y="423" width="358" height="29" fill="#F3F7F9"/>
+<text class="key" x="1299" y="443"></text>
+<text class="mono" x="1345" y="443">recorded_at</text>
+<text class="ty" x="1638" y="443" text-anchor="end">timestamptz</text>
+<path fill="none" stroke="#557287" stroke-width="2.2" d="M458 275H430V220H402" marker-end="url(#arrow)"/>
+<path fill="none" stroke="#557287" stroke-width="2.2" d="M458 648H430V432H402" marker-end="url(#arrow)"/>
+<path fill="none" stroke="#557287" stroke-width="2.2" d="M402 639H458" marker-end="url(#arrow)"/>
+<path fill="none" stroke="#557287" stroke-width="2.2" d="M222 722V786" marker-end="url(#arrow)"/>
+<path fill="none" stroke="#557287" stroke-width="2.2" d="M638 886V820" marker-end="url(#arrow)"/>
+<path fill="none" stroke="#557287" stroke-width="2.2" d="M874 300H818" marker-end="url(#arrow)"/>
+<path fill="none" stroke="#557287" stroke-width="2.2" d="M874 550H818" marker-end="url(#arrow)"/>
+<path fill="none" stroke="#557287" stroke-width="2.2" d="M1054 645V688" marker-end="url(#arrow)"/>
+<path fill="none" stroke="#557287" stroke-width="2.2" d="M1290 813H1234" marker-end="url(#arrow)"/>
+<text class="note" x="1290" y="512">Vínculos externos lógicos</text>
+<text class="sm" x="1290" y="545">company_id   →   Organizaciones</text>
+<text class="sm" x="1290" y="574">updated_by, actor_id   →   Identidad</text>
+<text class="sm" x="1290" y="603">third_party_id   →   Terceros</text>
+<text class="sm" x="1290" y="645">Sin claves externas entre contextos.</text>
+<text class="note" x="1290" y="974">Lectura del modelo</text>
+<text class="sm" x="1290" y="1007">Cada flecha apunta a la tabla referida.</text>
+<text class="sm" x="1290" y="1036">Las FK compuestas incluyen company_id.</text>
+<text class="sm" x="1290" y="1065">La unidad es común a todas las empresas.</text>
+<text class="sm" x="42" y="1132">inventory.dbml     ·     Restricciones parciales y transacciones en data-model.md</text>
+<g fill="#164E63">
+<text class="mono" x="56" y="570">path · text</text>
+<rect x="42" y="1170" width="360" height="120" rx="10" fill="white" stroke="#CCD8DF"/>
+<rect x="42" y="1170" width="360" height="42" rx="10"/>
+<text class="head" x="56" y="1198">product_code_counter</text>
+<text class="mono" x="56" y="1240">PK · company_id   uuid</text>
+<text class="mono" x="56" y="1270">last_value   integer</text>
+</g></svg>

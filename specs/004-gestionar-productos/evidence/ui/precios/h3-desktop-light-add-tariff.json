@@ -1,0 +1,11 @@
+{
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "theme": "light",
+  "path": "/inventory/products/price-lists?id=00000000-0000-4000-8000-000000000104",
+  "overflow": false,
+  "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+  "focus": ""
+}

@@ -1,0 +1,11 @@
+{
+  "screenshot": "zoom-native-200-form-footer.png",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "theme": "light",
+  "path": "/third-parties?vista=directorio&panel=alta&organizacionEstructura=all&status=active&page=1&pageSize=25",
+  "overflow": false,
+  "result": "PASS"
+}

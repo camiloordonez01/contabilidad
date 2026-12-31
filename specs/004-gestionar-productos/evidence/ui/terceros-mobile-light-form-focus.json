@@ -1,0 +1,11 @@
+{
+  "url": "http://127.0.0.1:5173/third-parties?vista=directorio&panel=alta&organizacionEstructura=all&status=active&page=2&pageSize=25",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "theme": "light",
+  "horizontalOverflow": false,
+  "focus": "",
+  "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif"
+}

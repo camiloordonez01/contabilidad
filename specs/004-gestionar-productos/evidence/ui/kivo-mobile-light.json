@@ -1,0 +1,11 @@
+{
+  "url": "https://nextjs-project-management-dashboard-kivo.shadcnadmin.com/",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "theme": "light",
+  "horizontalOverflow": false,
+  "focus": "((a,b,c,d,e,f,g,h)=>{let i=document.documentElement,j=[\"light\",\"dark\"];function k(b){var c;(Array.is",
+  "font": "\"Instrument Sans\", \"Instrument Sans Fallback\", ui-sans-serif, system-ui, sans-serif"
+}

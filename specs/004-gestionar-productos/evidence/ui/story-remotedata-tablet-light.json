@@ -1,0 +1,11 @@
+{
+  "url": "http://127.0.0.1:6006/iframe.html?id=sistema-datos-remotedata--default&viewMode=story&globals=theme%3Alight",
+  "viewport": {
+    "width": 768,
+    "height": 1024
+  },
+  "theme": "light",
+  "horizontalOverflow": false,
+  "focus": "Name\n        Description\n        Default\n        Control \n      \n    \n    \n      \n        propertyNa",
+  "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif"
+}

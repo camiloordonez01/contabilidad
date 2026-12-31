@@ -1,0 +1,19 @@
+
+Running 12 tests using 1 worker
+
+
+(node:5720) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[1/12] [chromium] › e2e\inventory-foundations-baseline.spec.ts:33:5 › T003 Terceros and stories desktop light
+[2/12] [chromium] › e2e\inventory-foundations-baseline.spec.ts:81:5 › T003 Kivo desktop light
+[3/12] [chromium] › e2e\inventory-foundations-baseline.spec.ts:33:5 › T003 Terceros and stories desktop dark
+[4/12] [chromium] › e2e\inventory-foundations-baseline.spec.ts:81:5 › T003 Kivo desktop dark
+[5/12] [chromium] › e2e\inventory-foundations-baseline.spec.ts:33:5 › T003 Terceros and stories tablet light
+[6/12] [chromium] › e2e\inventory-foundations-baseline.spec.ts:81:5 › T003 Kivo tablet light
+[7/12] [chromium] › e2e\inventory-foundations-baseline.spec.ts:33:5 › T003 Terceros and stories tablet dark
+[8/12] [chromium] › e2e\inventory-foundations-baseline.spec.ts:81:5 › T003 Kivo tablet dark
+[9/12] [chromium] › e2e\inventory-foundations-baseline.spec.ts:33:5 › T003 Terceros and stories mobile light
+[10/12] [chromium] › e2e\inventory-foundations-baseline.spec.ts:81:5 › T003 Kivo mobile light
+[11/12] [chromium] › e2e\inventory-foundations-baseline.spec.ts:33:5 › T003 Terceros and stories mobile dark
+[12/12] [chromium] › e2e\inventory-foundations-baseline.spec.ts:81:5 › T003 Kivo mobile dark
+  12 passed (1.1m)

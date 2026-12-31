@@ -1,0 +1,12 @@
+{
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "theme": "dark",
+  "path": "/inventory/products?id=00000000-0000-4000-8000-000000000101",
+  "overflow": false,
+  "dialogOverflow": false,
+  "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+  "focus": ""
+}

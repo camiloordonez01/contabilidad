@@ -1,0 +1,1058 @@
+[
+  {
+    "journey": "third-parties-before",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "theme": "light",
+    "input": "keyboard",
+    "url": "/third-parties?vista=directorio&organizacionEstructura=all&status=active&page=1&pageSize=25",
+    "file": "ui/integrated-third-parties-before-1440-light.png",
+    "overflow": false,
+    "capturedAt": "2026-12-31T01:03:00.959Z",
+    "actualTheme": "light",
+    "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+    "focus": "Saltar al contenidobalance.Toda la compañíaFixture fixture-company-ownerMi cuentaTercerosDirectorioC"
+  },
+  {
+    "journey": "h1-form",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "theme": "light",
+    "input": "keyboard",
+    "url": "/inventory/products",
+    "file": "ui/integrated-h1-form-1440-light.png",
+    "overflow": false,
+    "capturedAt": "2026-12-31T01:03:03.398Z",
+    "actualTheme": "light",
+    "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+    "focus": "[data-radix-select-viewport]{scrollbar-width:none;-ms-overflow-style:none;-webkit-overflow-scrolling"
+  },
+  {
+    "journey": "h1-detail",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "theme": "light",
+    "input": "keyboard",
+    "url": "/inventory/products?q=Cat%C3%A1logo+integrado+1440+light+f6b9c&id=87739550-794e-49b1-b05f-5993dc4eb0d1",
+    "file": "ui/integrated-h1-detail-1440-light.png",
+    "overflow": false,
+    "capturedAt": "2026-12-31T01:03:04.883Z",
+    "actualTheme": "light",
+    "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+    "focus": "Saltar al contenidobalance.Toda la compañíaFixture fixture-company-ownerMi cuentaTercerosInventarioC"
+  },
+  {
+    "journey": "h2-search",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "theme": "light",
+    "input": "keyboard",
+    "url": "/inventory/products?q=750+ml+1440+light",
+    "file": "ui/integrated-h2-search-1440-light.png",
+    "overflow": false,
+    "capturedAt": "2026-12-31T01:03:06.312Z",
+    "actualTheme": "light",
+    "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+    "focus": ""
+  },
+  {
+    "journey": "h2-gallery",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "theme": "light",
+    "input": "keyboard",
+    "url": "/inventory/products?q=750+ml+1440+light&id=87739550-794e-49b1-b05f-5993dc4eb0d1",
+    "file": "ui/integrated-h2-gallery-1440-light.png",
+    "overflow": false,
+    "capturedAt": "2026-12-31T01:03:07.745Z",
+    "actualTheme": "light",
+    "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+    "focus": "Deshabilitar"
+  },
+  {
+    "journey": "h2-error",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "theme": "light",
+    "input": "keyboard",
+    "url": "/inventory/products?q=750+ml+1440+light&id=87739550-794e-49b1-b05f-5993dc4eb0d1",
+    "file": "ui/integrated-h2-error-1440-light.png",
+    "overflow": false,
+    "capturedAt": "2026-12-31T01:03:09.135Z",
+    "actualTheme": "light",
+    "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+    "focus": "Saltar al contenidobalance.Toda la compañíaFixture fixture-company-ownerMi cuentaTercerosInventarioC"
+  },
+  {
+    "journey": "h3-form",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "theme": "light",
+    "input": "keyboard",
+    "url": "/inventory/products/price-lists",
+    "file": "ui/integrated-h3-form-1440-light.png",
+    "overflow": false,
+    "capturedAt": "2026-12-31T01:03:10.223Z",
+    "actualTheme": "light",
+    "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+    "focus": ""
+  },
+  {
+    "journey": "h3-list",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "theme": "light",
+    "input": "keyboard",
+    "url": "/inventory/products/price-lists?id=30d6bd43-de9b-48fa-b353-960d42e6c711",
+    "file": "ui/integrated-h3-list-1440-light.png",
+    "overflow": false,
+    "capturedAt": "2026-12-31T01:03:10.724Z",
+    "actualTheme": "light",
+    "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+    "focus": "Saltar al contenidobalance.Toda la compañíaFixture fixture-company-ownerMi cuentaTercerosInventarioC"
+  },
+  {
+    "journey": "h4-form",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "theme": "light",
+    "input": "keyboard",
+    "url": "/inventory/products/categories",
+    "file": "ui/integrated-h4-form-1440-light.png",
+    "overflow": false,
+    "capturedAt": "2026-12-31T01:03:11.711Z",
+    "actualTheme": "light",
+    "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+    "focus": ""
+  },
+  {
+    "journey": "h4-directory",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "theme": "light",
+    "input": "keyboard",
+    "url": "/inventory/products/categories",
+    "file": "ui/integrated-h4-directory-1440-light.png",
+    "overflow": false,
+    "capturedAt": "2026-12-31T01:03:12.067Z",
+    "actualTheme": "light",
+    "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+    "focus": "Nuevo"
+  },
+  {
+    "journey": "third-parties-after",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "theme": "light",
+    "input": "keyboard",
+    "url": "/third-parties?vista=directorio&organizacionEstructura=all&status=active&page=1&pageSize=25",
+    "file": "ui/integrated-third-parties-after-1440-light.png",
+    "overflow": false,
+    "capturedAt": "2026-12-31T01:03:13.075Z",
+    "actualTheme": "light",
+    "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+    "focus": "Saltar al contenidobalance.Toda la compañíaFixture fixture-company-ownerMi cuentaTercerosDirectorioC"
+  },
+  {
+    "journey": "third-parties-before",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "theme": "dark",
+    "input": "keyboard",
+    "url": "/third-parties?vista=directorio&organizacionEstructura=all&status=active&page=1&pageSize=25",
+    "file": "ui/integrated-third-parties-before-1440-dark.png",
+    "overflow": false,
+    "capturedAt": "2026-12-31T01:03:14.979Z",
+    "actualTheme": "dark",
+    "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+    "focus": "Saltar al contenidobalance.Toda la compañíaFixture fixture-company-ownerMi cuentaTercerosDirectorioC"
+  },
+  {
+    "journey": "h1-form",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "theme": "dark",
+    "input": "keyboard",
+    "url": "/inventory/products",
+    "file": "ui/integrated-h1-form-1440-dark.png",
+    "overflow": false,
+    "capturedAt": "2026-12-31T01:03:17.345Z",
+    "actualTheme": "dark",
+    "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+    "focus": "[data-radix-select-viewport]{scrollbar-width:none;-ms-overflow-style:none;-webkit-overflow-scrolling"
+  },
+  {
+    "journey": "h1-detail",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "theme": "dark",
+    "input": "keyboard",
+    "url": "/inventory/products?q=Cat%C3%A1logo+integrado+1440+dark+755df&id=3d88a1f4-7959-4d98-82ff-62f3668d47c4",
+    "file": "ui/integrated-h1-detail-1440-dark.png",
+    "overflow": false,
+    "capturedAt": "2026-12-31T01:03:18.833Z",
+    "actualTheme": "dark",
+    "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+    "focus": "Saltar al contenidobalance.Toda la compañíaFixture fixture-company-ownerMi cuentaTercerosInventarioC"
+  },
+  {
+    "journey": "h2-search",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "theme": "dark",
+    "input": "keyboard",
+    "url": "/inventory/products?q=750+ml+1440+dark",
+    "file": "ui/integrated-h2-search-1440-dark.png",
+    "overflow": false,
+    "capturedAt": "2026-12-31T01:03:20.167Z",
+    "actualTheme": "dark",
+    "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+    "focus": ""
+  },
+  {
+    "journey": "h2-gallery",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "theme": "dark",
+    "input": "keyboard",
+    "url": "/inventory/products?q=750+ml+1440+dark&id=3d88a1f4-7959-4d98-82ff-62f3668d47c4",
+    "file": "ui/integrated-h2-gallery-1440-dark.png",
+    "overflow": false,
+    "capturedAt": "2026-12-31T01:03:21.366Z",
+    "actualTheme": "dark",
+    "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+    "focus": "Deshabilitar"
+  },
+  {
+    "journey": "h2-error",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "theme": "dark",
+    "input": "keyboard",
+    "url": "/inventory/products?q=750+ml+1440+dark&id=3d88a1f4-7959-4d98-82ff-62f3668d47c4",
+    "file": "ui/integrated-h2-error-1440-dark.png",
+    "overflow": false,
+    "capturedAt": "2026-12-31T01:03:22.620Z",
+    "actualTheme": "dark",
+    "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+    "focus": "Saltar al contenidobalance.Toda la compañíaFixture fixture-company-ownerMi cuentaTercerosInventarioC"
+  },
+  {
+    "journey": "h3-form",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "theme": "dark",
+    "input": "keyboard",
+    "url": "/inventory/products/price-lists",
+    "file": "ui/integrated-h3-form-1440-dark.png",
+    "overflow": false,
+    "capturedAt": "2026-12-31T01:03:23.663Z",
+    "actualTheme": "dark",
+    "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+    "focus": ""
+  },
+  {
+    "journey": "h3-list",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "theme": "dark",
+    "input": "keyboard",
+    "url": "/inventory/products/price-lists?id=ce0b6dba-3b1e-4abd-b50e-aba9d92a4e17",
+    "file": "ui/integrated-h3-list-1440-dark.png",
+    "overflow": false,
+    "capturedAt": "2026-12-31T01:03:24.221Z",
+    "actualTheme": "dark",
+    "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+    "focus": "Saltar al contenidobalance.Toda la compañíaFixture fixture-company-ownerMi cuentaTercerosInventarioC"
+  },
+  {
+    "journey": "h4-form",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "theme": "dark",
+    "input": "keyboard",
+    "url": "/inventory/products/categories",
+    "file": "ui/integrated-h4-form-1440-dark.png",
+    "overflow": false,
+    "capturedAt": "2026-12-31T01:03:25.245Z",
+    "actualTheme": "dark",
+    "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+    "focus": ""
+  },
+  {
+    "journey": "h4-directory",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "theme": "dark",
+    "input": "keyboard",
+    "url": "/inventory/products/categories",
+    "file": "ui/integrated-h4-directory-1440-dark.png",
+    "overflow": false,
+    "capturedAt": "2026-12-31T01:03:25.566Z",
+    "actualTheme": "dark",
+    "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+    "focus": "Nuevo"
+  },
+  {
+    "journey": "third-parties-after",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "theme": "dark",
+    "input": "keyboard",
+    "url": "/third-parties?vista=directorio&organizacionEstructura=all&status=active&page=1&pageSize=25",
+    "file": "ui/integrated-third-parties-after-1440-dark.png",
+    "overflow": false,
+    "capturedAt": "2026-12-31T01:03:26.540Z",
+    "actualTheme": "dark",
+    "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+    "focus": "Saltar al contenidobalance.Toda la compañíaFixture fixture-company-ownerMi cuentaTercerosDirectorioC"
+  },
+  {
+    "journey": "third-parties-before",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "theme": "light",
+    "input": "touch",
+    "url": "/third-parties?vista=directorio&organizacionEstructura=all&status=active&page=1&pageSize=25",
+    "file": "ui/integrated-third-parties-before-768-light.png",
+    "overflow": false,
+    "capturedAt": "2026-12-31T01:03:28.417Z",
+    "actualTheme": "light",
+    "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+    "focus": "Saltar al contenidobalance.Toda la compañíaFixture fixture-company-ownerMi cuentaTercerosDirectorioC"
+  },
+  {
+    "journey": "h1-form",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "theme": "light",
+    "input": "touch",
+    "url": "/inventory/products",
+    "file": "ui/integrated-h1-form-768-light.png",
+    "overflow": false,
+    "capturedAt": "2026-12-31T01:03:31.177Z",
+    "actualTheme": "light",
+    "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+    "focus": "[data-radix-select-viewport]{scrollbar-width:none;-ms-overflow-style:none;-webkit-overflow-scrolling"
+  },
+  {
+    "journey": "h1-detail",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "theme": "light",
+    "input": "touch",
+    "url": "/inventory/products?q=Cat%C3%A1logo+integrado+768+light+750ad&id=e1296496-8d89-4b7c-b009-ffa176703c62",
+    "file": "ui/integrated-h1-detail-768-light.png",
+    "overflow": false,
+    "capturedAt": "2026-12-31T01:03:32.537Z",
+    "actualTheme": "light",
+    "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+    "focus": "Saltar al contenidobalance.Toda la compañíaFixture fixture-company-ownerMi cuentaTercerosInventarioC"
+  },
+  {
+    "journey": "h2-search",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "theme": "light",
+    "input": "touch",
+    "url": "/inventory/products?q=750+ml+768+light",
+    "file": "ui/integrated-h2-search-768-light.png",
+    "overflow": false,
+    "capturedAt": "2026-12-31T01:03:33.852Z",
+    "actualTheme": "light",
+    "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+    "focus": ""
+  },
+  {
+    "journey": "h2-gallery",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "theme": "light",
+    "input": "touch",
+    "url": "/inventory/products?q=750+ml+768+light&id=e1296496-8d89-4b7c-b009-ffa176703c62",
+    "file": "ui/integrated-h2-gallery-768-light.png",
+    "overflow": false,
+    "capturedAt": "2026-12-31T01:03:35.136Z",
+    "actualTheme": "light",
+    "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+    "focus": "Deshabilitar"
+  },
+  {
+    "journey": "h2-error",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "theme": "light",
+    "input": "touch",
+    "url": "/inventory/products?q=750+ml+768+light&id=e1296496-8d89-4b7c-b009-ffa176703c62",
+    "file": "ui/integrated-h2-error-768-light.png",
+    "overflow": false,
+    "capturedAt": "2026-12-31T01:03:36.371Z",
+    "actualTheme": "light",
+    "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+    "focus": "Saltar al contenidobalance.Toda la compañíaFixture fixture-company-ownerMi cuentaTercerosInventarioC"
+  },
+  {
+    "journey": "h3-form",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "theme": "light",
+    "input": "touch",
+    "url": "/inventory/products/price-lists",
+    "file": "ui/integrated-h3-form-768-light.png",
+    "overflow": false,
+    "capturedAt": "2026-12-31T01:03:37.399Z",
+    "actualTheme": "light",
+    "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+    "focus": ""
+  },
+  {
+    "journey": "h3-list",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "theme": "light",
+    "input": "touch",
+    "url": "/inventory/products/price-lists?id=bb4a11e2-4de5-451c-a921-4697f39eedf0",
+    "file": "ui/integrated-h3-list-768-light.png",
+    "overflow": false,
+    "capturedAt": "2026-12-31T01:03:37.887Z",
+    "actualTheme": "light",
+    "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+    "focus": "Saltar al contenidobalance.Toda la compañíaFixture fixture-company-ownerMi cuentaTercerosInventarioC"
+  },
+  {
+    "journey": "h4-form",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "theme": "light",
+    "input": "touch",
+    "url": "/inventory/products/categories",
+    "file": "ui/integrated-h4-form-768-light.png",
+    "overflow": false,
+    "capturedAt": "2026-12-31T01:03:38.892Z",
+    "actualTheme": "light",
+    "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+    "focus": ""
+  },
+  {
+    "journey": "h4-directory",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "theme": "light",
+    "input": "touch",
+    "url": "/inventory/products/categories",
+    "file": "ui/integrated-h4-directory-768-light.png",
+    "overflow": false,
+    "capturedAt": "2026-12-31T01:03:39.219Z",
+    "actualTheme": "light",
+    "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+    "focus": "Nuevo"
+  },
+  {
+    "journey": "third-parties-after",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "theme": "light",
+    "input": "touch",
+    "url": "/third-parties?vista=directorio&organizacionEstructura=all&status=active&page=1&pageSize=25",
+    "file": "ui/integrated-third-parties-after-768-light.png",
+    "overflow": false,
+    "capturedAt": "2026-12-31T01:03:40.150Z",
+    "actualTheme": "light",
+    "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+    "focus": "Saltar al contenidobalance.Toda la compañíaFixture fixture-company-ownerMi cuentaTercerosDirectorioC"
+  },
+  {
+    "journey": "third-parties-before",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "theme": "dark",
+    "input": "touch",
+    "url": "/third-parties?vista=directorio&organizacionEstructura=all&status=active&page=1&pageSize=25",
+    "file": "ui/integrated-third-parties-before-768-dark.png",
+    "overflow": false,
+    "capturedAt": "2026-12-31T01:03:42.102Z",
+    "actualTheme": "dark",
+    "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+    "focus": "Saltar al contenidobalance.Toda la compañíaFixture fixture-company-ownerMi cuentaTercerosDirectorioC"
+  },
+  {
+    "journey": "h1-form",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "theme": "dark",
+    "input": "touch",
+    "url": "/inventory/products",
+    "file": "ui/integrated-h1-form-768-dark.png",
+    "overflow": false,
+    "capturedAt": "2026-12-31T01:03:44.981Z",
+    "actualTheme": "dark",
+    "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+    "focus": "[data-radix-select-viewport]{scrollbar-width:none;-ms-overflow-style:none;-webkit-overflow-scrolling"
+  },
+  {
+    "journey": "h1-detail",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "theme": "dark",
+    "input": "touch",
+    "url": "/inventory/products?q=Cat%C3%A1logo+integrado+768+dark+148fd&id=c04a4486-34ba-4ba0-98e0-2af09fd2df87",
+    "file": "ui/integrated-h1-detail-768-dark.png",
+    "overflow": false,
+    "capturedAt": "2026-12-31T01:03:46.386Z",
+    "actualTheme": "dark",
+    "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+    "focus": "Saltar al contenidobalance.Toda la compañíaFixture fixture-company-ownerMi cuentaTercerosInventarioC"
+  },
+  {
+    "journey": "h2-search",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "theme": "dark",
+    "input": "touch",
+    "url": "/inventory/products?q=750+ml+768+dark",
+    "file": "ui/integrated-h2-search-768-dark.png",
+    "overflow": false,
+    "capturedAt": "2026-12-31T01:03:47.718Z",
+    "actualTheme": "dark",
+    "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+    "focus": ""
+  },
+  {
+    "journey": "h2-gallery",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "theme": "dark",
+    "input": "touch",
+    "url": "/inventory/products?q=750+ml+768+dark&id=c04a4486-34ba-4ba0-98e0-2af09fd2df87",
+    "file": "ui/integrated-h2-gallery-768-dark.png",
+    "overflow": false,
+    "capturedAt": "2026-12-31T01:03:49.059Z",
+    "actualTheme": "dark",
+    "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+    "focus": "Deshabilitar"
+  },
+  {
+    "journey": "h2-error",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "theme": "dark",
+    "input": "touch",
+    "url": "/inventory/products?q=750+ml+768+dark&id=c04a4486-34ba-4ba0-98e0-2af09fd2df87",
+    "file": "ui/integrated-h2-error-768-dark.png",
+    "overflow": false,
+    "capturedAt": "2026-12-31T01:03:50.551Z",
+    "actualTheme": "dark",
+    "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+    "focus": "Saltar al contenidobalance.Toda la compañíaFixture fixture-company-ownerMi cuentaTercerosInventarioC"
+  },
+  {
+    "journey": "h3-form",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "theme": "dark",
+    "input": "touch",
+    "url": "/inventory/products/price-lists",
+    "file": "ui/integrated-h3-form-768-dark.png",
+    "overflow": false,
+    "capturedAt": "2026-12-31T01:03:51.704Z",
+    "actualTheme": "dark",
+    "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+    "focus": ""
+  },
+  {
+    "journey": "h3-list",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "theme": "dark",
+    "input": "touch",
+    "url": "/inventory/products/price-lists?id=275bfd82-0c14-4177-9914-809959608b08",
+    "file": "ui/integrated-h3-list-768-dark.png",
+    "overflow": false,
+    "capturedAt": "2026-12-31T01:03:52.146Z",
+    "actualTheme": "dark",
+    "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+    "focus": "Saltar al contenidobalance.Toda la compañíaFixture fixture-company-ownerMi cuentaTercerosInventarioC"
+  },
+  {
+    "journey": "h4-form",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "theme": "dark",
+    "input": "touch",
+    "url": "/inventory/products/categories",
+    "file": "ui/integrated-h4-form-768-dark.png",
+    "overflow": false,
+    "capturedAt": "2026-12-31T01:03:53.116Z",
+    "actualTheme": "dark",
+    "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+    "focus": ""
+  },
+  {
+    "journey": "h4-directory",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "theme": "dark",
+    "input": "touch",
+    "url": "/inventory/products/categories",
+    "file": "ui/integrated-h4-directory-768-dark.png",
+    "overflow": false,
+    "capturedAt": "2026-12-31T01:03:53.424Z",
+    "actualTheme": "dark",
+    "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+    "focus": "Nuevo"
+  },
+  {
+    "journey": "third-parties-after",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "theme": "dark",
+    "input": "touch",
+    "url": "/third-parties?vista=directorio&organizacionEstructura=all&status=active&page=1&pageSize=25",
+    "file": "ui/integrated-third-parties-after-768-dark.png",
+    "overflow": false,
+    "capturedAt": "2026-12-31T01:03:54.492Z",
+    "actualTheme": "dark",
+    "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+    "focus": "Saltar al contenidobalance.Toda la compañíaFixture fixture-company-ownerMi cuentaTercerosDirectorioC"
+  },
+  {
+    "journey": "third-parties-before",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "theme": "light",
+    "input": "touch",
+    "url": "/third-parties?vista=directorio&organizacionEstructura=all&status=active&page=1&pageSize=25",
+    "file": "ui/integrated-third-parties-before-390-light.png",
+    "overflow": false,
+    "capturedAt": "2026-12-31T01:03:56.326Z",
+    "actualTheme": "light",
+    "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+    "focus": "Saltar al contenidoToggle SidebarTercerosDirectorioDirectorio de tercerosGestiona las personas y emp"
+  },
+  {
+    "journey": "h1-form",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "theme": "light",
+    "input": "touch",
+    "url": "/inventory/products",
+    "file": "ui/integrated-h1-form-390-light.png",
+    "overflow": false,
+    "capturedAt": "2026-12-31T01:03:59.240Z",
+    "actualTheme": "light",
+    "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+    "focus": "Unidad (UN)"
+  },
+  {
+    "journey": "h1-detail",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "theme": "light",
+    "input": "touch",
+    "url": "/inventory/products?q=Cat%C3%A1logo+integrado+390+light+635e5&id=72618ef7-0b1b-462b-be46-a3495193513a",
+    "file": "ui/integrated-h1-detail-390-light.png",
+    "overflow": false,
+    "capturedAt": "2026-12-31T01:04:00.571Z",
+    "actualTheme": "light",
+    "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+    "focus": "Saltar al contenidoToggle SidebarInventarioCatálogoProductosProductosCategoríasEtiquetasListas de pr"
+  },
+  {
+    "journey": "h2-search",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "theme": "light",
+    "input": "touch",
+    "url": "/inventory/products?q=750+ml+390+light",
+    "file": "ui/integrated-h2-search-390-light.png",
+    "overflow": false,
+    "capturedAt": "2026-12-31T01:04:01.771Z",
+    "actualTheme": "light",
+    "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+    "focus": ""
+  },
+  {
+    "journey": "h2-gallery",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "theme": "light",
+    "input": "touch",
+    "url": "/inventory/products?q=750+ml+390+light&id=72618ef7-0b1b-462b-be46-a3495193513a",
+    "file": "ui/integrated-h2-gallery-390-light.png",
+    "overflow": false,
+    "capturedAt": "2026-12-31T01:04:02.903Z",
+    "actualTheme": "light",
+    "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+    "focus": "Deshabilitar"
+  },
+  {
+    "journey": "h2-error",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "theme": "light",
+    "input": "touch",
+    "url": "/inventory/products?q=750+ml+390+light&id=72618ef7-0b1b-462b-be46-a3495193513a",
+    "file": "ui/integrated-h2-error-390-light.png",
+    "overflow": false,
+    "capturedAt": "2026-12-31T01:04:04.117Z",
+    "actualTheme": "light",
+    "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+    "focus": "Saltar al contenidoToggle SidebarInventarioCatálogoProductosProductosCategoríasEtiquetasListas de pr"
+  },
+  {
+    "journey": "h3-form",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "theme": "light",
+    "input": "touch",
+    "url": "/inventory/products/price-lists",
+    "file": "ui/integrated-h3-form-390-light.png",
+    "overflow": false,
+    "capturedAt": "2026-12-31T01:04:05.152Z",
+    "actualTheme": "light",
+    "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+    "focus": ""
+  },
+  {
+    "journey": "h3-list",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "theme": "light",
+    "input": "touch",
+    "url": "/inventory/products/price-lists?id=5ecb77d0-f37c-4809-b029-9aa2fc4c63cd",
+    "file": "ui/integrated-h3-list-390-light.png",
+    "overflow": false,
+    "capturedAt": "2026-12-31T01:04:05.560Z",
+    "actualTheme": "light",
+    "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+    "focus": "Saltar al contenidoToggle SidebarInventarioCatálogoListas de preciosProductosCategoríasEtiquetasList"
+  },
+  {
+    "journey": "h4-form",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "theme": "light",
+    "input": "touch",
+    "url": "/inventory/products/categories",
+    "file": "ui/integrated-h4-form-390-light.png",
+    "overflow": false,
+    "capturedAt": "2026-12-31T01:04:06.453Z",
+    "actualTheme": "light",
+    "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+    "focus": ""
+  },
+  {
+    "journey": "h4-directory",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "theme": "light",
+    "input": "touch",
+    "url": "/inventory/products/categories",
+    "file": "ui/integrated-h4-directory-390-light.png",
+    "overflow": false,
+    "capturedAt": "2026-12-31T01:04:06.781Z",
+    "actualTheme": "light",
+    "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+    "focus": "Nuevo"
+  },
+  {
+    "journey": "third-parties-after",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "theme": "light",
+    "input": "touch",
+    "url": "/third-parties?vista=directorio&organizacionEstructura=all&status=active&page=1&pageSize=25",
+    "file": "ui/integrated-third-parties-after-390-light.png",
+    "overflow": false,
+    "capturedAt": "2026-12-31T01:04:07.687Z",
+    "actualTheme": "light",
+    "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+    "focus": "Saltar al contenidoToggle SidebarTercerosDirectorioDirectorio de tercerosGestiona las personas y emp"
+  },
+  {
+    "journey": "third-parties-before",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "theme": "dark",
+    "input": "touch",
+    "url": "/third-parties?vista=directorio&organizacionEstructura=all&status=active&page=1&pageSize=25",
+    "file": "ui/integrated-third-parties-before-390-dark.png",
+    "overflow": false,
+    "capturedAt": "2026-12-31T01:04:09.469Z",
+    "actualTheme": "dark",
+    "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+    "focus": "Saltar al contenidoToggle SidebarTercerosDirectorioDirectorio de tercerosGestiona las personas y emp"
+  },
+  {
+    "journey": "h1-form",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "theme": "dark",
+    "input": "touch",
+    "url": "/inventory/products",
+    "file": "ui/integrated-h1-form-390-dark.png",
+    "overflow": false,
+    "capturedAt": "2026-12-31T01:04:11.873Z",
+    "actualTheme": "dark",
+    "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+    "focus": "Unidad (UN)"
+  },
+  {
+    "journey": "h1-detail",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "theme": "dark",
+    "input": "touch",
+    "url": "/inventory/products?q=Cat%C3%A1logo+integrado+390+dark+89e21&id=acdbf8fb-e2c7-496e-963e-19c3b4914c92",
+    "file": "ui/integrated-h1-detail-390-dark.png",
+    "overflow": false,
+    "capturedAt": "2026-12-31T01:04:13.187Z",
+    "actualTheme": "dark",
+    "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+    "focus": "Saltar al contenidoToggle SidebarInventarioCatálogoProductosProductosCategoríasEtiquetasListas de pr"
+  },
+  {
+    "journey": "h2-search",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "theme": "dark",
+    "input": "touch",
+    "url": "/inventory/products?q=750+ml+390+dark",
+    "file": "ui/integrated-h2-search-390-dark.png",
+    "overflow": false,
+    "capturedAt": "2026-12-31T01:04:14.405Z",
+    "actualTheme": "dark",
+    "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+    "focus": ""
+  },
+  {
+    "journey": "h2-gallery",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "theme": "dark",
+    "input": "touch",
+    "url": "/inventory/products?q=750+ml+390+dark&id=acdbf8fb-e2c7-496e-963e-19c3b4914c92",
+    "file": "ui/integrated-h2-gallery-390-dark.png",
+    "overflow": false,
+    "capturedAt": "2026-12-31T01:04:15.471Z",
+    "actualTheme": "dark",
+    "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+    "focus": "Deshabilitar"
+  },
+  {
+    "journey": "h2-error",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "theme": "dark",
+    "input": "touch",
+    "url": "/inventory/products?q=750+ml+390+dark&id=acdbf8fb-e2c7-496e-963e-19c3b4914c92",
+    "file": "ui/integrated-h2-error-390-dark.png",
+    "overflow": false,
+    "capturedAt": "2026-12-31T01:04:16.691Z",
+    "actualTheme": "dark",
+    "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+    "focus": "Saltar al contenidoToggle SidebarInventarioCatálogoProductosProductosCategoríasEtiquetasListas de pr"
+  },
+  {
+    "journey": "h3-form",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "theme": "dark",
+    "input": "touch",
+    "url": "/inventory/products/price-lists",
+    "file": "ui/integrated-h3-form-390-dark.png",
+    "overflow": false,
+    "capturedAt": "2026-12-31T01:04:17.669Z",
+    "actualTheme": "dark",
+    "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+    "focus": ""
+  },
+  {
+    "journey": "h3-list",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "theme": "dark",
+    "input": "touch",
+    "url": "/inventory/products/price-lists?id=29c94079-a967-4e07-9f15-0decbee2bc40",
+    "file": "ui/integrated-h3-list-390-dark.png",
+    "overflow": false,
+    "capturedAt": "2026-12-31T01:04:18.076Z",
+    "actualTheme": "dark",
+    "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+    "focus": "Saltar al contenidoToggle SidebarInventarioCatálogoListas de preciosProductosCategoríasEtiquetasList"
+  },
+  {
+    "journey": "h4-form",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "theme": "dark",
+    "input": "touch",
+    "url": "/inventory/products/categories",
+    "file": "ui/integrated-h4-form-390-dark.png",
+    "overflow": false,
+    "capturedAt": "2026-12-31T01:04:18.988Z",
+    "actualTheme": "dark",
+    "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+    "focus": ""
+  },
+  {
+    "journey": "h4-directory",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "theme": "dark",
+    "input": "touch",
+    "url": "/inventory/products/categories",
+    "file": "ui/integrated-h4-directory-390-dark.png",
+    "overflow": false,
+    "capturedAt": "2026-12-31T01:04:19.326Z",
+    "actualTheme": "dark",
+    "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+    "focus": "Nuevo"
+  },
+  {
+    "journey": "third-parties-after",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "theme": "dark",
+    "input": "touch",
+    "url": "/third-parties?vista=directorio&organizacionEstructura=all&status=active&page=1&pageSize=25",
+    "file": "ui/integrated-third-parties-after-390-dark.png",
+    "overflow": false,
+    "capturedAt": "2026-12-31T01:04:20.371Z",
+    "actualTheme": "dark",
+    "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+    "focus": "Saltar al contenidoToggle SidebarTercerosDirectorioDirectorio de tercerosGestiona las personas y emp"
+  }
+]
