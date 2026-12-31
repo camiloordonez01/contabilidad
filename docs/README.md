@@ -11,13 +11,32 @@ La documentación está dirigida a responsables del producto, personas que conoc
 | Documento | Propósito | Estado |
 | --- | --- | --- |
 | [Módulo de terceros](modulos/terceros.md) | Definir la primera etapa de contactos, categorías jerárquicas, etiquetas e intercambio de archivos, con acuerdos y alcance futuro separados. | Preliminar con acuerdos funcionales |
+| [Plantilla de feature](plantillas/feature.md) | Definir una funcionalidad concreta para entregarla a ingeniería. | Disponible |
 | [Plantilla de módulo funcional](plantillas/modulo-funcional.md) | Mantener una estructura común para documentar los siguientes módulos. | Disponible |
 
 Los demás módulos mencionados en el borrador todavía no tienen documento funcional en esta carpeta.
 
+### Features
+
+| Feature | Módulo | Estado | Especificación |
+| --- | --- | --- | --- |
+| [Bodegas](features/inventario/bodegas.md) | Inventario | Listo para ingeniería | Pendiente |
+
+Las features anteriores a este flujo tienen su especificación en spec-kit: [terceros](../specs/001-gestionar-terceros/spec.md), [perfil de empresa](../specs/002-editar-perfil-empresa/spec.md), [sedes](../specs/003-gestionar-sedes/spec.md) y [productos](../specs/004-gestionar-productos/spec.md).
+
+## Definir una nueva feature
+
+1. Iniciar una conversación con `/definir-feature` en Claude Code o `$definir-feature` en Codex, seguido de lo que se quiere lograr.
+2. Responder las rondas de preguntas. El avance se guarda en `features/<modulo>/<feature>.md`; para retomarlo, invocar la skill con esa ruta.
+3. Aprobar el documento. Solo entonces pasa de **Borrador** a **Listo para ingeniería**.
+4. Ingeniería lo usa como entrada de `$speckit-specify` y decide cómo implementarlo.
+
+El documento de la feature es la fuente del **qué**. Si durante la especificación o implementación cambia algo funcional, se actualiza primero ese documento y después los artefactos de spec-kit. Las instrucciones completas están en la [skill `definir-feature`](../.agents/skills/definir-feature/SKILL.md).
+
 ## Organización
 
-- `modulos/`: un documento funcional por módulo, con nombre en minúsculas y palabras separadas por guiones.
+- `features/<modulo>/`: un documento por funcionalidad, con el detalle que necesita ingeniería.
+- `modulos/`: un documento funcional por módulo, con nombre en minúsculas y palabras separadas por guiones. Reúne conceptos y reglas compartidas y enlaza sus features sin repetir el detalle.
 - `plantillas/`: estructuras reutilizables para crear nuevos documentos.
 - Este README: contexto del producto, índice y convenciones de documentación.
 
@@ -34,11 +53,13 @@ Cada afirmación funcional debe distinguir su origen o grado de definición:
 | **Propuesta por validar** | Desarrollo funcional sugerido para facilitar la discusión, como un flujo o escenario de aceptación. |
 | **Pendiente de definición** | Falta información o una decisión de negocio. No se debe completar por inferencia. |
 
-Usar identificadores estables con un prefijo por módulo: por ejemplo, `TER-C01` para capacidades, `TER-F01` para flujos, `TER-CA01` para escenarios de aceptación, `TER-P01` para preguntas y `TER-D01` para decisiones. Mantenerlos cuando cambie el texto y no reutilizar los retirados para otro significado. Cada módulo declara su prefijo al inicio.
+Usar identificadores estables con un prefijo por módulo: por ejemplo, `TER-C01` para capacidades, `TER-F01` para flujos, `TER-CA01` para escenarios de aceptación, `TER-P01` para preguntas y `TER-D01` para decisiones. En las features, añadir al prefijo del módulo el de la feature: por ejemplo, `INV-BOD-R01` para una regla de Bodegas. Mantenerlos cuando cambie el texto y no reutilizar los retirados para otro significado. Cada documento declara su prefijo al inicio.
 
 Los documentos deben enlazar las fuentes y señalar la sección o las líneas que sustentan las capacidades. Las propuestas deben identificarse como tales. Cuando se resuelva una pregunta, registrar la decisión, su fecha y la referencia que la respalda. Distinguir el alcance de la etapa actual de las funcionalidades futuras: una funcionalidad diferida no es una pregunta pendiente que deba resolverse para empezar la etapa actual.
 
 ## Uso como entrada para spec-kit
+
+Para una feature con documento propio, usarlo directamente como entrada de `$speckit-specify`. Los pasos siguientes aplican cuando se parte de un documento de módulo.
 
 1. Elegir un módulo y las capacidades que se van a especificar. El documento completo no obliga a tratarlas como una única funcionalidad.
 2. Proporcionar el documento funcional, sus fuentes y los identificadores seleccionados como entrada de `$speckit-specify`. Pedir historias, requisitos y criterios de éxito trazables a esas capacidades.
