@@ -1,0 +1,8 @@
+{
+  "url": "http://127.0.0.1:5187/third-parties?vista=importacion&revisionPagina=1&organizacionEstructura=all&status=active&page=1&pageSize=25",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "overflow": false
+}

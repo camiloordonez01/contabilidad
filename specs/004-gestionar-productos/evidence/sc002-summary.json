@@ -1,0 +1,17 @@
+{
+  "n": 40,
+  "success": 40,
+  "duplicates": 0,
+  "min_ms": 86.7,
+  "max_ms": 139.9,
+  "devices": {
+    "desktop": {
+      "n": 20,
+      "max_ms": 139.9
+    },
+    "mobile": {
+      "n": 20,
+      "max_ms": 134
+    }
+  }
+}

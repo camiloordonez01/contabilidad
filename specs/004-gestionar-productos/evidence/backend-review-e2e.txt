@@ -1,0 +1,7 @@
+Running one project: e2e
+
+Test Suites: 5 passed, 5 total
+Tests:       48 passed, 48 total
+Snapshots:   0 total
+Time:        46.75 s, estimated 50 s
+Ran all test suites matching (inventory|price-list|product).

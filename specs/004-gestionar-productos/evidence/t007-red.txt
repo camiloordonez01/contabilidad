@@ -1,0 +1,116 @@
+
+> contabilidad-backend@0.1.0 test:integration
+> node --experimental-vm-modules node_modules/jest/bin/jest.js --selectProjects integration --runInBand --runTestsByPath tests/integration/inventory-write.integration-spec.ts
+
+Running one project: integration
+FAIL integration tests/integration/inventory-write.integration-spec.ts (5.355 s)
+  ● Inventory atomic writes and authorized receipt recovery › replays the exact authorized intent once, preserving its result
+
+    Cannot find module 'C:\Users\camilo\Documents\Proyectos\personales\contabilidad\backend\src\contexts\inventory\modules\products\infrastructure\adapters\out\typeorm\inventory-transaction.adapter' from 'tests/integration/inventory-write.integration-spec.ts'
+
+      36 |
+      37 |   beforeAll(async () => {
+    > 38 |     const { InventoryTransactionAdapter } = jest.requireActual<{ InventoryTransactionAdapter: new (source: DataSource, access: { assertAllowed: typeof authorize }) => TransactionSubject }>(resolve('src/contexts/inventory/modules/products/infrastructure/adapters/out/typeorm/inventory-transaction.adapter'));
+         |                                                  ^
+      39 |     const { INVENTORY_DATABASE } = jest.requireActual<{ INVENTORY_DATABASE: ContextDatabaseDefinition }>(resolve('src/contexts/inventory/infrastructure/persistence/inventory.database'));
+      40 |     database = await inventoryDatabase();
+      41 |     source = await new DataSource(createDatabaseOptions(database.config, INVENTORY_DATABASE, 'migration')).initialize();
+
+      at Resolver._throwModNotFoundError (node_modules/jest-resolve/build/index.js:1031:11)
+      at Object.<anonymous> (tests/integration/inventory-write.integration-spec.ts:38:50)
+
+  ● Inventory atomic writes and authorized receipt recovery › serializes simultaneous retries of the same operation key
+
+    Cannot find module 'C:\Users\camilo\Documents\Proyectos\personales\contabilidad\backend\src\contexts\inventory\modules\products\infrastructure\adapters\out\typeorm\inventory-transaction.adapter' from 'tests/integration/inventory-write.integration-spec.ts'
+
+      36 |
+      37 |   beforeAll(async () => {
+    > 38 |     const { InventoryTransactionAdapter } = jest.requireActual<{ InventoryTransactionAdapter: new (source: DataSource, access: { assertAllowed: typeof authorize }) => TransactionSubject }>(resolve('src/contexts/inventory/modules/products/infrastructure/adapters/out/typeorm/inventory-transaction.adapter'));
+         |                                                  ^
+      39 |     const { INVENTORY_DATABASE } = jest.requireActual<{ INVENTORY_DATABASE: ContextDatabaseDefinition }>(resolve('src/contexts/inventory/infrastructure/persistence/inventory.database'));
+      40 |     database = await inventoryDatabase();
+      41 |     source = await new DataSource(createDatabaseOptions(database.config, INVENTORY_DATABASE, 'migration')).initialize();
+
+      at Resolver._throwModNotFoundError (node_modules/jest-resolve/build/index.js:1031:11)
+      at Object.<anonymous> (tests/integration/inventory-write.integration-spec.ts:38:50)
+
+  ● Inventory atomic writes and authorized receipt recovery › rejects changed proposal, operation, resource, versions and ordered photo bytes
+
+    Cannot find module 'C:\Users\camilo\Documents\Proyectos\personales\contabilidad\backend\src\contexts\inventory\modules\products\infrastructure\adapters\out\typeorm\inventory-transaction.adapter' from 'tests/integration/inventory-write.integration-spec.ts'
+
+      36 |
+      37 |   beforeAll(async () => {
+    > 38 |     const { InventoryTransactionAdapter } = jest.requireActual<{ InventoryTransactionAdapter: new (source: DataSource, access: { assertAllowed: typeof authorize }) => TransactionSubject }>(resolve('src/contexts/inventory/modules/products/infrastructure/adapters/out/typeorm/inventory-transaction.adapter'));
+         |                                                  ^
+      39 |     const { INVENTORY_DATABASE } = jest.requireActual<{ INVENTORY_DATABASE: ContextDatabaseDefinition }>(resolve('src/contexts/inventory/infrastructure/persistence/inventory.database'));
+      40 |     database = await inventoryDatabase();
+      41 |     source = await new DataSource(createDatabaseOptions(database.config, INVENTORY_DATABASE, 'migration')).initialize();
+
+      at Resolver._throwModNotFoundError (node_modules/jest-resolve/build/index.js:1031:11)
+      at Object.<anonymous> (tests/integration/inventory-write.integration-spec.ts:38:50)
+
+  ● Inventory atomic writes and authorized receipt recovery › rolls back both data and receipt, allowing the same key to retry
+
+    Cannot find module 'C:\Users\camilo\Documents\Proyectos\personales\contabilidad\backend\src\contexts\inventory\modules\products\infrastructure\adapters\out\typeorm\inventory-transaction.adapter' from 'tests/integration/inventory-write.integration-spec.ts'
+
+      36 |
+      37 |   beforeAll(async () => {
+    > 38 |     const { InventoryTransactionAdapter } = jest.requireActual<{ InventoryTransactionAdapter: new (source: DataSource, access: { assertAllowed: typeof authorize }) => TransactionSubject }>(resolve('src/contexts/inventory/modules/products/infrastructure/adapters/out/typeorm/inventory-transaction.adapter'));
+         |                                                  ^
+      39 |     const { INVENTORY_DATABASE } = jest.requireActual<{ INVENTORY_DATABASE: ContextDatabaseDefinition }>(resolve('src/contexts/inventory/infrastructure/persistence/inventory.database'));
+      40 |     database = await inventoryDatabase();
+      41 |     source = await new DataSource(createDatabaseOptions(database.config, INVENTORY_DATABASE, 'migration')).initialize();
+
+      at Resolver._throwModNotFoundError (node_modules/jest-resolve/build/index.js:1031:11)
+      at Object.<anonymous> (tests/integration/inventory-write.integration-spec.ts:38:50)
+
+  ● Inventory atomic writes and authorized receipt recovery › recovers a lost commit response before reapplying work or checking its obsolete version
+
+    Cannot find module 'C:\Users\camilo\Documents\Proyectos\personales\contabilidad\backend\src\contexts\inventory\modules\products\infrastructure\adapters\out\typeorm\inventory-transaction.adapter' from 'tests/integration/inventory-write.integration-spec.ts'
+
+      36 |
+      37 |   beforeAll(async () => {
+    > 38 |     const { InventoryTransactionAdapter } = jest.requireActual<{ InventoryTransactionAdapter: new (source: DataSource, access: { assertAllowed: typeof authorize }) => TransactionSubject }>(resolve('src/contexts/inventory/modules/products/infrastructure/adapters/out/typeorm/inventory-transaction.adapter'));
+         |                                                  ^
+      39 |     const { INVENTORY_DATABASE } = jest.requireActual<{ INVENTORY_DATABASE: ContextDatabaseDefinition }>(resolve('src/contexts/inventory/infrastructure/persistence/inventory.database'));
+      40 |     database = await inventoryDatabase();
+      41 |     source = await new DataSource(createDatabaseOptions(database.config, INVENTORY_DATABASE, 'migration')).initialize();
+
+      at Resolver._throwModNotFoundError (node_modules/jest-resolve/build/index.js:1031:11)
+      at Object.<anonymous> (tests/integration/inventory-write.integration-spec.ts:38:50)
+
+  ● Inventory atomic writes and authorized receipt recovery › checks authorization before reading a previous receipt and again before commit
+
+    Cannot find module 'C:\Users\camilo\Documents\Proyectos\personales\contabilidad\backend\src\contexts\inventory\modules\products\infrastructure\adapters\out\typeorm\inventory-transaction.adapter' from 'tests/integration/inventory-write.integration-spec.ts'
+
+      36 |
+      37 |   beforeAll(async () => {
+    > 38 |     const { InventoryTransactionAdapter } = jest.requireActual<{ InventoryTransactionAdapter: new (source: DataSource, access: { assertAllowed: typeof authorize }) => TransactionSubject }>(resolve('src/contexts/inventory/modules/products/infrastructure/adapters/out/typeorm/inventory-transaction.adapter'));
+         |                                                  ^
+      39 |     const { INVENTORY_DATABASE } = jest.requireActual<{ INVENTORY_DATABASE: ContextDatabaseDefinition }>(resolve('src/contexts/inventory/infrastructure/persistence/inventory.database'));
+      40 |     database = await inventoryDatabase();
+      41 |     source = await new DataSource(createDatabaseOptions(database.config, INVENTORY_DATABASE, 'migration')).initialize();
+
+      at Resolver._throwModNotFoundError (node_modules/jest-resolve/build/index.js:1031:11)
+      at Object.<anonymous> (tests/integration/inventory-write.integration-spec.ts:38:50)
+
+  ● Inventory atomic writes and authorized receipt recovery › isolates receipts by actor and company
+
+    Cannot find module 'C:\Users\camilo\Documents\Proyectos\personales\contabilidad\backend\src\contexts\inventory\modules\products\infrastructure\adapters\out\typeorm\inventory-transaction.adapter' from 'tests/integration/inventory-write.integration-spec.ts'
+
+      36 |
+      37 |   beforeAll(async () => {
+    > 38 |     const { InventoryTransactionAdapter } = jest.requireActual<{ InventoryTransactionAdapter: new (source: DataSource, access: { assertAllowed: typeof authorize }) => TransactionSubject }>(resolve('src/contexts/inventory/modules/products/infrastructure/adapters/out/typeorm/inventory-transaction.adapter'));
+         |                                                  ^
+      39 |     const { INVENTORY_DATABASE } = jest.requireActual<{ INVENTORY_DATABASE: ContextDatabaseDefinition }>(resolve('src/contexts/inventory/infrastructure/persistence/inventory.database'));
+      40 |     database = await inventoryDatabase();
+      41 |     source = await new DataSource(createDatabaseOptions(database.config, INVENTORY_DATABASE, 'migration')).initialize();
+
+      at Resolver._throwModNotFoundError (node_modules/jest-resolve/build/index.js:1031:11)
+      at Object.<anonymous> (tests/integration/inventory-write.integration-spec.ts:38:50)
+
+Test Suites: 1 failed, 1 total
+Tests:       7 failed, 7 total
+Snapshots:   0 total
+Time:        5.436 s
+Ran all test suites within paths "tests/integration/inventory-write.integration-spec.ts".

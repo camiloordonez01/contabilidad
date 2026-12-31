@@ -1,0 +1,582 @@
+{
+  "date": "2026-12-30",
+  "captures": 48,
+  "records": [
+    {
+      "name": "h3-desktop-light-directory",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "theme": "light",
+      "path": "/inventory/products?vista=listas&status=active&page=1&pageSize=25",
+      "overflow": false,
+      "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+      "focus": "Estado de las listas"
+    },
+    {
+      "name": "h3-desktop-light-form",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "theme": "light",
+      "path": "/inventory/products?vista=listas&status=active&page=1&pageSize=25",
+      "overflow": false,
+      "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+      "focus": ""
+    },
+    {
+      "name": "h3-desktop-light-assignment",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "theme": "light",
+      "path": "/inventory/products?vista=listas&status=active&page=1&pageSize=25&id=00000000-0000-4000-8000-000000000104",
+      "overflow": false,
+      "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+      "focus": "Cancelar"
+    },
+    {
+      "name": "h3-desktop-light-withdraw",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "theme": "light",
+      "path": "/inventory/products?vista=listas&status=active&page=1&pageSize=25&id=00000000-0000-4000-8000-000000000104",
+      "overflow": false,
+      "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+      "focus": "Cancelar"
+    },
+    {
+      "name": "h3-desktop-light-unlink",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "theme": "light",
+      "path": "/inventory/products?vista=listas&status=active&page=1&pageSize=25&id=00000000-0000-4000-8000-000000000104",
+      "overflow": false,
+      "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+      "focus": "Cancelar"
+    },
+    {
+      "name": "h3-desktop-light-product-base",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "theme": "light",
+      "path": "/inventory/products?id=00000000-0000-4000-8000-000000000101&vista=directorio&status=active&page=1&pageSize=25",
+      "overflow": false,
+      "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+      "focus": "Saltar al contenidobalance.Toda la compañíaAdministradorMi cuentaTercerosInventa"
+    },
+    {
+      "name": "h3-desktop-light-quote",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "theme": "light",
+      "path": "/inventory/products?id=00000000-0000-4000-8000-000000000101&vista=directorio&status=active&page=1&pageSize=25",
+      "overflow": false,
+      "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+      "focus": "Consultar"
+    },
+    {
+      "name": "h3-desktop-light-terceros-after",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "theme": "light",
+      "path": "/third-parties?vista=directorio&organizacionEstructura=all&status=active&page=1&pageSize=25",
+      "overflow": false,
+      "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+      "focus": "Nuevo"
+    },
+    {
+      "name": "h3-tablet-light-directory",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "theme": "light",
+      "path": "/inventory/products?vista=listas&status=active&page=1&pageSize=25",
+      "overflow": false,
+      "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+      "focus": "Estado de las listas"
+    },
+    {
+      "name": "h3-tablet-light-form",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "theme": "light",
+      "path": "/inventory/products?vista=listas&status=active&page=1&pageSize=25",
+      "overflow": false,
+      "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+      "focus": ""
+    },
+    {
+      "name": "h3-tablet-light-assignment",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "theme": "light",
+      "path": "/inventory/products?vista=listas&status=active&page=1&pageSize=25&id=00000000-0000-4000-8000-000000000104",
+      "overflow": false,
+      "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+      "focus": "Cancelar"
+    },
+    {
+      "name": "h3-tablet-light-withdraw",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "theme": "light",
+      "path": "/inventory/products?vista=listas&status=active&page=1&pageSize=25&id=00000000-0000-4000-8000-000000000104",
+      "overflow": false,
+      "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+      "focus": "Cancelar"
+    },
+    {
+      "name": "h3-tablet-light-unlink",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "theme": "light",
+      "path": "/inventory/products?vista=listas&status=active&page=1&pageSize=25&id=00000000-0000-4000-8000-000000000104",
+      "overflow": false,
+      "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+      "focus": "Cancelar"
+    },
+    {
+      "name": "h3-tablet-light-product-base",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "theme": "light",
+      "path": "/inventory/products?id=00000000-0000-4000-8000-000000000101&vista=directorio&status=active&page=1&pageSize=25",
+      "overflow": false,
+      "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+      "focus": "Saltar al contenidobalance.Toda la compañíaAdministradorMi cuentaTercerosInventa"
+    },
+    {
+      "name": "h3-tablet-light-quote",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "theme": "light",
+      "path": "/inventory/products?id=00000000-0000-4000-8000-000000000101&vista=directorio&status=active&page=1&pageSize=25",
+      "overflow": false,
+      "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+      "focus": "Consultar"
+    },
+    {
+      "name": "h3-tablet-light-terceros-after",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "theme": "light",
+      "path": "/third-parties?vista=directorio&organizacionEstructura=all&status=active&page=1&pageSize=25",
+      "overflow": false,
+      "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+      "focus": "Nuevo"
+    },
+    {
+      "name": "h3-mobile-light-directory",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "theme": "light",
+      "path": "/inventory/products?vista=listas&status=active&page=1&pageSize=25",
+      "overflow": false,
+      "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+      "focus": "Estado de las listas"
+    },
+    {
+      "name": "h3-mobile-light-form",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "theme": "light",
+      "path": "/inventory/products?vista=listas&status=active&page=1&pageSize=25",
+      "overflow": false,
+      "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+      "focus": ""
+    },
+    {
+      "name": "h3-mobile-light-assignment",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "theme": "light",
+      "path": "/inventory/products?vista=listas&status=active&page=1&pageSize=25&id=00000000-0000-4000-8000-000000000104",
+      "overflow": false,
+      "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+      "focus": "Cancelar"
+    },
+    {
+      "name": "h3-mobile-light-withdraw",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "theme": "light",
+      "path": "/inventory/products?vista=listas&status=active&page=1&pageSize=25&id=00000000-0000-4000-8000-000000000104",
+      "overflow": false,
+      "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+      "focus": "Cancelar"
+    },
+    {
+      "name": "h3-mobile-light-unlink",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "theme": "light",
+      "path": "/inventory/products?vista=listas&status=active&page=1&pageSize=25&id=00000000-0000-4000-8000-000000000104",
+      "overflow": false,
+      "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+      "focus": "Cancelar"
+    },
+    {
+      "name": "h3-mobile-light-product-base",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "theme": "light",
+      "path": "/inventory/products?id=00000000-0000-4000-8000-000000000101&vista=directorio&status=active&page=1&pageSize=25",
+      "overflow": false,
+      "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+      "focus": "Saltar al contenidoToggle SidebarInventarioProductosProductosListas de preciosMa"
+    },
+    {
+      "name": "h3-mobile-light-quote",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "theme": "light",
+      "path": "/inventory/products?id=00000000-0000-4000-8000-000000000101&vista=directorio&status=active&page=1&pageSize=25",
+      "overflow": false,
+      "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+      "focus": "Consultar"
+    },
+    {
+      "name": "h3-mobile-light-terceros-after",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "theme": "light",
+      "path": "/third-parties?vista=directorio&organizacionEstructura=all&status=active&page=1&pageSize=25",
+      "overflow": false,
+      "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+      "focus": "Nuevo"
+    },
+    {
+      "name": "h3-desktop-dark-directory",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "theme": "dark",
+      "path": "/inventory/products?vista=listas&status=active&page=1&pageSize=25",
+      "overflow": false,
+      "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+      "focus": "Estado de las listas"
+    },
+    {
+      "name": "h3-desktop-dark-form",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "theme": "dark",
+      "path": "/inventory/products?vista=listas&status=active&page=1&pageSize=25",
+      "overflow": false,
+      "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+      "focus": ""
+    },
+    {
+      "name": "h3-desktop-dark-assignment",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "theme": "dark",
+      "path": "/inventory/products?vista=listas&status=active&page=1&pageSize=25&id=00000000-0000-4000-8000-000000000104",
+      "overflow": false,
+      "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+      "focus": "Cancelar"
+    },
+    {
+      "name": "h3-desktop-dark-withdraw",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "theme": "dark",
+      "path": "/inventory/products?vista=listas&status=active&page=1&pageSize=25&id=00000000-0000-4000-8000-000000000104",
+      "overflow": false,
+      "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+      "focus": "Cancelar"
+    },
+    {
+      "name": "h3-desktop-dark-unlink",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "theme": "dark",
+      "path": "/inventory/products?vista=listas&status=active&page=1&pageSize=25&id=00000000-0000-4000-8000-000000000104",
+      "overflow": false,
+      "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+      "focus": "Cancelar"
+    },
+    {
+      "name": "h3-desktop-dark-product-base",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "theme": "dark",
+      "path": "/inventory/products?id=00000000-0000-4000-8000-000000000101&vista=directorio&status=active&page=1&pageSize=25",
+      "overflow": false,
+      "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+      "focus": "Saltar al contenidobalance.Toda la compañíaAdministradorMi cuentaTercerosInventa"
+    },
+    {
+      "name": "h3-desktop-dark-quote",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "theme": "dark",
+      "path": "/inventory/products?id=00000000-0000-4000-8000-000000000101&vista=directorio&status=active&page=1&pageSize=25",
+      "overflow": false,
+      "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+      "focus": "Consultar"
+    },
+    {
+      "name": "h3-desktop-dark-terceros-after",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "theme": "dark",
+      "path": "/third-parties?vista=directorio&organizacionEstructura=all&status=active&page=1&pageSize=25",
+      "overflow": false,
+      "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+      "focus": "Nuevo"
+    },
+    {
+      "name": "h3-tablet-dark-directory",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "theme": "dark",
+      "path": "/inventory/products?vista=listas&status=active&page=1&pageSize=25",
+      "overflow": false,
+      "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+      "focus": "Estado de las listas"
+    },
+    {
+      "name": "h3-tablet-dark-form",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "theme": "dark",
+      "path": "/inventory/products?vista=listas&status=active&page=1&pageSize=25",
+      "overflow": false,
+      "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+      "focus": ""
+    },
+    {
+      "name": "h3-tablet-dark-assignment",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "theme": "dark",
+      "path": "/inventory/products?vista=listas&status=active&page=1&pageSize=25&id=00000000-0000-4000-8000-000000000104",
+      "overflow": false,
+      "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+      "focus": "Cancelar"
+    },
+    {
+      "name": "h3-tablet-dark-withdraw",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "theme": "dark",
+      "path": "/inventory/products?vista=listas&status=active&page=1&pageSize=25&id=00000000-0000-4000-8000-000000000104",
+      "overflow": false,
+      "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+      "focus": "Cancelar"
+    },
+    {
+      "name": "h3-tablet-dark-unlink",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "theme": "dark",
+      "path": "/inventory/products?vista=listas&status=active&page=1&pageSize=25&id=00000000-0000-4000-8000-000000000104",
+      "overflow": false,
+      "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+      "focus": "Cancelar"
+    },
+    {
+      "name": "h3-tablet-dark-product-base",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "theme": "dark",
+      "path": "/inventory/products?id=00000000-0000-4000-8000-000000000101&vista=directorio&status=active&page=1&pageSize=25",
+      "overflow": false,
+      "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+      "focus": "Saltar al contenidobalance.Toda la compañíaAdministradorMi cuentaTercerosInventa"
+    },
+    {
+      "name": "h3-tablet-dark-quote",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "theme": "dark",
+      "path": "/inventory/products?id=00000000-0000-4000-8000-000000000101&vista=directorio&status=active&page=1&pageSize=25",
+      "overflow": false,
+      "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+      "focus": "Consultar"
+    },
+    {
+      "name": "h3-tablet-dark-terceros-after",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "theme": "dark",
+      "path": "/third-parties?vista=directorio&organizacionEstructura=all&status=active&page=1&pageSize=25",
+      "overflow": false,
+      "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+      "focus": "Nuevo"
+    },
+    {
+      "name": "h3-mobile-dark-directory",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "theme": "dark",
+      "path": "/inventory/products?vista=listas&status=active&page=1&pageSize=25",
+      "overflow": false,
+      "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+      "focus": "Estado de las listas"
+    },
+    {
+      "name": "h3-mobile-dark-form",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "theme": "dark",
+      "path": "/inventory/products?vista=listas&status=active&page=1&pageSize=25",
+      "overflow": false,
+      "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+      "focus": ""
+    },
+    {
+      "name": "h3-mobile-dark-assignment",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "theme": "dark",
+      "path": "/inventory/products?vista=listas&status=active&page=1&pageSize=25&id=00000000-0000-4000-8000-000000000104",
+      "overflow": false,
+      "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+      "focus": "Cancelar"
+    },
+    {
+      "name": "h3-mobile-dark-withdraw",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "theme": "dark",
+      "path": "/inventory/products?vista=listas&status=active&page=1&pageSize=25&id=00000000-0000-4000-8000-000000000104",
+      "overflow": false,
+      "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+      "focus": "Cancelar"
+    },
+    {
+      "name": "h3-mobile-dark-unlink",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "theme": "dark",
+      "path": "/inventory/products?vista=listas&status=active&page=1&pageSize=25&id=00000000-0000-4000-8000-000000000104",
+      "overflow": false,
+      "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+      "focus": "Cancelar"
+    },
+    {
+      "name": "h3-mobile-dark-product-base",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "theme": "dark",
+      "path": "/inventory/products?id=00000000-0000-4000-8000-000000000101&vista=directorio&status=active&page=1&pageSize=25",
+      "overflow": false,
+      "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+      "focus": "Saltar al contenidoToggle SidebarInventarioProductosProductosListas de preciosMa"
+    },
+    {
+      "name": "h3-mobile-dark-quote",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "theme": "dark",
+      "path": "/inventory/products?id=00000000-0000-4000-8000-000000000101&vista=directorio&status=active&page=1&pageSize=25",
+      "overflow": false,
+      "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+      "focus": "Consultar"
+    },
+    {
+      "name": "h3-mobile-dark-terceros-after",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "theme": "dark",
+      "path": "/third-parties?vista=directorio&organizacionEstructura=all&status=active&page=1&pageSize=25",
+      "overflow": false,
+      "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+      "focus": "Nuevo"
+    }
+  ]
+}

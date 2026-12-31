@@ -1,0 +1,103 @@
+
+> contabilidad-backend@0.1.0 test:integration
+> node --experimental-vm-modules node_modules/jest/bin/jest.js --selectProjects integration --runInBand --runTestsByPath tests/integration/inventory-access.integration-spec.ts
+
+Running one project: integration
+(node:29020) ExperimentalWarning: VM Modules is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+FAIL integration tests/integration/inventory-access.integration-spec.ts (7.59 s)
+  ● Inventory effective access with real Identity and PostgreSQL › permits a reader directly, independently of branch selection
+
+    QueryFailedError: contact needs exactly one current identity and classifications
+
+      at PostgresQueryRunner.query (src/driver/postgres/PostgresQueryRunner.ts:345:19)
+      at DataSource.query (src/data-source/DataSource.ts:520:20)
+      at inventoryFixtures (tests/setup/inventory-fixtures.ts:146:7)
+      at Object.<anonymous> (tests/integration/inventory-access.integration-spec.ts:44:16)
+
+  ● Inventory effective access with real Identity and PostgreSQL › denies incomplete grants for writerWithoutRead without deriving capabilities from the role
+
+    QueryFailedError: contact needs exactly one current identity and classifications
+
+      at PostgresQueryRunner.query (src/driver/postgres/PostgresQueryRunner.ts:345:19)
+      at DataSource.query (src/data-source/DataSource.ts:520:20)
+      at inventoryFixtures (tests/setup/inventory-fixtures.ts:146:7)
+      at Object.<anonymous> (tests/integration/inventory-access.integration-spec.ts:44:16)
+
+  ● Inventory effective access with real Identity and PostgreSQL › denies incomplete grants for taxonomyReader without deriving capabilities from the role
+
+    QueryFailedError: contact needs exactly one current identity and classifications
+
+      at PostgresQueryRunner.query (src/driver/postgres/PostgresQueryRunner.ts:345:19)
+      at DataSource.query (src/data-source/DataSource.ts:520:20)
+      at inventoryFixtures (tests/setup/inventory-fixtures.ts:146:7)
+      at Object.<anonymous> (tests/integration/inventory-access.integration-spec.ts:44:16)
+
+  ● Inventory effective access with real Identity and PostgreSQL › denies incomplete grants for priceListReader without deriving capabilities from the role
+
+    QueryFailedError: contact needs exactly one current identity and classifications
+
+      at PostgresQueryRunner.query (src/driver/postgres/PostgresQueryRunner.ts:345:19)
+      at DataSource.query (src/data-source/DataSource.ts:520:20)
+      at inventoryFixtures (tests/setup/inventory-fixtures.ts:146:7)
+      at Object.<anonymous> (tests/integration/inventory-access.integration-spec.ts:44:16)
+
+  ● Inventory effective access with real Identity and PostgreSQL › denies incomplete grants for assignerWithoutCustomers without deriving capabilities from the role
+
+    QueryFailedError: contact needs exactly one current identity and classifications
+
+      at PostgresQueryRunner.query (src/driver/postgres/PostgresQueryRunner.ts:345:19)
+      at DataSource.query (src/data-source/DataSource.ts:520:20)
+      at inventoryFixtures (tests/setup/inventory-fixtures.ts:146:7)
+      at Object.<anonymous> (tests/integration/inventory-access.integration-spec.ts:44:16)
+
+  ● Inventory effective access with real Identity and PostgreSQL › denies incomplete grants for resolverWithoutCustomers without deriving capabilities from the role
+
+    QueryFailedError: contact needs exactly one current identity and classifications
+
+      at PostgresQueryRunner.query (src/driver/postgres/PostgresQueryRunner.ts:345:19)
+      at DataSource.query (src/data-source/DataSource.ts:520:20)
+      at inventoryFixtures (tests/setup/inventory-fixtures.ts:146:7)
+      at Object.<anonymous> (tests/integration/inventory-access.integration-spec.ts:44:16)
+
+  ● Inventory effective access with real Identity and PostgreSQL › denies incomplete grants for reader without deriving capabilities from the role
+
+    QueryFailedError: contact needs exactly one current identity and classifications
+
+      at PostgresQueryRunner.query (src/driver/postgres/PostgresQueryRunner.ts:345:19)
+      at DataSource.query (src/data-source/DataSource.ts:520:20)
+      at inventoryFixtures (tests/setup/inventory-fixtures.ts:146:7)
+      at Object.<anonymous> (tests/integration/inventory-access.integration-spec.ts:44:16)
+
+  ● Inventory effective access with real Identity and PostgreSQL › denies another company, including a fully privileged foreign actor
+
+    QueryFailedError: contact needs exactly one current identity and classifications
+
+      at PostgresQueryRunner.query (src/driver/postgres/PostgresQueryRunner.ts:345:19)
+      at DataSource.query (src/data-source/DataSource.ts:520:20)
+      at inventoryFixtures (tests/setup/inventory-fixtures.ts:146:7)
+      at Object.<anonymous> (tests/integration/inventory-access.integration-spec.ts:44:16)
+
+  ● Inventory effective access with real Identity and PostgreSQL › rechecks revoked grants at commit after an allowed opening
+
+    QueryFailedError: contact needs exactly one current identity and classifications
+
+      at PostgresQueryRunner.query (src/driver/postgres/PostgresQueryRunner.ts:345:19)
+      at DataSource.query (src/data-source/DataSource.ts:520:20)
+      at inventoryFixtures (tests/setup/inventory-fixtures.ts:146:7)
+      at Object.<anonymous> (tests/integration/inventory-access.integration-spec.ts:44:16)
+
+  ● Inventory effective access with real Identity and PostgreSQL › rejects a revoked session on direct invocation
+
+    QueryFailedError: contact needs exactly one current identity and classifications
+
+      at PostgresQueryRunner.query (src/driver/postgres/PostgresQueryRunner.ts:345:19)
+      at DataSource.query (src/data-source/DataSource.ts:520:20)
+      at inventoryFixtures (tests/setup/inventory-fixtures.ts:146:7)
+      at Object.<anonymous> (tests/integration/inventory-access.integration-spec.ts:44:16)
+
+Test Suites: 1 failed, 1 total
+Tests:       10 failed, 10 total
+Snapshots:   0 total
+Time:        7.681 s, estimated 8 s
+Ran all test suites within paths "tests/integration/inventory-access.integration-spec.ts".

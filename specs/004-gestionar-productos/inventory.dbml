@@ -1,0 +1,213 @@
+Project inventory_products {
+  database_type: 'PostgreSQL'
+  Note: '''
+    Inventario · Productos | 004-gestionar-productos
+    Catálogo por empresa. Sin segmentación por sede.
+    Solo las líneas Ref representan FK físicas de Inventario.
+    company_id → organizations.organizations.id
+    updated_by y actor_id → identity.users.id
+    third_party_id → third_parties.third_party.id
+    Los tres vínculos externos son lógicos. Ver data-model.md para los índices parciales y las reglas transaccionales.
+  '''
+}
+
+Table inventory.unit_of_measure [headercolor: #25635B] {
+  code varchar(16) [pk, note: 'Catálogo fijo compartido. Sin edición por empresa.']
+  name varchar(80) [not null, unique]
+}
+
+Table inventory.product_category [headercolor: #25635B] {
+  id uuid [pk]
+  company_id uuid [not null]
+  name varchar(120) [not null]
+  parent_id uuid
+  path text [not null]
+  status varchar(8) [not null, default: 'active']
+  version integer [not null, default: 1]
+  indexes {
+    (company_id, id) [unique]
+    (company_id, parent_id)
+  }
+  checks {
+    `status IN ('active', 'disabled')`
+    `version > 0`
+  }
+}
+
+Table inventory.product_label [headercolor: #25635B] {
+  id uuid [pk]
+  company_id uuid [not null]
+  name varchar(120) [not null]
+  status varchar(8) [not null, default: 'active']
+  version integer [not null, default: 1]
+  indexes {
+    (company_id, id) [unique]
+    (company_id, name) [note: 'UNIQUE por catalog_key(name)']
+  }
+  checks {
+    `status IN ('active', 'disabled')`
+    `version > 0`
+  }
+}
+
+Table inventory.product [headercolor: #164E63] {
+  id uuid [pk]
+  company_id uuid [not null, note: 'Empresa autorizada. No hay branch_id.']
+  kind varchar(8) [not null, note: 'article o service, fijo al crear']
+  unit_code varchar(16) [not null, note: 'Fija al crear']
+  name varchar(200) [not null]
+  code integer [not null]
+  reference varchar(100) [note: 'Opcional, nunca autogenerada']
+  barcode varchar(100)
+  description text
+  brand varchar(120)
+  manufacturer varchar(120)
+  location varchar(250) [note: 'Texto libre único para toda la empresa']
+  category_id uuid
+  base_price numeric(14,2) [note: 'COP con impuestos. NULL indica ausencia de precio.']
+  status varchar(8) [not null, default: 'active']
+  version integer [not null, default: 1]
+  updated_by uuid [not null]
+  updated_at timestamptz [not null]
+  indexes {
+    (company_id, id) [unique]
+    (company_id, code) [unique]
+    (company_id, barcode) [note: 'UNIQUE por catalog_key(barcode)']
+    (company_id, status)
+    (company_id, category_id)
+  }
+  checks {
+    `kind IN ('article', 'service')`
+    `status IN ('active', 'disabled')`
+    `version > 0`
+    `length(btrim(name)) > 0`
+    `code > 0`
+    `base_price IS NULL OR base_price BETWEEN 0 AND 999999999999.99`
+  }
+  Note: 'El índice único parcial sobre nombre se define en la migración. Varias referencias diferentes y una sola ficha sin referencia pueden compartir nombre.'
+}
+
+Table inventory.product_label_link [headercolor: #25635B] {
+  company_id uuid [not null]
+  product_id uuid [not null]
+  label_id uuid [not null]
+  indexes {
+    (company_id, product_id, label_id) [pk]
+    (company_id, label_id, product_id)
+  }
+}
+
+Table inventory.product_field [headercolor: #164E63] {
+  id uuid [pk]
+  company_id uuid [not null]
+  product_id uuid [not null]
+  name varchar(120) [not null]
+  value varchar(500) [not null]
+  indexes {
+    (company_id, product_id, name) [note: 'UNIQUE por catalog_key(name)']
+  }
+  checks {
+    `length(btrim(name)) > 0 AND length(btrim(value)) > 0`
+  }
+}
+
+Table inventory.product_image [headercolor: #164E63] {
+  id uuid [pk]
+  company_id uuid [not null]
+  product_id uuid [not null]
+  position smallint [not null, note: 'Orden de incorporación. Máximo cinco posiciones.']
+  is_primary boolean [not null, note: 'Índice único parcial por empresa y producto WHERE is_primary']
+  image_key text [not null, unique, note: 'Clave privada de la imagen procesada']
+  thumbnail_key text [not null, unique]
+  indexes {
+    (company_id, product_id, position) [unique]
+  }
+  checks {
+    `position BETWEEN 1 AND 5`
+  }
+}
+
+Table inventory.price_list [headercolor: #8C4E28] {
+  id uuid [pk]
+  company_id uuid [not null]
+  name varchar(120) [not null]
+  status varchar(8) [not null, default: 'active']
+  valid_from date
+  valid_to date
+  version integer [not null, default: 1]
+  updated_by uuid [not null]
+  updated_at timestamptz [not null]
+  indexes {
+    (company_id, id) [unique]
+    (company_id, name) [note: 'UNIQUE por catalog_key(name)']
+  }
+  checks {
+    `status IN ('active', 'disabled')`
+    `version > 0`
+    `valid_from IS NULL OR valid_to IS NULL OR valid_from <= valid_to`
+  }
+}
+
+Table inventory.price_list_item [headercolor: #8C4E28] {
+  company_id uuid [not null]
+  price_list_id uuid [not null]
+  product_id uuid [not null]
+  amount numeric(14,2) [not null, note: 'Precio final manual en COP por unidad. Sin fila significa ausencia de tarifa.']
+  indexes {
+    (company_id, price_list_id, product_id) [pk]
+    (company_id, product_id, price_list_id)
+  }
+  checks {
+    `amount BETWEEN 0 AND 999999999999.99`
+  }
+}
+
+Table inventory.customer_price_list [headercolor: #8C4E28] {
+  company_id uuid [not null]
+  third_party_id uuid [not null, note: 'Cliente en Terceros. Relación lógica consultada por contrato.']
+  price_list_id uuid [note: 'NULL tras desvincular. Se conserva la versión para detectar ediciones obsoletas.']
+  version integer [not null]
+  updated_by uuid [not null]
+  updated_at timestamptz [not null]
+  indexes {
+    (company_id, third_party_id) [pk]
+    (company_id, price_list_id, third_party_id)
+  }
+  checks {
+    `version > 0`
+  }
+}
+
+Table inventory.write_receipt [headercolor: #596478] {
+  company_id uuid [not null]
+  actor_id uuid [not null]
+  operation_id uuid [not null]
+  operation varchar(100) [not null]
+  request_fingerprint varchar(64) [not null]
+  resource_id uuid [not null, note: 'Identificador lógico del recurso titular de la escritura']
+  result_version integer [not null]
+  recorded_at timestamptz [not null]
+  indexes {
+    (company_id, actor_id, operation_id) [pk]
+  }
+  Note: 'Recibo para reintentos. No guarda archivos, documentos de terceros ni respuestas comerciales.'
+}
+
+Table inventory.product_code_counter {
+  company_id uuid [pk]
+  last_value integer [not null]
+  checks {
+    `last_value > 0`
+  }
+}
+
+Ref category_parent: inventory.product_category.(company_id, parent_id) > inventory.product_category.(company_id, id)
+Ref product_unit: inventory.product.unit_code > inventory.unit_of_measure.code
+Ref product_category: inventory.product.(company_id, category_id) > inventory.product_category.(company_id, id)
+Ref label_product: inventory.product_label_link.(company_id, product_id) > inventory.product.(company_id, id)
+Ref label_dictionary: inventory.product_label_link.(company_id, label_id) > inventory.product_label.(company_id, id)
+Ref field_product: inventory.product_field.(company_id, product_id) > inventory.product.(company_id, id)
+Ref image_product: inventory.product_image.(company_id, product_id) > inventory.product.(company_id, id)
+Ref item_list: inventory.price_list_item.(company_id, price_list_id) > inventory.price_list.(company_id, id)
+Ref item_product: inventory.price_list_item.(company_id, product_id) > inventory.product.(company_id, id)
+Ref customer_list: inventory.customer_price_list.(company_id, price_list_id) > inventory.price_list.(company_id, id)

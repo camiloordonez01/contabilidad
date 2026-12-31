@@ -1,0 +1,12 @@
+{
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "theme": "light",
+  "path": "/inventory/products/categories",
+  "overflow": false,
+  "dialogOverflow": false,
+  "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+  "focus": ""
+}

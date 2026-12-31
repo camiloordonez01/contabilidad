@@ -1,0 +1,28 @@
+
+> contabilidad-backend@0.1.0 test:architecture
+> node --experimental-vm-modules node_modules/jest/bin/jest.js --selectProjects architecture --runInBand --runTestsByPath tests/architecture/inventory.spec.ts
+
+Running one project: architecture
+FAIL architecture tests/architecture/inventory.spec.ts (5.49 s)
+  ● Inventory architecture › owns products below its feature module and composes an isolated context pool
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: true
+    Received: false
+
+       6 |   it('owns products below its feature module and composes an isolated context pool', () => {
+       7 |     const root = resolve('src/contexts/inventory');
+    >  8 |     expect(existsSync(resolve(root, 'modules/products/products.module.ts'))).toBe(true);
+         |                                                                              ^
+       9 |     for (const layer of ['domain', 'application', 'infrastructure/adapters']) {
+      10 |       expect(existsSync(resolve(root, layer))).toBe(false);
+      11 |     }
+
+      at Object.<anonymous> (tests/architecture/inventory.spec.ts:8:78)
+
+Test Suites: 1 failed, 1 total
+Tests:       1 failed, 8 passed, 9 total
+Snapshots:   0 total
+Time:        5.569 s
+Ran all test suites within paths "tests/architecture/inventory.spec.ts".

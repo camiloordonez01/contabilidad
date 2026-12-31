@@ -1,0 +1,41 @@
+
+Running 12 tests using 1 worker
+
+
+(node:30596) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[1/12] [chromium] › e2e\inventory-foundations-baseline.spec.ts:33:5 › T003 Terceros and stories desktop light
+  1) [chromium] › e2e\inventory-foundations-baseline.spec.ts:33:5 › T003 Terceros and stories desktop light 
+
+    Test timeout of 30000ms exceeded.
+
+    Error: locator.focus: Test timeout of 30000ms exceeded.
+    Call log:
+      - waiting for getByRole('button', { name: 'Nuevo tercero', exact: true })
+
+
+      48 |       ).toBeVisible()
+      49 |       const create = page.getByRole('button', { name: 'Nuevo tercero', exact: true })
+    > 50 |       await create.focus()
+         |                    ^
+      51 |       await capture(page, `terceros-${size.name}-${theme}-directory-focus`)
+      52 |       const pager = page.getByRole('navigation', { name: /Paginación/ }).last()
+      53 |       const next = pager.getByRole('button', { name: 'Siguiente', exact: true })
+        at C:\Users\camilo\Documents\Proyectos\personales\contabilidad\frontend\e2e\inventory-foundations-baseline.spec.ts:50:20
+
+    Error Context: test-results\inventory-foundations-base-3bdb4-s-and-stories-desktop-light-chromium\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\inventory-foundations-base-3bdb4-s-and-stories-desktop-light-chromium\trace.zip
+    Usage:
+
+        pnpm exec playwright show-trace test-results\inventory-foundations-base-3bdb4-s-and-stories-desktop-light-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+(node:22036) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+
+(Use `node --trace-warnings ...` to show where the warning was created)
+[2/12] [chromium] › e2e\inventory-foundations-baseline.spec.ts:81:5 › T003 Kivo desktop light
+[3/12] [chromium] › e2e\inventory-foundations-baseline.spec.ts:33:5 › T003 Terceros and stories desktop dark

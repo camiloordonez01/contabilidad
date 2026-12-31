@@ -1,0 +1,11 @@
+{
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "theme": "light",
+  "path": "/third-parties?vista=directorio&organizacionEstructura=all&status=active&page=1&pageSize=25",
+  "overflow": false,
+  "font": "\"Instrument Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+  "focus": "Nuevo"
+}

@@ -4,6 +4,8 @@ Fecha: 2026-12-26. Sustituye el contrato de varios documentos y las referencias 
 
 ## Composición y autoridad visual
 
+La ubicación muestra Terceros › Directorio, Terceros › Categorías, Terceros › Etiquetas o Terceros › Importar terceros. La normalización de filtros se limita a `/third-parties`. Al salir desde el menú se conserva el destino, y Atrás recupera la vista anterior. El bloqueo por borrador sigue activo mientras haya cambios sin guardar. El recorrido de escritorio y móvil se verifica en [third-parties-v2.spec.ts](../../frontend/e2e/third-parties-v2.spec.ts).
+
 La autoridad es [Kivo](../../frontend/docs/design-system/kivo.md), con Instrument Sans y los tokens locales. Se reutilizan PageHeader, ListFilters, ListResults, CollectionPanel, DataTable, Pager, OptionSelect, Sheet, Dialog y Badge. No se incorpora otra biblioteca ni código premium. La composición es propia sobre las piezas existentes del kit.
 
 CollectionPanel conserva el marco `bg-muted/50` y la superficie interior `bg-card`, con borde y radio, de Members de Kivo. Directorio, categorías, etiquetas, historial y revisión usan ese mismo propietario. Los filtros del directorio, categorías y etiquetas viven en su cabecera. Las tablas mantienen desplazamiento local, sin overflow global; el directorio reduce columnas en móvil y presenta documento, estado, clasificaciones y asociaciones en la celda del tercero. Se verifican dos consumidores y la story `collection-panel.stories.tsx`.

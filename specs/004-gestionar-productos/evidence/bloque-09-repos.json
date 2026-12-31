@@ -1,0 +1,99 @@
+[
+  {
+    "repository": ".",
+    "head": "73568909a08b24e8b18f66897e2726df29816b08",
+    "branch": "feature/branches",
+    "changes": [
+      " M backend",
+      " M frontend",
+      " m infrastructure",
+      "?? specs/004-gestionar-productos/"
+    ]
+  },
+  {
+    "repository": "backend",
+    "head": "c695e453370b5e2df20aec630d2cb7503a03c4e9",
+    "branch": "staging",
+    "changes": [
+      " M scripts/architecture.ts",
+      " M scripts/migrations.ts",
+      " M src/app.module.ts",
+      " M src/contexts/identity/contracts/permissions.ts",
+      " M src/contexts/identity/infrastructure/persistence/identity.database.ts",
+      " M src/contexts/third-parties/modules/third-parties/infrastructure/adapters/out/typeorm/third-party-query.adapter.ts",
+      " M src/platform/messages/messages.ts",
+      " M src/platform/storage/contracts/errors/file-invalid.error.ts",
+      " M src/platform/storage/file-storage.factory.ts",
+      " M src/platform/storage/processing/file-processor.ts",
+      " M src/platform/storage/processing/sharp-image.processor.spec.ts",
+      " M src/platform/storage/processing/sharp-image.processor.ts",
+      " M tests/e2e/company-profile-real-fixture.ts",
+      " M tests/setup/file-storage.ts",
+      " M tests/setup/identity-browser-harness.ts",
+      "?? src/contexts/identity/infrastructure/persistence/migrations/1810000000000-AddInventoryPermissions.ts",
+      "?? src/contexts/inventory/",
+      "?? src/contexts/third-parties/contracts/customer-directory.port.ts",
+      "?? src/contexts/third-parties/modules/third-parties/application/errors/customer-directory.error.ts",
+      "?? src/contexts/third-parties/modules/third-parties/application/use-cases/read-customers.use-case.ts",
+      "?? src/contexts/third-parties/modules/third-parties/infrastructure/adapters/out/identity/customer-directory-access.adapter.ts",
+      "?? src/contexts/third-parties/third-party-customers.module.ts",
+      "?? tests/architecture/inventory.spec.ts",
+      "?? tests/e2e/price-lists.e2e-spec.ts",
+      "?? tests/e2e/product-images.e2e-spec.ts",
+      "?? tests/e2e/product-taxonomy.e2e-spec.ts",
+      "?? tests/e2e/products.e2e-spec.ts",
+      "?? tests/integration/customer-directory.integration-spec.ts",
+      "?? tests/integration/inventory-access.integration-spec.ts",
+      "?? tests/integration/inventory-migrations.integration-spec.ts",
+      "?? tests/integration/inventory-write.integration-spec.ts",
+      "?? tests/integration/price-list-schema.integration-spec.ts",
+      "?? tests/integration/price-lists.integration-spec.ts",
+      "?? tests/integration/product-images.integration-spec.ts",
+      "?? tests/integration/product-search.integration-spec.ts",
+      "?? tests/integration/product-taxonomy.integration-spec.ts",
+      "?? tests/integration/products.integration-spec.ts",
+      "?? tests/setup/inventory-database.ts",
+      "?? tests/setup/inventory-fixtures.ts",
+      "?? tests/setup/pricing-fixture.ts"
+    ]
+  },
+  {
+    "repository": "frontend",
+    "head": "761b91521f345341e509c84fbd723cc4d4081a45",
+    "branch": "staging",
+    "changes": [
+      " M playwright.real.config.ts",
+      " M src/app/router.tsx",
+      " M src/modules/identity/session/model/contracts.ts",
+      " M src/modules/organizations/branches/components/company-scope-notice.tsx",
+      " M src/pages/area-navigation.tsx",
+      " M src/pages/area-shell.tsx",
+      " M src/shared/components/money-display.stories.tsx",
+      " M src/shared/components/money-display.tsx",
+      " M src/shared/money/format-money.test.ts",
+      " M src/shared/money/format-money.ts",
+      "?? e2e/fixtures/pricing-api.ts",
+      "?? e2e/inventory-foundations-baseline.spec.ts",
+      "?? e2e/product-gallery-real.spec.ts",
+      "?? e2e/product-pricing-real.spec.ts",
+      "?? e2e/product-pricing-ui.spec.ts",
+      "?? e2e/product-pricing.spec.ts",
+      "?? e2e/product-taxonomy-real.spec.ts",
+      "?? e2e/products-real.spec.ts",
+      "?? src/modules/identity/session/model/inventory-permissions.test.ts",
+      "?? src/modules/inventory/",
+      "?? src/pages/inventory/",
+      "?? v1-products-directory.png",
+      "?? v1-products-return.png",
+      "?? v1-products-status.png"
+    ]
+  },
+  {
+    "repository": "infrastructure",
+    "head": "ff071e9117351730aa071e20067db6124927e60b",
+    "branch": "staging",
+    "changes": [
+      " M README.md"
+    ]
+  }
+]

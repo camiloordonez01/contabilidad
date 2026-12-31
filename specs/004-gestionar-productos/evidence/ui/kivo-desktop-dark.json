@@ -1,0 +1,11 @@
+{
+  "url": "https://nextjs-project-management-dashboard-kivo.shadcnadmin.com/",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "theme": "dark",
+  "horizontalOverflow": false,
+  "focus": "Toggle theme",
+  "font": "\"Instrument Sans\", \"Instrument Sans Fallback\", ui-sans-serif, system-ui, sans-serif"
+}

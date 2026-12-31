@@ -1,0 +1,413 @@
+{
+  "recordedAt": "2026-12-30T16:26:50.460Z",
+  "host": "DESKTOP-IOS1NSI",
+  "os": "10.0.26300",
+  "cpu": "AMD Ryzen 5 3600 6-Core Processor              ",
+  "browser": "158.0.8127.18",
+  "catalog": 10000,
+  "network": "local, no artificial throttling",
+  "cache": "HTTP disabled with CDP; fresh directory navigation per query; PostgreSQL/server caches retained",
+  "timing": "Enter keydown or Apply filters click to first animation frame with one correct selectable row; excludes subsequent detail check",
+  "results": [
+    {
+      "device": "desktop",
+      "viewport": "1440x900",
+      "expected": "Catalogo SC002 00001",
+      "category": "identifier",
+      "query": "SC002-00001",
+      "brand": "",
+      "success": false,
+      "error": "\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('a[data-product-id]')\nExpected: \u001b[32m20\u001b[39m\nReceived: \u001b[31m25\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" locator('a[data-product-id]') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('a[data-product-id]')\u001b[22m\n\u001b[2m    5 × locator resolved to 0 elements\u001b[22m\n\u001b[2m      - unexpected value \"0\"\u001b[22m\n\u001b[2m    8 × locator resolved to 25 elements\u001b[22m\n\u001b[2m      - unexpected value \"25\"\u001b[22m\n"
+    },
+    {
+      "device": "desktop",
+      "viewport": "1440x900",
+      "expected": "Catalogo SC002 00002",
+      "category": "identifier",
+      "query": "SC002-00002",
+      "brand": "",
+      "success": false,
+      "error": "\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('a[data-product-id]')\nExpected: \u001b[32m20\u001b[39m\nReceived: \u001b[31m25\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" locator('a[data-product-id]') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('a[data-product-id]')\u001b[22m\n\u001b[2m    5 × locator resolved to 0 elements\u001b[22m\n\u001b[2m      - unexpected value \"0\"\u001b[22m\n\u001b[2m    8 × locator resolved to 25 elements\u001b[22m\n\u001b[2m      - unexpected value \"25\"\u001b[22m\n"
+    },
+    {
+      "device": "desktop",
+      "viewport": "1440x900",
+      "expected": "Catalogo SC002 00003",
+      "category": "identifier",
+      "query": "SC002-00003",
+      "brand": "",
+      "success": false,
+      "error": "\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('a[data-product-id]')\nExpected: \u001b[32m20\u001b[39m\nReceived: \u001b[31m25\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" locator('a[data-product-id]') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('a[data-product-id]')\u001b[22m\n\u001b[2m    5 × locator resolved to 0 elements\u001b[22m\n\u001b[2m      - unexpected value \"0\"\u001b[22m\n\u001b[2m    9 × locator resolved to 25 elements\u001b[22m\n\u001b[2m      - unexpected value \"25\"\u001b[22m\n"
+    },
+    {
+      "device": "desktop",
+      "viewport": "1440x900",
+      "expected": "Catalogo SC002 00004",
+      "category": "identifier",
+      "query": "SC002-00004",
+      "brand": "",
+      "success": false,
+      "error": "\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('a[data-product-id]')\nExpected: \u001b[32m20\u001b[39m\nReceived: \u001b[31m25\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" locator('a[data-product-id]') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('a[data-product-id]')\u001b[22m\n\u001b[2m    5 × locator resolved to 0 elements\u001b[22m\n\u001b[2m      - unexpected value \"0\"\u001b[22m\n\u001b[2m    8 × locator resolved to 25 elements\u001b[22m\n\u001b[2m      - unexpected value \"25\"\u001b[22m\n"
+    },
+    {
+      "device": "desktop",
+      "viewport": "1440x900",
+      "expected": "Catalogo SC002 00005",
+      "category": "identifier",
+      "query": "SC002-00005",
+      "brand": "",
+      "success": false,
+      "error": "\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('a[data-product-id]')\nExpected: \u001b[32m20\u001b[39m\nReceived: \u001b[31m25\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" locator('a[data-product-id]') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('a[data-product-id]')\u001b[22m\n\u001b[2m    6 × locator resolved to 0 elements\u001b[22m\n\u001b[2m      - unexpected value \"0\"\u001b[22m\n\u001b[2m    7 × locator resolved to 25 elements\u001b[22m\n\u001b[2m      - unexpected value \"25\"\u001b[22m\n"
+    },
+    {
+      "device": "desktop",
+      "viewport": "1440x900",
+      "expected": "Catalogo SC002 00006",
+      "category": "name",
+      "query": "Catalogo SC002 00006",
+      "brand": "",
+      "success": false,
+      "error": "\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('a[data-product-id]')\nExpected: \u001b[32m20\u001b[39m\nReceived: \u001b[31m25\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" locator('a[data-product-id]') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('a[data-product-id]')\u001b[22m\n\u001b[2m    5 × locator resolved to 0 elements\u001b[22m\n\u001b[2m      - unexpected value \"0\"\u001b[22m\n\u001b[2m    8 × locator resolved to 25 elements\u001b[22m\n\u001b[2m      - unexpected value \"25\"\u001b[22m\n"
+    },
+    {
+      "device": "desktop",
+      "viewport": "1440x900",
+      "expected": "Catalogo SC002 00007",
+      "category": "name",
+      "query": "Catalogo SC002 00007",
+      "brand": "",
+      "success": false,
+      "error": "\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('a[data-product-id]')\nExpected: \u001b[32m20\u001b[39m\nReceived: \u001b[31m25\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" locator('a[data-product-id]') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('a[data-product-id]')\u001b[22m\n\u001b[2m    5 × locator resolved to 0 elements\u001b[22m\n\u001b[2m      - unexpected value \"0\"\u001b[22m\n\u001b[2m    8 × locator resolved to 25 elements\u001b[22m\n\u001b[2m      - unexpected value \"25\"\u001b[22m\n"
+    },
+    {
+      "device": "desktop",
+      "viewport": "1440x900",
+      "expected": "Catalogo SC002 00008",
+      "category": "name",
+      "query": "Catalogo SC002 00008",
+      "brand": "",
+      "success": false,
+      "error": "\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('a[data-product-id]')\nExpected: \u001b[32m20\u001b[39m\nReceived: \u001b[31m25\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" locator('a[data-product-id]') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('a[data-product-id]')\u001b[22m\n\u001b[2m    5 × locator resolved to 0 elements\u001b[22m\n\u001b[2m      - unexpected value \"0\"\u001b[22m\n\u001b[2m    9 × locator resolved to 25 elements\u001b[22m\n\u001b[2m      - unexpected value \"25\"\u001b[22m\n"
+    },
+    {
+      "device": "desktop",
+      "viewport": "1440x900",
+      "expected": "Catalogo SC002 00009",
+      "category": "name",
+      "query": "Catalogo SC002 00009",
+      "brand": "",
+      "success": false,
+      "error": "\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('a[data-product-id]')\nExpected: \u001b[32m20\u001b[39m\nReceived: \u001b[31m25\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" locator('a[data-product-id]') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('a[data-product-id]')\u001b[22m\n\u001b[2m    5 × locator resolved to 0 elements\u001b[22m\n\u001b[2m      - unexpected value \"0\"\u001b[22m\n\u001b[2m    8 × locator resolved to 25 elements\u001b[22m\n\u001b[2m      - unexpected value \"25\"\u001b[22m\n"
+    },
+    {
+      "device": "desktop",
+      "viewport": "1440x900",
+      "expected": "Catalogo SC002 00010",
+      "category": "name",
+      "query": "Catalogo SC002 00010",
+      "brand": "",
+      "success": false,
+      "error": "\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('a[data-product-id]')\nExpected: \u001b[32m20\u001b[39m\nReceived: \u001b[31m25\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" locator('a[data-product-id]') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('a[data-product-id]')\u001b[22m\n\u001b[2m    5 × locator resolved to 0 elements\u001b[22m\n\u001b[2m      - unexpected value \"0\"\u001b[22m\n\u001b[2m    9 × locator resolved to 25 elements\u001b[22m\n\u001b[2m      - unexpected value \"25\"\u001b[22m\n"
+    },
+    {
+      "device": "desktop",
+      "viewport": "1440x900",
+      "expected": "Catalogo SC002 00011",
+      "category": "custom-field",
+      "query": "medida-00011",
+      "brand": "",
+      "success": false,
+      "error": "\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('a[data-product-id]')\nExpected: \u001b[32m20\u001b[39m\nReceived: \u001b[31m25\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" locator('a[data-product-id]') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('a[data-product-id]')\u001b[22m\n\u001b[2m    5 × locator resolved to 0 elements\u001b[22m\n\u001b[2m      - unexpected value \"0\"\u001b[22m\n\u001b[2m    8 × locator resolved to 25 elements\u001b[22m\n\u001b[2m      - unexpected value \"25\"\u001b[22m\n"
+    },
+    {
+      "device": "desktop",
+      "viewport": "1440x900",
+      "expected": "Catalogo SC002 00012",
+      "category": "custom-field",
+      "query": "medida-00012",
+      "brand": "",
+      "success": false,
+      "error": "\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('a[data-product-id]')\nExpected: \u001b[32m20\u001b[39m\nReceived: \u001b[31m25\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" locator('a[data-product-id]') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('a[data-product-id]')\u001b[22m\n\u001b[2m    5 × locator resolved to 0 elements\u001b[22m\n\u001b[2m      - unexpected value \"0\"\u001b[22m\n\u001b[2m    9 × locator resolved to 25 elements\u001b[22m\n\u001b[2m      - unexpected value \"25\"\u001b[22m\n"
+    },
+    {
+      "device": "desktop",
+      "viewport": "1440x900",
+      "expected": "Catalogo SC002 00013",
+      "category": "custom-field",
+      "query": "medida-00013",
+      "brand": "",
+      "success": false,
+      "error": "\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('a[data-product-id]')\nExpected: \u001b[32m20\u001b[39m\nReceived: \u001b[31m25\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" locator('a[data-product-id]') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('a[data-product-id]')\u001b[22m\n\u001b[2m    4 × locator resolved to 0 elements\u001b[22m\n\u001b[2m      - unexpected value \"0\"\u001b[22m\n\u001b[2m    9 × locator resolved to 25 elements\u001b[22m\n\u001b[2m      - unexpected value \"25\"\u001b[22m\n"
+    },
+    {
+      "device": "desktop",
+      "viewport": "1440x900",
+      "expected": "Catalogo SC002 00014",
+      "category": "custom-field",
+      "query": "medida-00014",
+      "brand": "",
+      "success": false,
+      "error": "\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('a[data-product-id]')\nExpected: \u001b[32m20\u001b[39m\nReceived: \u001b[31m25\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" locator('a[data-product-id]') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('a[data-product-id]')\u001b[22m\n\u001b[2m    4 × locator resolved to 0 elements\u001b[22m\n\u001b[2m      - unexpected value \"0\"\u001b[22m\n\u001b[2m    9 × locator resolved to 25 elements\u001b[22m\n\u001b[2m      - unexpected value \"25\"\u001b[22m\n"
+    },
+    {
+      "device": "desktop",
+      "viewport": "1440x900",
+      "expected": "Catalogo SC002 00015",
+      "category": "custom-field",
+      "query": "medida-00015",
+      "brand": "",
+      "success": false,
+      "error": "\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('a[data-product-id]')\nExpected: \u001b[32m20\u001b[39m\nReceived: \u001b[31m25\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" locator('a[data-product-id]') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('a[data-product-id]')\u001b[22m\n\u001b[2m    4 × locator resolved to 0 elements\u001b[22m\n\u001b[2m      - unexpected value \"0\"\u001b[22m\n\u001b[2m    9 × locator resolved to 25 elements\u001b[22m\n\u001b[2m      - unexpected value \"25\"\u001b[22m\n"
+    },
+    {
+      "device": "desktop",
+      "viewport": "1440x900",
+      "expected": "Catalogo SC002 00016",
+      "category": "filters",
+      "query": "",
+      "brand": "Marca SC002 00016",
+      "success": false,
+      "error": "\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('a[data-product-id]')\nExpected: \u001b[32m20\u001b[39m\nReceived: \u001b[31m25\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" locator('a[data-product-id]') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('a[data-product-id]')\u001b[22m\n\u001b[2m    5 × locator resolved to 0 elements\u001b[22m\n\u001b[2m      - unexpected value \"0\"\u001b[22m\n\u001b[2m    9 × locator resolved to 25 elements\u001b[22m\n\u001b[2m      - unexpected value \"25\"\u001b[22m\n"
+    },
+    {
+      "device": "desktop",
+      "viewport": "1440x900",
+      "expected": "Catalogo SC002 00017",
+      "category": "filters",
+      "query": "",
+      "brand": "Marca SC002 00017",
+      "success": false,
+      "error": "\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('a[data-product-id]')\nExpected: \u001b[32m20\u001b[39m\nReceived: \u001b[31m25\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" locator('a[data-product-id]') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('a[data-product-id]')\u001b[22m\n\u001b[2m    5 × locator resolved to 0 elements\u001b[22m\n\u001b[2m      - unexpected value \"0\"\u001b[22m\n\u001b[2m    8 × locator resolved to 25 elements\u001b[22m\n\u001b[2m      - unexpected value \"25\"\u001b[22m\n"
+    },
+    {
+      "device": "desktop",
+      "viewport": "1440x900",
+      "expected": "Catalogo SC002 00018",
+      "category": "filters",
+      "query": "",
+      "brand": "Marca SC002 00018",
+      "success": false,
+      "error": "\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('a[data-product-id]')\nExpected: \u001b[32m20\u001b[39m\nReceived: \u001b[31m25\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" locator('a[data-product-id]') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('a[data-product-id]')\u001b[22m\n\u001b[2m    5 × locator resolved to 0 elements\u001b[22m\n\u001b[2m      - unexpected value \"0\"\u001b[22m\n\u001b[2m    9 × locator resolved to 25 elements\u001b[22m\n\u001b[2m      - unexpected value \"25\"\u001b[22m\n"
+    },
+    {
+      "device": "desktop",
+      "viewport": "1440x900",
+      "expected": "Catalogo SC002 00019",
+      "category": "filters",
+      "query": "",
+      "brand": "Marca SC002 00019",
+      "success": false,
+      "error": "\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('a[data-product-id]')\nExpected: \u001b[32m20\u001b[39m\nReceived: \u001b[31m25\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" locator('a[data-product-id]') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('a[data-product-id]')\u001b[22m\n\u001b[2m    4 × locator resolved to 0 elements\u001b[22m\n\u001b[2m      - unexpected value \"0\"\u001b[22m\n\u001b[2m    9 × locator resolved to 25 elements\u001b[22m\n\u001b[2m      - unexpected value \"25\"\u001b[22m\n"
+    },
+    {
+      "device": "desktop",
+      "viewport": "1440x900",
+      "expected": "Catalogo SC002 00020",
+      "category": "filters",
+      "query": "",
+      "brand": "Marca SC002 00020",
+      "success": false,
+      "error": "\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('a[data-product-id]')\nExpected: \u001b[32m20\u001b[39m\nReceived: \u001b[31m25\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" locator('a[data-product-id]') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('a[data-product-id]')\u001b[22m\n\u001b[2m    4 × locator resolved to 0 elements\u001b[22m\n\u001b[2m      - unexpected value \"0\"\u001b[22m\n\u001b[2m    9 × locator resolved to 25 elements\u001b[22m\n\u001b[2m      - unexpected value \"25\"\u001b[22m\n"
+    },
+    {
+      "device": "mobile",
+      "viewport": "390x844",
+      "expected": "Catalogo SC002 00001",
+      "category": "identifier",
+      "query": "SC002-00001",
+      "brand": "",
+      "success": false,
+      "error": "\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('a[data-product-id]')\nExpected: \u001b[32m20\u001b[39m\nReceived: \u001b[31m25\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" locator('a[data-product-id]') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('a[data-product-id]')\u001b[22m\n\u001b[2m    5 × locator resolved to 0 elements\u001b[22m\n\u001b[2m      - unexpected value \"0\"\u001b[22m\n\u001b[2m    9 × locator resolved to 25 elements\u001b[22m\n\u001b[2m      - unexpected value \"25\"\u001b[22m\n"
+    },
+    {
+      "device": "mobile",
+      "viewport": "390x844",
+      "expected": "Catalogo SC002 00002",
+      "category": "identifier",
+      "query": "SC002-00002",
+      "brand": "",
+      "success": false,
+      "error": "\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('a[data-product-id]')\nExpected: \u001b[32m20\u001b[39m\nReceived: \u001b[31m25\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" locator('a[data-product-id]') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('a[data-product-id]')\u001b[22m\n\u001b[2m    4 × locator resolved to 0 elements\u001b[22m\n\u001b[2m      - unexpected value \"0\"\u001b[22m\n\u001b[2m    9 × locator resolved to 25 elements\u001b[22m\n\u001b[2m      - unexpected value \"25\"\u001b[22m\n"
+    },
+    {
+      "device": "mobile",
+      "viewport": "390x844",
+      "expected": "Catalogo SC002 00003",
+      "category": "identifier",
+      "query": "SC002-00003",
+      "brand": "",
+      "success": false,
+      "error": "\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('a[data-product-id]')\nExpected: \u001b[32m20\u001b[39m\nReceived: \u001b[31m25\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" locator('a[data-product-id]') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('a[data-product-id]')\u001b[22m\n\u001b[2m    5 × locator resolved to 0 elements\u001b[22m\n\u001b[2m      - unexpected value \"0\"\u001b[22m\n\u001b[2m    9 × locator resolved to 25 elements\u001b[22m\n\u001b[2m      - unexpected value \"25\"\u001b[22m\n"
+    },
+    {
+      "device": "mobile",
+      "viewport": "390x844",
+      "expected": "Catalogo SC002 00004",
+      "category": "identifier",
+      "query": "SC002-00004",
+      "brand": "",
+      "success": false,
+      "error": "\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('a[data-product-id]')\nExpected: \u001b[32m20\u001b[39m\nReceived: \u001b[31m25\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" locator('a[data-product-id]') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('a[data-product-id]')\u001b[22m\n\u001b[2m    5 × locator resolved to 0 elements\u001b[22m\n\u001b[2m      - unexpected value \"0\"\u001b[22m\n\u001b[2m    9 × locator resolved to 25 elements\u001b[22m\n\u001b[2m      - unexpected value \"25\"\u001b[22m\n"
+    },
+    {
+      "device": "mobile",
+      "viewport": "390x844",
+      "expected": "Catalogo SC002 00005",
+      "category": "identifier",
+      "query": "SC002-00005",
+      "brand": "",
+      "success": false,
+      "error": "\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('a[data-product-id]')\nExpected: \u001b[32m20\u001b[39m\nReceived: \u001b[31m25\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" locator('a[data-product-id]') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('a[data-product-id]')\u001b[22m\n\u001b[2m    5 × locator resolved to 0 elements\u001b[22m\n\u001b[2m      - unexpected value \"0\"\u001b[22m\n\u001b[2m    9 × locator resolved to 25 elements\u001b[22m\n\u001b[2m      - unexpected value \"25\"\u001b[22m\n"
+    },
+    {
+      "device": "mobile",
+      "viewport": "390x844",
+      "expected": "Catalogo SC002 00006",
+      "category": "name",
+      "query": "Catalogo SC002 00006",
+      "brand": "",
+      "success": false,
+      "error": "\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('a[data-product-id]')\nExpected: \u001b[32m20\u001b[39m\nReceived: \u001b[31m25\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" locator('a[data-product-id]') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('a[data-product-id]')\u001b[22m\n\u001b[2m    5 × locator resolved to 0 elements\u001b[22m\n\u001b[2m      - unexpected value \"0\"\u001b[22m\n\u001b[2m    9 × locator resolved to 25 elements\u001b[22m\n\u001b[2m      - unexpected value \"25\"\u001b[22m\n"
+    },
+    {
+      "device": "mobile",
+      "viewport": "390x844",
+      "expected": "Catalogo SC002 00007",
+      "category": "name",
+      "query": "Catalogo SC002 00007",
+      "brand": "",
+      "success": false,
+      "error": "\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('a[data-product-id]')\nExpected: \u001b[32m20\u001b[39m\nReceived: \u001b[31m25\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" locator('a[data-product-id]') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('a[data-product-id]')\u001b[22m\n\u001b[2m    5 × locator resolved to 0 elements\u001b[22m\n\u001b[2m      - unexpected value \"0\"\u001b[22m\n\u001b[2m    8 × locator resolved to 25 elements\u001b[22m\n\u001b[2m      - unexpected value \"25\"\u001b[22m\n"
+    },
+    {
+      "device": "mobile",
+      "viewport": "390x844",
+      "expected": "Catalogo SC002 00008",
+      "category": "name",
+      "query": "Catalogo SC002 00008",
+      "brand": "",
+      "success": false,
+      "error": "\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('a[data-product-id]')\nExpected: \u001b[32m20\u001b[39m\nReceived: \u001b[31m25\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" locator('a[data-product-id]') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('a[data-product-id]')\u001b[22m\n\u001b[2m    5 × locator resolved to 0 elements\u001b[22m\n\u001b[2m      - unexpected value \"0\"\u001b[22m\n\u001b[2m    9 × locator resolved to 25 elements\u001b[22m\n\u001b[2m      - unexpected value \"25\"\u001b[22m\n"
+    },
+    {
+      "device": "mobile",
+      "viewport": "390x844",
+      "expected": "Catalogo SC002 00009",
+      "category": "name",
+      "query": "Catalogo SC002 00009",
+      "brand": "",
+      "success": false,
+      "error": "\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('a[data-product-id]')\nExpected: \u001b[32m20\u001b[39m\nReceived: \u001b[31m25\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" locator('a[data-product-id]') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('a[data-product-id]')\u001b[22m\n\u001b[2m    5 × locator resolved to 0 elements\u001b[22m\n\u001b[2m      - unexpected value \"0\"\u001b[22m\n\u001b[2m    9 × locator resolved to 25 elements\u001b[22m\n\u001b[2m      - unexpected value \"25\"\u001b[22m\n"
+    },
+    {
+      "device": "mobile",
+      "viewport": "390x844",
+      "expected": "Catalogo SC002 00010",
+      "category": "name",
+      "query": "Catalogo SC002 00010",
+      "brand": "",
+      "success": false,
+      "error": "\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('a[data-product-id]')\nExpected: \u001b[32m20\u001b[39m\nReceived: \u001b[31m25\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" locator('a[data-product-id]') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('a[data-product-id]')\u001b[22m\n\u001b[2m    5 × locator resolved to 0 elements\u001b[22m\n\u001b[2m      - unexpected value \"0\"\u001b[22m\n\u001b[2m    9 × locator resolved to 25 elements\u001b[22m\n\u001b[2m      - unexpected value \"25\"\u001b[22m\n"
+    },
+    {
+      "device": "mobile",
+      "viewport": "390x844",
+      "expected": "Catalogo SC002 00011",
+      "category": "custom-field",
+      "query": "medida-00011",
+      "brand": "",
+      "success": false,
+      "error": "\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('a[data-product-id]')\nExpected: \u001b[32m20\u001b[39m\nReceived: \u001b[31m25\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" locator('a[data-product-id]') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('a[data-product-id]')\u001b[22m\n\u001b[2m    5 × locator resolved to 0 elements\u001b[22m\n\u001b[2m      - unexpected value \"0\"\u001b[22m\n\u001b[2m    8 × locator resolved to 25 elements\u001b[22m\n\u001b[2m      - unexpected value \"25\"\u001b[22m\n"
+    },
+    {
+      "device": "mobile",
+      "viewport": "390x844",
+      "expected": "Catalogo SC002 00012",
+      "category": "custom-field",
+      "query": "medida-00012",
+      "brand": "",
+      "success": false,
+      "error": "\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('a[data-product-id]')\nExpected: \u001b[32m20\u001b[39m\nReceived: \u001b[31m25\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" locator('a[data-product-id]') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('a[data-product-id]')\u001b[22m\n\u001b[2m    5 × locator resolved to 0 elements\u001b[22m\n\u001b[2m      - unexpected value \"0\"\u001b[22m\n\u001b[2m    8 × locator resolved to 25 elements\u001b[22m\n\u001b[2m      - unexpected value \"25\"\u001b[22m\n"
+    },
+    {
+      "device": "mobile",
+      "viewport": "390x844",
+      "expected": "Catalogo SC002 00013",
+      "category": "custom-field",
+      "query": "medida-00013",
+      "brand": "",
+      "success": false,
+      "error": "\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('a[data-product-id]')\nExpected: \u001b[32m20\u001b[39m\nReceived: \u001b[31m25\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" locator('a[data-product-id]') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('a[data-product-id]')\u001b[22m\n\u001b[2m    5 × locator resolved to 0 elements\u001b[22m\n\u001b[2m      - unexpected value \"0\"\u001b[22m\n\u001b[2m    8 × locator resolved to 25 elements\u001b[22m\n\u001b[2m      - unexpected value \"25\"\u001b[22m\n"
+    },
+    {
+      "device": "mobile",
+      "viewport": "390x844",
+      "expected": "Catalogo SC002 00014",
+      "category": "custom-field",
+      "query": "medida-00014",
+      "brand": "",
+      "success": false,
+      "error": "\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('a[data-product-id]')\nExpected: \u001b[32m20\u001b[39m\nReceived: \u001b[31m25\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" locator('a[data-product-id]') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('a[data-product-id]')\u001b[22m\n\u001b[2m    5 × locator resolved to 0 elements\u001b[22m\n\u001b[2m      - unexpected value \"0\"\u001b[22m\n\u001b[2m    8 × locator resolved to 25 elements\u001b[22m\n\u001b[2m      - unexpected value \"25\"\u001b[22m\n"
+    },
+    {
+      "device": "mobile",
+      "viewport": "390x844",
+      "expected": "Catalogo SC002 00015",
+      "category": "custom-field",
+      "query": "medida-00015",
+      "brand": "",
+      "success": false,
+      "error": "\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('a[data-product-id]')\nExpected: \u001b[32m20\u001b[39m\nReceived: \u001b[31m25\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" locator('a[data-product-id]') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('a[data-product-id]')\u001b[22m\n\u001b[2m    4 × locator resolved to 0 elements\u001b[22m\n\u001b[2m      - unexpected value \"0\"\u001b[22m\n\u001b[2m    9 × locator resolved to 25 elements\u001b[22m\n\u001b[2m      - unexpected value \"25\"\u001b[22m\n"
+    },
+    {
+      "device": "mobile",
+      "viewport": "390x844",
+      "expected": "Catalogo SC002 00016",
+      "category": "filters",
+      "query": "",
+      "brand": "Marca SC002 00016",
+      "success": false,
+      "error": "\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('a[data-product-id]')\nExpected: \u001b[32m20\u001b[39m\nReceived: \u001b[31m25\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" locator('a[data-product-id]') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('a[data-product-id]')\u001b[22m\n\u001b[2m    3 × locator resolved to 0 elements\u001b[22m\n\u001b[2m      - unexpected value \"0\"\u001b[22m\n\u001b[2m    10 × locator resolved to 25 elements\u001b[22m\n\u001b[2m       - unexpected value \"25\"\u001b[22m\n"
+    },
+    {
+      "device": "mobile",
+      "viewport": "390x844",
+      "expected": "Catalogo SC002 00017",
+      "category": "filters",
+      "query": "",
+      "brand": "Marca SC002 00017",
+      "success": false,
+      "error": "\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('a[data-product-id]')\nExpected: \u001b[32m20\u001b[39m\nReceived: \u001b[31m25\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" locator('a[data-product-id]') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('a[data-product-id]')\u001b[22m\n\u001b[2m    4 × locator resolved to 0 elements\u001b[22m\n\u001b[2m      - unexpected value \"0\"\u001b[22m\n\u001b[2m    9 × locator resolved to 25 elements\u001b[22m\n\u001b[2m      - unexpected value \"25\"\u001b[22m\n"
+    },
+    {
+      "device": "mobile",
+      "viewport": "390x844",
+      "expected": "Catalogo SC002 00018",
+      "category": "filters",
+      "query": "",
+      "brand": "Marca SC002 00018",
+      "success": false,
+      "error": "\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('a[data-product-id]')\nExpected: \u001b[32m20\u001b[39m\nReceived: \u001b[31m25\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" locator('a[data-product-id]') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('a[data-product-id]')\u001b[22m\n\u001b[2m    5 × locator resolved to 0 elements\u001b[22m\n\u001b[2m      - unexpected value \"0\"\u001b[22m\n\u001b[2m    9 × locator resolved to 25 elements\u001b[22m\n\u001b[2m      - unexpected value \"25\"\u001b[22m\n"
+    },
+    {
+      "device": "mobile",
+      "viewport": "390x844",
+      "expected": "Catalogo SC002 00019",
+      "category": "filters",
+      "query": "",
+      "brand": "Marca SC002 00019",
+      "success": false,
+      "error": "\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('a[data-product-id]')\nExpected: \u001b[32m20\u001b[39m\nReceived: \u001b[31m25\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" locator('a[data-product-id]') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('a[data-product-id]')\u001b[22m\n\u001b[2m    4 × locator resolved to 0 elements\u001b[22m\n\u001b[2m      - unexpected value \"0\"\u001b[22m\n\u001b[2m    9 × locator resolved to 25 elements\u001b[22m\n\u001b[2m      - unexpected value \"25\"\u001b[22m\n"
+    },
+    {
+      "device": "mobile",
+      "viewport": "390x844",
+      "expected": "Catalogo SC002 00020",
+      "category": "filters",
+      "query": "",
+      "brand": "Marca SC002 00020",
+      "success": false,
+      "error": "\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('a[data-product-id]')\nExpected: \u001b[32m20\u001b[39m\nReceived: \u001b[31m25\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" locator('a[data-product-id]') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('a[data-product-id]')\u001b[22m\n\u001b[2m    5 × locator resolved to 0 elements\u001b[22m\n\u001b[2m      - unexpected value \"0\"\u001b[22m\n\u001b[2m    9 × locator resolved to 25 elements\u001b[22m\n\u001b[2m      - unexpected value \"25\"\u001b[22m\n"
+    }
+  ]
+}
