@@ -1,15 +1,14 @@
 <!--
 Sync Impact Report — material temporal de revisión; retirar antes del commit.
-Versión: 1.0.0 → 1.1.0 (nuevo principio y requisitos de entrega de UI/UX).
-Principios añadidos: VI. UI y UX como parte de la entrega.
-Principios anteriores: I–V conservados.
+Versión: 1.1.0 → 1.2.0 (nuevo principio de historial y documentos transaccionales).
+Principios añadidos: VII. Historial y trazabilidad de las operaciones.
+Principios anteriores: I–VI conservados.
 Secciones actualizadas: Fuentes y alcance; Verificación y entrega.
 Secciones eliminadas: ninguna.
-Motivo: impedir que una feature con interfaz se cierre solo por funcionalidad y checks.
-TODOs o valores diferidos: ninguno en esta constitución. Las decisiones contables aún
-no acordadas permanecen pendientes en la documentación de dominio.
+Motivo: que toda feature nazca con historial y que ventas y compras compartan las reglas de
+persistencia, idempotencia, relación entre documentos y consumo de cantidades.
+TODOs o valores diferidos: pendientes por módulo en backend/docs/transactional-documents.md.
 Plantillas y comandos dependientes: sin cambios; consultan esta constitución en ejecución.
-AGENTS.md: nueva referencia a esta constitución para cambios con o sin Spec Kit.
 -->
 # Contabilidad Constitution
 
@@ -87,6 +86,16 @@ La implementación sigue los patrones vigentes de listados y formularios, inclui
 en móvil, teclado y foco. La UI se verifica renderizada con datos representativos.
 Esta regla asegura que completar la lógica también entregue una interfaz usable y coherente.
 
+### VII. Historial y trazabilidad de las operaciones
+
+Toda acción efectiva que modifique información de la empresa deja un registro inmutable con
+responsable, instante y cambios directos, confirmado en la misma transacción. Al eliminar una
+línea o un registro se conserva completa la fila previa. La interfaz muestra ese historial en
+la ficha. Terceros mantiene su historial actual hasta que se trabajen los cambios de ese módulo.
+Los documentos transaccionales comparten un contrato de identidad, líneas, reintentos, origen,
+consumo de cantidades, cierre y anulación. Una repetición no duplica documentos ni consumos.
+Una relación entre documentos sin política aprobada permanece deshabilitada.
+
 ## Fuentes y alcance
 
 Esta constitución resume las reglas vigentes; el detalle operativo permanece en:
@@ -101,6 +110,8 @@ Esta constitución resume las reglas vigentes; el detalle operativo permanece en
 - [Backend](../../backend/AGENTS.md), su [arquitectura](../../backend/docs/architecture.md),
   [ADR](../../backend/docs/adr/), [HTTP](../../backend/docs/http.md),
   [seguridad](../../backend/docs/security.md) y [persistencia](../../backend/docs/persistence.md).
+- Historial y documentos: [historial de cambios](../../backend/docs/change-history.md) y
+  [documentos transaccionales](../../backend/docs/transactional-documents.md).
 - [Infraestructura](../../infrastructure/README.md).
 
 Los ADR sustituidos conservan valor histórico; se aplica su decisión vigente.
@@ -128,6 +139,11 @@ Para features con interfaz, los artefactos de Spec Kit recogen esta obligación 
 - El análisis comprueba esa trazabilidad antes de implementar. La convergencia comprueba
   también el principio VI y su evidencia, aunque las tareas estén marcadas como completadas.
 
+Si la feature modifica información de la empresa, `plan.md` declara los registros auditables,
+sus acciones, la política de campos y dónde se muestra el historial, o justifica su ausencia.
+Si crea documentos transaccionales, `spec.md` resuelve los pendientes aplicables y `tasks.md`
+incluye los casos de prueba exigidos por su guía.
+
 Si no hay impacto en interfaz, el plan registra el motivo y no exige un contrato UI/UX.
 Fuera de Spec Kit se documentan las mismas decisiones y evidencias en el cambio.
 Para cerrar trabajo de UI/UX se registran recorridos y estados revisados, capturas,
@@ -147,4 +163,4 @@ incompatibles, MINOR para principios o exigencias añadidos y PATCH para aclarac
 La revisión de cada cambio comprueba estos principios y las guías aplicables; si un control
 no automatiza una regla, se aporta evidencia manual concreta sin equipararla a una prueba.
 
-**Version**: 1.1.0 | **Ratified**: 2026-12-18 | **Last Amended**: 2026-12-22
+**Version**: 1.2.0 | **Ratified**: 2026-12-18 | **Last Amended**: 2027-01-01

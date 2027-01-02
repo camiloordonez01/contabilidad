@@ -1,5 +1,16 @@
 # Instrucciones del proyecto
 
+## Historial y documentos transaccionales
+
+Toda funcionalidad que modifique información de la empresa registra y muestra su
+[historial de cambios](backend/docs/change-history.md), aunque la solicitud no lo mencione.
+Terceros conserva su historial actual hasta que se trabajen los cambios de ese módulo.
+
+Antes de definir, especificar o implementar documentos de ventas o compras, o cualquier
+documento que consuma cantidades de otro, leer
+[documentos transaccionales](backend/docs/transactional-documents.md). Resolver con el usuario
+sus pendientes aplicables; no habilitar rutas ni efectos sin política aprobada.
+
 ## UI y UX obligatorias
 
 Antes de planificar, implementar o revisar cambios, consultar la
