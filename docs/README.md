@@ -21,6 +21,7 @@ Los demás módulos mencionados en el borrador todavía no tienen documento func
 | Feature | Módulo | Estado | Especificación |
 | --- | --- | --- | --- |
 | [Bodegas](features/inventario/bodegas.md) | Inventario | Listo para ingeniería | Pendiente |
+| [Rediseño de listas de precios](features/inventario/listas-de-precios.md) | Inventario | Listo para ingeniería | Pendiente |
 | [Historial de cambios](features/transversal/historial-de-cambios.md) | Transversal | Listo para ingeniería | Pendiente |
 
 Las features anteriores a este flujo tienen su especificación en spec-kit: [terceros](../specs/001-gestionar-terceros/spec.md), [perfil de empresa](../specs/002-editar-perfil-empresa/spec.md), [sedes](../specs/003-gestionar-sedes/spec.md) y [productos](../specs/004-gestionar-productos/spec.md).

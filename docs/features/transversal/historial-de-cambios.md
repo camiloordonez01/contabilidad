@@ -3,7 +3,7 @@
 ## 1. Estado y fuentes
 
 - **Estado:** Listo para ingeniería
-- **Actualización:** 2027-01-01
+- **Actualización:** 2027-01-02, excepción de precios y asignación de listas (TRV-HIS-D10 y D11)
 - **Aprobación:** Felipe Ordoñez, solicitante, 2027-01-01
 - **Módulo:** Transversal: aplica a los módulos de la empresa. Sin documento de módulo
 - **Prefijo de identificadores:** TRV-HIS
@@ -24,9 +24,9 @@ Habrá funcionado cuando se pueda abrir una ficha y explicar cada cambio posteri
 
 | ID | Capacidad | Resultado esperado |
 | --- | --- | --- |
-| TRV-HIS-C01 | Registrar las acciones sobre productos | Quedan registradas altas, ediciones y cambios de estado, incluidos etiquetas, campos personalizados y fotos |
+| TRV-HIS-C01 | Registrar las acciones sobre productos | Quedan registradas altas, ediciones y cambios de estado, incluidos etiquetas, campos personalizados, fotos y precios en cada lista |
 | TRV-HIS-C02 | Registrar las acciones sobre categorías y etiquetas de productos | Quedan registradas altas, ediciones, traslados de categoría y cambios de estado |
-| TRV-HIS-C03 | Registrar las acciones sobre listas de precios | Quedan registradas altas, ediciones, cambios de estado, tarifas y asignaciones a clientes |
+| TRV-HIS-C03 | Registrar las acciones sobre listas de precios | Quedan registradas altas, ediciones de la cabecera y cambios de estado. Los precios se registran en el producto (TRV-HIS-R20) y la asignación a clientes, en el tercero (TRV-HIS-R15) |
 | TRV-HIS-C04 | Registrar las acciones sobre sedes | Quedan registradas altas, ediciones y cambios de estado |
 | TRV-HIS-C05 | Registrar las ediciones del perfil de empresa | Quedan registrados los cambios de datos y de logo |
 | TRV-HIS-C06 | Consultar el historial desde cada ficha | Se ven las acciones, de la más reciente a la más antigua, con responsable, fecha, hora y cambios |
@@ -93,13 +93,14 @@ No se crean permisos nuevos (TRV-HIS-D05).
 | TRV-HIS-R10 | Los registros no se pueden modificar ni eliminar. | Acordado |
 | TRV-HIS-R11 | No hay borrado por antigüedad mientras no se apruebe una política de conservación. | Acordado |
 | TRV-HIS-R12 | Quien puede consultar una ficha puede consultar su historial. | Acordado |
-| TRV-HIS-R13 | Si un registro menciona datos de otro módulo, como el cliente de una lista de precios, esos datos se ocultan a quien no puede consultarlos. La acción sigue visible. | Acordado |
+| TRV-HIS-R13 | Si un registro menciona datos de otro módulo, como la lista de precios de un cliente, esos datos se ocultan a quien no puede consultarlos. La acción sigue visible. | Acordado |
 | TRV-HIS-R14 | Las fichas creadas antes de esta feature no reciben un registro de alta inventado. Su historial empieza con el primer cambio posterior. | Acordado |
-| TRV-HIS-R15 | La asignación de una lista a un cliente se registra en la lista que recibe; si solo se desvincula, en la lista que deja. El registro indica la lista anterior. | Acordado |
+| TRV-HIS-R15 | La asignación de una lista a un cliente se registra en el historial del tercero, con la lista anterior y la nueva. Será visible cuando Terceros adopte este historial (TRV-HIS-D04). | Acordado |
 | TRV-HIS-R16 | Al deshabilitar una categoría con subcategorías, solo la categoría elegida recibe el registro. Las subcategorías afectadas siguen TRV-HIS-R03. | Acordado |
 | TRV-HIS-R17 | Toda funcionalidad nueva que cree, modifique, elimine o cambie el estado de información de la empresa debe registrar y mostrar su historial con estas reglas. | Acordado |
 | TRV-HIS-R18 | Al eliminar definitivamente una ficha, el registro conserva todos sus datos previos. El registro permanece, aunque en esta entrega no haya una pantalla para consultarlo. | Acordado |
 | TRV-HIS-R19 | El historial no contiene contraseñas, credenciales ni archivos. | Acordado |
+| TRV-HIS-R20 | Excepción: el cambio de un precio en una lista se registra en el historial del producto, aunque se haga desde la lista. Guarda la lista, el precio anterior y el precio nuevo. | Acordado |
 
 ## 7. Información requerida
 
@@ -121,15 +122,15 @@ No se crean permisos nuevos (TRV-HIS-D05).
 | TRV-HIS-CA01 | C01, C06, R01, R02 | Un producto cuesta 120.000 COP | Cambio el precio a 130.000 COP | Su historial muestra una edición con mi nombre, la fecha, la hora y «Precio base de 120.000 a 130.000» |
 | TRV-HIS-CA02 | C01, R01 | Estoy editando un producto | Cambio a la vez nombre, marca y precio | Hay un solo registro con los tres cambios |
 | TRV-HIS-CA03 | R07 | Tengo abierta la edición de una sede | Guardo sin cambios o cancelo | El historial no varía |
-| TRV-HIS-CA04 | C03, C07, R04, R05 | Una lista tiene una tarifa de 105.000 COP para «Filtro» | Retiro la tarifa | El historial muestra el retiro y conserva el producto y los 105.000 COP |
-| TRV-HIS-CA05 | C03, R01 | Una lista tiene varias tarifas | Modifico tres en un solo guardado | Hay un solo registro con las tres diferencias |
+| TRV-HIS-CA04 | C01, C07, R04, R05, R20 | «Filtro» tiene un precio de 105.000 COP en una lista | Retiro ese precio | El historial de «Filtro» muestra el retiro y conserva la lista y los 105.000 COP |
+| TRV-HIS-CA05 | C01, R20 | Una lista tiene varios precios | Modifico tres en un solo guardado | Cada uno de los tres productos tiene un registro con la lista y su precio anterior y nuevo |
 | TRV-HIS-CA06 | R06 | El registro no se puede guardar | Cambio el nombre de una sede | La sede conserva el nombre anterior y veo un error |
 | TRV-HIS-CA07 | R08 | Guardé un cambio y perdí la respuesta | Se reenvía la misma solicitud | El cambio se aplica una vez y hay un solo registro |
 | TRV-HIS-CA08 | R09 | Modifico una ficha | La solicitud incluye otro responsable u otra fecha | El registro usa mi identidad y la hora del sistema, o la solicitud se rechaza |
 | TRV-HIS-CA09 | R10 | Existe un registro | Se intenta modificarlo o eliminarlo, incluso desde la base de datos con las operaciones normales | El intento se rechaza y el registro queda intacto |
 | TRV-HIS-CA10 | C06, R12 | Puedo consultar productos, pero no editarlos | Abro el historial de un producto | Lo veo completo |
 | TRV-HIS-CA11 | R12 | No puedo consultar el producto o es de otra empresa | Intento abrir su historial con un enlace directo | No obtengo ningún dato |
-| TRV-HIS-CA12 | C03, R13, R15 | Un cliente pasa de la lista Mayoristas a Talleres | Consulto el historial de Talleres con y sin permiso para ver terceros | En ambos casos veo la asignación y la lista anterior; solo con permiso veo el cliente |
+| TRV-HIS-CA12 | R13, R15 | Terceros ya adoptó este historial y un cliente pasa de la lista Mayoristas a Talleres | Consulto el historial del cliente con y sin permiso para ver listas de precios | En ambos casos veo la acción; solo con permiso veo los nombres de las listas |
 | TRV-HIS-CA13 | R14 | Una sede se creó antes de esta feature | Consulto su historial y después cambio su dirección | Primero se informa que no hay cambios registrados; después aparece solo la edición |
 | TRV-HIS-CA14 | C02, R03, R16 | Textiles contiene Telas | Deshabilito Textiles | Textiles muestra la deshabilitación y Telas no recibe un registro |
 | TRV-HIS-CA15 | C05, R19 | La empresa tiene logo | Lo cambio junto con el teléfono | Un solo registro indica que cambió el logo y muestra el teléfono anterior y el nuevo, sin guardar las imágenes |
@@ -154,6 +155,8 @@ No se crean permisos nuevos (TRV-HIS-D05).
 | TRV-HIS-D07 | No hay borrado por antigüedad. | No existe una política de conservación aprobada. | 2027-01-01 |
 | TRV-HIS-D08 | La guía se sigue fielmente y se adapta a las convenciones del proyecto donde difieran. | Indicado por el solicitante. Las adaptaciones están en las [reglas de historial](../../../backend/docs/change-history.md#adaptaciones-de-la-guía). | 2027-01-01 |
 | TRV-HIS-D09 | Se aprueban las reglas TRV-HIS-R05, R13, R14, R15, R16 y R18, propuestas durante la definición. Resuelve TRV-HIS-P01. | Completan los casos de elementos retirados, datos de otros módulos, fichas anteriores, asignación de listas, categorías con subcategorías y eliminación definitiva. | 2027-01-01 |
+| TRV-HIS-D10 | Los cambios de precio se registran en el producto y los de la cabecera, en la lista. Cambia lo acordado para TRV-HIS-C03, CA04 y CA05. TRV-HIS-CA01 aplica mientras exista el precio base. | Indicado por el solicitante al definir el [rediseño de listas de precios](../inventario/listas-de-precios.md). | 2027-01-02 |
+| TRV-HIS-D11 | La asignación de listas se registra en el tercero y no en la lista. Cambia TRV-HIS-C03, R15 y CA12. | La lista pasa a ser un dato del tercero, según el [rediseño de listas de precios](../inventario/listas-de-precios.md). | 2027-01-02 |
 
 ### Preguntas abiertas
 
